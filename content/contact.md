@@ -28,7 +28,7 @@ How visitors reach Vardeverk. The measures here reduce spam; they do not prevent
 ## Privacy
 
 - A sentence under the form names Formspree and links to the Privacy page.
-- A second sentence asks visitors not to send unpublished ideas or drafts through the form.
+- A second sentence asks visitors not to send unpublished ideas or drafts through the form. It sits directly above the message field, so that it is read before the message is written, and the field refers to it for screen readers.
 - The Privacy page says what is collected, who processes it, how long it is kept, and how to ask for access or deletion. Its text is in the copy files and is a draft until the user approves it.
 - The site sets no cookies and uses no analytics, so it needs no consent banner.
 

@@ -30,11 +30,19 @@
     field.removeAttribute("aria-invalid");
   }
 
+  /* The browser validates before the submit event, so the first invalid field
+     takes focus here; one field per validation pass. */
+  var focusedThisPass = false;
   for (var i = 0; i < fields.length; i++) {
     (function (field) {
       field.addEventListener("invalid", function (event) {
         event.preventDefault();
         showError(field);
+        if (!focusedThisPass) {
+          focusedThisPass = true;
+          field.focus();
+          setTimeout(function () { focusedThisPass = false; }, 0);
+        }
       });
       field.addEventListener("input", function () {
         if (field.validity.valid) { clearError(field); }
@@ -45,14 +53,6 @@
   form.addEventListener("submit", function (event) {
     if (!form.checkValidity()) {
       event.preventDefault();
-      var first = null;
-      for (var k = 0; k < fields.length; k++) {
-        if (!fields[k].validity.valid) {
-          showError(fields[k]);
-          if (!first) { first = fields[k]; }
-        }
-      }
-      if (first) { first.focus(); }
       return;
     }
     if (!window.fetch || !window.FormData) { return; }

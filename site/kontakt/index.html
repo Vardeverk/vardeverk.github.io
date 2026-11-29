@@ -80,7 +80,8 @@
           </div>
           <div class="field">
             <label for="message">Melding</label>
-            <textarea id="message" name="message" required rows="6" aria-describedby="message-error"></textarea>
+            <p class="form-note" id="message-hint">Ikke send upubliserte ideer eller utkast gjennom dette skjemaet.</p>
+            <textarea id="message" name="message" required rows="6" aria-describedby="message-hint message-error"></textarea>
             <p class="form-error" id="message-error" aria-live="polite"></p>
           </div>
           <div class="hp" aria-hidden="true">
@@ -92,7 +93,6 @@
           </div>
         </form>
         <div class="mt-6">
-          <p class="form-note">Ikke send upubliserte ideer eller utkast gjennom dette skjemaet.</p>
           <p class="form-note">Skjemaet håndteres av Formspree. Se <a href="/personvern/">personvernsiden</a>.</p>
         </div>
         <p class="mt-8">Eller skriv til <span data-contact>Slå på JavaScript for å se e-postadressen, eller bruk skjemaet over.</span></p>
