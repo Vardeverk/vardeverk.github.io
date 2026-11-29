@@ -92,7 +92,10 @@ strong { font-weight: 600; }
 .brand img { height: 18px; width: auto; }
 .site-nav ul { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-2) var(--space-6); list-style: none; margin: 0; padding: 0; }
 .site-nav a { display: inline-block; font-size: 15px; line-height: 20px; font-weight: 500; color: var(--ink-muted); text-decoration: none; padding-top: var(--space-1); padding-bottom: var(--space-1); border-bottom: 2px solid transparent; }
-.site-nav a:hover { color: var(--ink); }
+.site-nav a { transition: color var(--dur-fast) ease, border-bottom-color var(--dur-fast) ease; }
+@media (hover: hover) and (pointer: fine) {
+  .site-nav a:hover { color: var(--ink); border-bottom-color: var(--line-strong); }
+}
 .site-nav a[aria-current="page"] { color: var(--ink); border-bottom-color: var(--fjord); }
 .lang-switch { border-left: 1px solid var(--line); padding-left: var(--space-6); }
 @media (max-width: 639px) {
@@ -180,6 +183,72 @@ strong { font-weight: 600; }
 .site-footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-start; gap: var(--space-6) var(--space-8); font-size: 14px; line-height: 20px; }
 .site-footer .vv-label { display: block; margin-bottom: var(--space-2); }
 .footer-links { display: flex; flex-wrap: wrap; gap: var(--space-2) var(--space-6); list-style: none; margin: 0; padding: 0; }
+
+/* Motion. Fades and position changes only, 150 to 200 ms, ease-out, one-shot.
+   The hero settle is CSS alone. The reveals need the .js class, which motion.js adds
+   only when an IntersectionObserver exists, so nothing stays hidden without JavaScript. */
+:root {
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --dur-fast: 150ms;
+  --dur-base: 200ms;
+}
+@keyframes settle { from { opacity: 0; transform: translateY(-6px); } }
+@keyframes fade { from { opacity: 0; } }
+
+/* 1. Stones settling: the hero on load, and the head of each inner page */
+.hero .eyebrow, .hero h1, .hero .lead, .hero .actions, .page-head h1, .page-head .lead {
+  animation: settle var(--dur-base) var(--ease-out) backwards;
+}
+.hero h1, .page-head .lead { animation-delay: 60ms; }
+.hero .lead { animation-delay: 110ms; }
+.hero .actions { animation-delay: 150ms; }
+
+/* 2. Phase track: the stops land on the line left to right */
+.js .vv-phases[data-reveal] .vv-phase { opacity: 0; transform: translateY(-6px); transition: opacity var(--dur-fast) var(--ease-out), transform var(--dur-fast) var(--ease-out); }
+.js .vv-phases[data-reveal].is-in .vv-phase { opacity: 1; transform: none; }
+.js .vv-phases[data-reveal] .vv-phase:nth-child(2) { transition-delay: 70ms; }
+.js .vv-phases[data-reveal] .vv-phase:nth-child(3) { transition-delay: 130ms; }
+
+/* 3 and 4. Example verdict: the band fades in, the cairn is built bottom-up, the meters fill */
+.js .vv-verdict[data-reveal] .vv-verdict__head { opacity: 0; transition: opacity var(--dur-base) var(--ease-out); }
+.js .vv-verdict[data-reveal].is-in .vv-verdict__head { opacity: 1; }
+.js .vv-verdict[data-reveal] .vv-verdict__head .vv-cairn i { opacity: 0; transform: translateY(-2px); transition: opacity var(--dur-fast) var(--ease-out), transform var(--dur-fast) var(--ease-out); }
+.js .vv-verdict[data-reveal].is-in .vv-verdict__head .vv-cairn i { opacity: 1; transform: none; }
+.js .vv-verdict[data-reveal] .vv-verdict__head .vv-cairn i:nth-child(3) { transition-delay: 100ms; }
+.js .vv-verdict[data-reveal] .vv-verdict__head .vv-cairn i:nth-child(2) { transition-delay: 170ms; }
+.js .vv-verdict[data-reveal] .vv-verdict__head .vv-cairn i:nth-child(1) { transition-delay: 230ms; }
+.js .vv-verdict[data-reveal] .vv-meter__track span.on { position: relative; background-color: transparent; border-color: var(--line-strong); }
+.js .vv-verdict[data-reveal] .vv-meter__track span.on::after { content: ""; position: absolute; inset: -1px; border-radius: inherit; background: var(--fjord); opacity: 0; transition: opacity var(--dur-fast) var(--ease-out); }
+.js .vv-verdict[data-reveal].is-in .vv-meter__track span.on::after { opacity: 1; }
+.js .vv-verdict[data-reveal] .vv-meter__track span:nth-child(1)::after { transition-delay: 120ms; }
+.js .vv-verdict[data-reveal] .vv-meter__track span:nth-child(2)::after { transition-delay: 140ms; }
+.js .vv-verdict[data-reveal] .vv-meter__track span:nth-child(3)::after { transition-delay: 160ms; }
+.js .vv-verdict[data-reveal] .vv-meter__track span:nth-child(4)::after { transition-delay: 180ms; }
+.js .vv-verdict[data-reveal] .vv-meter__track span:nth-child(5)::after { transition-delay: 200ms; }
+.js .vv-verdict[data-reveal] .vv-meter__track span:nth-child(6)::after { transition-delay: 220ms; }
+.js .vv-verdict[data-reveal] .vv-meter__track span:nth-child(7)::after { transition-delay: 240ms; }
+.js .vv-verdict[data-reveal] .vv-meter__track span:nth-child(8)::after { transition-delay: 260ms; }
+.js .vv-verdict[data-reveal] .vv-meter__track span:nth-child(9)::after { transition-delay: 280ms; }
+.js .vv-verdict[data-reveal] .vv-meter__track span:nth-child(10)::after { transition-delay: 300ms; }
+
+/* The confirmation that replaces the form fades in */
+.form-sent { animation: fade var(--dur-base) var(--ease-out); }
+
+/* Print: nothing waits for a scroll or an animation */
+@media print {
+  .hero .eyebrow, .hero h1, .hero .lead, .hero .actions, .page-head h1, .page-head .lead, .form-sent { animation: none; }
+  .js .vv-phases[data-reveal] .vv-phase,
+  .js .vv-verdict[data-reveal] .vv-verdict__head,
+  .js .vv-verdict[data-reveal] .vv-verdict__head .vv-cairn i { opacity: 1; transform: none; transition: none; }
+  .js .vv-verdict[data-reveal] .vv-meter__track span.on::after { opacity: 1; transition: none; }
+}
+
+/* Reduced motion: keep the fades, drop the movement */
+@media (prefers-reduced-motion: reduce) {
+  .hero .eyebrow, .hero h1, .hero .lead, .hero .actions, .page-head h1, .page-head .lead { animation-name: fade; }
+  .js .vv-phases[data-reveal] .vv-phase,
+  .js .vv-verdict[data-reveal] .vv-verdict__head .vv-cairn i { transform: none; }
+}
 
 /* Not found */
 .not-found { padding-top: var(--space-16); padding-bottom: var(--space-16); }
