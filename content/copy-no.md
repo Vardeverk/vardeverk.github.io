@@ -15,9 +15,9 @@ Approved by the user on 29 November 2026, pending the native bokmål review: eve
 
 ### Hero
 
-- Line above the headline: Vit før dere skriver. *(DS)*
-- Headline: Finn ut om muligheten er verdt å forfølge, før dere bruker måneder på søknaden. *(DS)*
-- Supporting sentence: Vardeverk forteller forskere, og kontorene som støtter dem, hvilke utlysninger som er verdt en søknad før skrivingen begynner, og vurderer utkastet slik et fagpanel ville gjort før det sendes inn. *(Translated)*
+- Headline: Vit før dere skriver. *(DS short line. On 29 November 2026 the user made it the headline.)*
+- Lead: Finn ut om muligheten er verdt å forfølge, før dere bruker måneder på søknaden. *(DS headline, now the lead under the short line)*
+- Supporting sentence, in body text under the lead: Vardeverk forteller forskere, og kontorene som støtter dem, hvilke utlysninger som er verdt en søknad før skrivingen begynner, og vurderer utkastet slik et fagpanel ville gjort før det sendes inn. *(Translated)*
 - Primary button: Snakk med oss om en pilot *(Translated)*
 - Quiet link: Se hvordan en vurdering blir til *(Translated)*
 

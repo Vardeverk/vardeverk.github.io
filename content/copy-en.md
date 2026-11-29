@@ -14,9 +14,9 @@ Approved by the user on 29 November 2026: every block marked New, and every bloc
 
 ### Hero
 
-- Line above the headline: Know before you write. *(DS)*
-- Headline: Find out whether the opportunity is worth pursuing, before you spend months on the proposal. *(DS)*
-- Supporting sentence: Vardeverk tells researchers, and the offices that support them, which funding calls are worth a proposal before the writing starts, and reviews the draft the way a panel would before it goes in. *(DS)*
+- Headline: Know before you write. *(DS short line. On 29 November 2026 the user made it the headline.)*
+- Lead: Find out whether the opportunity is worth pursuing, before you spend months on the proposal. *(DS headline, now the lead under the short line)*
+- Supporting sentence, in body text under the lead: Vardeverk tells researchers, and the offices that support them, which funding calls are worth a proposal before the writing starts, and reviews the draft the way a panel would before it goes in. *(DS)*
 - Primary button: Talk to us about a pilot *(New)*
 - Quiet link: See how a verdict is made *(New)*
 
