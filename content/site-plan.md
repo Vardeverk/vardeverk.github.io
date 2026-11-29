@@ -98,7 +98,7 @@ The user asked for better inner pages, and for the advisors, photographs, fuller
 - Norwegian at `/`, English at `/en/`, confirmed. The Norwegian pages use the language code `nb`; the `x-default` alternate points to the Norwegian page.
 - Light theme only in version one. The dark tokens stay in `tokens.css`.
 - Favicon: the letter V from the wordmark SVG, ink on paper, as SVG with PNG fallbacks.
-- Contact stays out of the navigation and the sitemap, and is marked `noindex`, until the Formspree endpoint exists. The primary buttons link to it.
+- Contact is in the navigation and the sitemap since 29 November 2026, when the Formspree form was connected.
 - The "Your material" section of How it works is left out until the user confirms each statement.
 - The Advisors section and the company details are left out until consent and the registration exist.
 - One `404.html` for both languages, Norwegian first.

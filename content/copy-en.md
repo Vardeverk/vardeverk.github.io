@@ -213,7 +213,7 @@ Not approved for publication. The user confirms each statement before it appears
 - Error next to the e-mail field: Please enter a valid e-mail address. *(New, added for the build)*
 - Error next to the message field: Please write a message. *(New, added for the build)*
 - Button while the message is being sent: Sending… *(New, added for the build)*
-- Until the Formspree endpoint exists, the page is built but kept out of the navigation and the sitemap, and marked `noindex`. The two "Talk to us about a pilot" buttons link to it.
+- Since 29 November 2026 the form is connected, and the page is in the navigation and the sitemap. Navigation label: Contact; in Norwegian, Kontakt.
 - Title: Contact | Vardeverk *(New)*
 - Description: Contact Vardeverk about a pilot or a question. *(New)*
 

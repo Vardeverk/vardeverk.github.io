@@ -37,4 +37,4 @@ How visitors reach Vardeverk. The measures here reduce spam; they do not prevent
 
 ## Before launch
 
-The user provides the Formspree endpoint and confirms that the contact address receives mail. Until then, build the form with a placeholder endpoint and do not publish the Contact page.
+Done on 29 November 2026: the user created the Formspree form and confirmed that the contact address receives mail. The Contact page is in the navigation and the sitemap. The form endpoint is public by nature and stands in the page.
