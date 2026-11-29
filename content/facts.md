@@ -12,6 +12,14 @@ Every figure the site may state. A number that is not in this file does not go o
 | F4 | About 50 working days | Preparing a new proposal in Austrian energy research takes about 50 working days. | `schweiger2023` | 29 Nov 2026, against the abstract |
 | F5 | 300–500 working days | Ten proposals at 30–50 working days each, for one grant at a success rate of one in ten. Arithmetic from F1 to F4, not a measured figure. | Derived | |
 
+Proposed on 29 November 2026, pending the user's approval:
+
+| ID | Figure | Wording | Source key | Checked |
+|---|---|---|---|---|
+| F6 | 90–150 working days saved | Six proposals at 10% and three at 20% give the same 0.6 expected grants. The three proposals not written save 3 × 30–50 = 90–150 working days. An illustration, not a forecast. | Derived | Arithmetic from F3 and F4. The 20% is an assumption, not a measured figure |
+
+F6 comes from slide 3 of the master deck. The deck justifies the 20% by FRIPRO after 2023. That reference is held back with the evidence argument, so the site calls the 20% an assumption and names no scheme.
+
 Notes on wording:
 
 - "About 1 in 10" summarizes F1 and F2. It describes the large European individual grants, not Horizon Europe as a whole.

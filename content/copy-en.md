@@ -12,6 +12,32 @@ Approved by the user on 29 November 2026: every block marked New, and every bloc
 
 ## Home
 
+### Home, deck narrative of 29 November 2026
+
+The user asked for a more visionary home page built on the master deck. The home page now follows the deck's story: the title, the problem, the turn, the solution, the product, the example, the five verdicts, the proof, who it is for, and the ask. English uses the direct voice of the deck's version 5 notes. The blocks below are new on the site and wait for the user's approval before they are published. Where a block below replaces an older one under the same section, the older one stays in this file as the approved fallback.
+
+- Hero headline: Know before you write. *(DS)*
+- Hero line under the headline: Write fewer proposals, and make each one count. *(DS, pitch line for international readers)*
+- Hero paragraph: Vardeverk tells you, before you start writing, whether an idea is worth the weeks, with a probability you can later check against what actually got funded. For the few you do write, it reviews the draft the way the panel will. *(New, from the deck's opening note; pending approval)*
+- Hero status line: In development. Pilots with researchers and research-support offices are planned for 2027. *(Allowed status wording)*
+- Problem cards, labels: Success rates · One proposal · One grant won *(Deck)*. Figures: ~1 in 10 · 30–50 working days · 300–500 working days *(Deck; facts F1 to F5)*. The sentences and source lines under the figures are the approved ones.
+- Statement band: the approved closing sentence of the problem section, then: Navigation before acceleration. Show the direction first, the speed second. *(DS, the principle from the design system overview; new on the site, pending approval)*
+- Solution headline: Write fewer proposals, and make each one count *(DS, pitch line)*
+- Solution step 1: 1 · Before the writing. Write fewer. The verdict, through Screen or Map. Drop the long shots before weeks go into them. Spend the time on the ideas and calls you can win. *(Deck, slide 3; pending approval)*
+- Solution step 2: 2 · Before submitting. Make each one count. Review. Have the draft scored the way the panel will score it, and fix what the panel would mark down. *(Deck, slide 3; pending approval)*
+- Solution arithmetic: 6 at 10% · 3 at 20%. Six proposals at 10% and three at 20% give the same 0.6 expected grants. *(Deck, slide 3; fact F6, pending approval)*
+- Solution card: What it could buy. 90–150 working days saved, if the three you keep are the right three. An illustration, not a forecast. *(Deck, slide 3; fact F6, pending approval)*
+- Solution note: Working days per proposal as above. The 20% is an assumption, not a measured figure. *(New; replaces the deck's reference to FRIPRO, which is held back)*
+- Product headline: One verdict, two ways in, then a review *(Deck; the approved lead)*
+- Product labels: Bring an idea · Let the calls come to you · The verdict · Before you submit · Later *(the approved lead-ins, set as labels)*
+- Verdict card: One of five verdicts. With an estimated chance of funding, the reasons, and what would change it. *(Deck, slide 5)*
+- Loop line: With consent, funding decisions and evaluators' comments flow back. They recalibrate the verdict and tune Review. *(Deck, slide 5, with "with consent" added; pending approval)*
+- Proof steps, titles: Past proposals · Pilots with researchers · Outcome tracking *(Deck, slide 7, without dates, quantities, or funders)*. The step texts are the approved sentences of "How the verdicts will be checked", divided in three.
+- Calibration sketch, labels: Perfect calibration · Predicted chance · Share funded · Sketch, not data · 0% · 20% · 50% *(Deck, slide 7)*. Text alternative: Sketch of a calibration plot: predicted chance against share funded. Not data. *(New; pending approval)*
+- Closing statement: Fewer proposals. More research. *(New; pending approval. The deck closes by repeating "Know before you write.", which is the fallback)*
+
+Not taken from the deck, because held back: the evidence slide, the competition table, prices, the plan's dates and quantities, the funders, the market figures, the team and co-founder slides, the engine's models and databases, and the reasoning about what is hard to copy.
+
 ### Hero
 
 - Headline: Know before you write. *(DS short line. On 29 November 2026 the user made it the headline.)*

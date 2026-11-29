@@ -13,6 +13,30 @@ Approved by the user on 29 November 2026, pending the native bokmål review: eve
 
 ## Home
 
+### Home, deck narrative of 29 November 2026
+
+The Norwegian home page follows the same story as the English one, in the measured voice of the deck's version 5.1 notes. Every block below is translated for the site, waits for the user's approval, and goes to the native bokmål review with the rest.
+
+- Hero headline: Vit før dere skriver. *(DS)*
+- Hero line under the headline: Sikt hver søknad mot en utlysning den kan vinne. *(Translated, pitch line for Norwegian readers)*
+- Hero paragraph: Vardeverk forteller dere, før dere begynner å skrive, om en idé er verdt ukene, med en sannsynlighet dere senere kan kontrollere mot det som faktisk ble innvilget. For de få søknadene dere skriver, vurderer Vardeverk utkastet slik panelet vil gjøre. *(Translated, pending approval)*
+- Hero status line: Under utvikling. Piloter med forskere og forskningsstøttekontorer er planlagt for 2027. *(Translated)*
+- Problem cards, labels: Andel innvilget · Én søknad · Én innvilget søknad. Figures: ~1 av 10 · 30–50 arbeidsdager · 300–500 arbeidsdager *(Translated; facts F1 to F5)*
+- Statement band: the approved closing sentences of the problem section, with the Norway sentence, then: Retning før fart. Vis retningen først, farten etterpå. *(Translated from "Navigation before acceleration. Show the direction first, the speed second."; pending approval)*
+- Solution headline: Sikt hver søknad mot en utlysning den kan vinne *(Translated)*
+- Solution step 1: 1 · Før skrivingen. Skriv færre. Vurderingen, gjennom Screen eller Map. Legg bort de minst lovende ideene før ukene går med. Bruk tiden på ideene og utlysningene dere kan vinne. *(Translated, pending approval)*
+- Solution step 2: 2 · Før innsending. La hver søknad telle. Review. Få utkastet vurdert slik panelet vil vurdere det, og rett opp det panelet ville trukket for. *(Translated, pending approval)*
+- Solution arithmetic: 6 med 10 % · 3 med 20 %. Seks søknader med 10 % sjanse og tre med 20 % gir det samme: 0,6 forventede innvilgelser. *(Translated; fact F6, pending approval)*
+- Solution card: Hva det kan gi. 90–150 arbeidsdager spart, hvis de tre dere beholder, er de riktige tre. En illustrasjon, ikke en prognose. *(Translated; fact F6, pending approval)*
+- Solution note: Arbeidsdager per søknad som over. 20 % er en antakelse, ikke et målt tall. *(Translated)*
+- Product headline: Én vurdering, to veier inn, og så en gjennomgang av utkastet *(Translated; the approved lead)*
+- Product labels: Kom med en idé · La utlysningene komme til dere · Vurderingen · Før dere sender inn · Senere *(the approved lead-ins, set as labels)*
+- Verdict card: Én av fem vurderinger. Med en anslått sjanse for innvilgelse, begrunnelsen og hva som ville endret den. *(Translated)*
+- Loop line: Med samtykke kommer tildelingsbeslutninger og evaluatorenes kommentarer tilbake. De brukes til å kalibrere vurderingen på nytt og forbedre Review. *(Translated, pending approval)*
+- Proof steps, titles: Tidligere søknader · Piloter med forskere · Oppfølging av utfall *(Translated)*. The step texts are the approved sentences, divided in three.
+- Calibration sketch, labels: Perfekt kalibrering · Anslått sjanse · Andel innvilget · Skisse, ikke data · 0 % · 20 % · 50 %. Text alternative: Skisse av et kalibreringsplott: anslått sjanse mot andel innvilget. Ikke data. *(Translated, pending approval)*
+- Closing statement: Færre søknader. Mer forskning. *(Translated, pending approval)*
+
 ### Hero
 
 - Headline: Vit før dere skriver. *(DS short line. On 29 November 2026 the user made it the headline.)*

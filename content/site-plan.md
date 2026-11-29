@@ -33,6 +33,25 @@ A later language gets its own folder, such as `/de/`, with the same five pages.
 | Who it is for | Researchers; departments and groups; research-support offices | Three plain blocks |
 | Status and invitation | State where Vardeverk stands and invite pilot partners | One primary button, on a `sand` band with a cairn standing on the footer |
 
+### Home, deck narrative of 29 November 2026
+
+The user asked for a more visionary home page built on the master deck. The table above is the earlier plan. The home page now runs in this order, and the new copy is listed in the copy files as pending approval.
+
+| Section | Purpose | Form |
+|---|---|---|
+| Title | The deck's title slide: the short line, the pitch line, one paragraph, one primary button, the status | Full-height sand field with the cairn of five stones; statement type up to 96 px |
+| The problem | The three sourced figures | Three cards, the third on fjord, each with its small chart |
+| The turn | Navigation before acceleration | A band in the dark tokens with the principle in statement type |
+| The solution | Write fewer, and make each one count | Two step cards, the six-against-three illustration, and a fjord card with the 90–150 working days |
+| The product | Two ways in, one verdict, then a review; Draft later | Screen and Map, the verdict on fjord, Review and a dashed Draft card; the loop line beneath |
+| Example output | What the researcher gets | The verdict card on a fjord band |
+| The five verdicts | All five, with word and glyph | Five tiles in the status colour pairs |
+| Proof | How the verdicts will be checked | The calibration sketch beside three steps, the third on fjord; the "not yet validated" note |
+| Who it is for | The three audiences | Three blocks with icons |
+| The ask | Take part in a pilot | A fjord band with a closing statement, the invitation, and the cairn in light tones |
+
+Type: the home page uses one statement size above the design system's scale, up to 96 px on a wide screen. The deck sets its title at 60 pt on a 960 pt slide, which is the same proportion. Everything else keeps to the steps of the scale.
+
 ## How it works
 
 | Section | Purpose |

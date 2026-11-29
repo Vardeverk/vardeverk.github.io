@@ -1,6 +1,7 @@
 /* Vardeverk website. Builds on tokens.css and bundle.css from the design system.
-   Composition follows the system's cover: plain blocks in paper, sand, fjord and ink,
-   stacked stones, one clay capstone per view, hairlines, no shadows. */
+   The home page follows the master deck: a sand title field, the argument in large type,
+   solid fjord cards for the figure that matters, and a cairn of five stones.
+   Blocks in paper, sand, fjord and ink; hairlines; no shadows; one clay capstone per view. */
 
 /* Schibsted Grotesk, self-hosted. One variable file per subset, weights 400 to 600. */
 @font-face {
@@ -33,7 +34,10 @@ a:hover { text-decoration-thickness: 2px; }
 ::selection { background: var(--fjord-soft); color: var(--ink); }
 strong { font-weight: 600; }
 
-/* ---------- Type: only the steps of the design system's scale ---------- */
+/* ---------- Type ----------
+   The steps of the design system's scale, plus one statement size. The deck sets its
+   title at 60 pt on a 960 pt slide; .display-xl keeps that proportion on a wide screen. */
+.display-xl { font-size: clamp(40px, 6.2vw, 96px); line-height: 1.04; font-weight: 600; letter-spacing: -0.025em; }
 .display { font-size: 56px; line-height: 60px; font-weight: 600; letter-spacing: -0.02em; }
 h1, .h1 { font-size: 36px; line-height: 42px; font-weight: 600; letter-spacing: -0.015em; }
 h2, .h2 { font-size: 26px; line-height: 32px; font-weight: 600; letter-spacing: -0.01em; }
@@ -41,17 +45,25 @@ h3, .h3 { font-size: 19px; line-height: 26px; font-weight: 600; letter-spacing: 
 .lead { font-size: 19px; line-height: 26px; }
 .small { font-size: 14px; line-height: 20px; }
 .muted { color: var(--ink-muted); }
-h1, h2, h3, .h1, .h2, .h3, .display { text-wrap: balance; }
+/* Section headline on the home page: the deck's slide title */
+.headline { font-size: 26px; line-height: 32px; font-weight: 600; letter-spacing: -0.01em; max-width: 22em; }
+/* The large figures of the argument */
+.figure-xl { font-size: 36px; line-height: 42px; font-weight: 600; letter-spacing: -0.02em; font-variant-numeric: tabular-nums; }
+h1, h2, h3, .h1, .h2, .h3, .display, .display-xl, .headline { text-wrap: balance; }
 p, li, dd { text-wrap: pretty; }
 .prose { max-width: 38em; }
 .prose > * + * { margin-top: var(--space-4); }
 .prose ul, .prose ol { padding-left: 20px; }
 .prose li + li { margin-top: var(--space-2); }
+@media (min-width: 900px) {
+  .headline { font-size: 36px; line-height: 42px; letter-spacing: -0.015em; }
+  .figure-xl { font-size: 56px; line-height: 60px; }
+}
 @media (max-width: 899px) {
   .display { font-size: 36px; line-height: 42px; letter-spacing: -0.015em; }
 }
 @media (max-width: 639px) {
-  h1, h2, h3, .h1, .h2, .h3, .display { hyphens: auto; }
+  h1, h2, h3, .h1, .h2, .h3, .display, .display-xl, .headline { hyphens: auto; }
 }
 
 /* ---------- Layout: 12 columns, left-aligned, text at most seven wide ---------- */
@@ -68,33 +80,46 @@ p, li, dd { text-wrap: pretty; }
   .rail__head { grid-column: 1 / span 4; position: sticky; top: var(--space-8); align-self: start; }
   .rail__body { grid-column: 6 / -1; }
   .hero__text { grid-column: 1 / span 7; }
-  .hero__art { grid-column: 8 / -1; }
+  .hero__cairn { grid-column: 9 / -1; }
   .exhibit__head { grid-column: 1 / span 4; position: sticky; top: var(--space-8); align-self: start; }
   .exhibit__card { grid-column: 5 / -1; }
+  .closing__text { grid-column: 1 / span 8; }
+  .closing__cairn { grid-column: 10 / -1; }
   .name-text { grid-column: 6 / span 4; }
   .name-art { grid-column: 10 / -1; }
   .deflist__row > h2 { grid-column: 1 / span 4; }
   .deflist__row > p { grid-column: 6 / -1; }
 }
 .section { padding-top: var(--space-16); padding-bottom: var(--space-16); border-top: 1px solid var(--line); }
+.section--roomy { padding-top: var(--space-24); padding-bottom: var(--space-24); }
 .section__head { margin-bottom: var(--space-8); }
 .section__head .lead { margin-top: var(--space-3); }
+.section__head--wide { margin-bottom: var(--space-12); }
 .stack > * + * { margin-top: var(--space-6); }
 .mt-3 { margin-top: var(--space-3); }
 .mt-4 { margin-top: var(--space-4); }
 .mt-6 { margin-top: var(--space-6); }
 .mt-8 { margin-top: var(--space-8); }
 
-/* Bands: full-width fields in fjord or sand. Text on fjord is on-fjord; text on sand is ink. */
+/* Bands: full-width fields. Text on fjord is on-fjord; text on sand is ink, never small and muted;
+   the ink band uses the design system's dark tokens through data-theme="dark". */
 .band { padding-top: var(--space-16); padding-bottom: var(--space-16); }
-.band--fjord { background: var(--fjord); color: var(--on-fjord); }
+.band--roomy { padding-top: var(--space-24); padding-bottom: var(--space-24); }
+.band--fjord { --focus: var(--on-fjord); background: var(--fjord); color: var(--on-fjord); }
 .band--sand { background: var(--sand); color: var(--ink); }
-.band + .section { border-top: 0; }
-.band--fjord, .band--sand, .site-footer, .verdict-tile, .hero__art { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+.band--ink { --focus: var(--fjord); background: var(--paper); color: var(--ink); }
+.on-fjord .vv-label { color: inherit; }
+.band + .section, .hero + .section { border-top: 0; }
+.band--fjord, .band--sand, .band--ink, .hero, .on-fjord, .site-footer, .verdict-tile { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+/* A solid fjord card: the deck's way of marking the figure that matters */
+.on-fjord { background: var(--fjord); color: var(--on-fjord); border-radius: var(--radius-md); }
+/* On a fjord ground the primary button is the same pair, reversed */
+.band--fjord .vv-btn--primary { background: var(--on-fjord); color: var(--fjord); }
+.band--fjord .vv-btn--primary:hover { background: var(--surface-raised); }
 
 @media (max-width: 899px) {
   .grid { row-gap: var(--space-6); }
-  .section, .band { padding-top: var(--space-12); padding-bottom: var(--space-12); }
+  .section, .band, .section--roomy, .band--roomy { padding-top: var(--space-12); padding-bottom: var(--space-12); }
 }
 @media (max-width: 639px) {
   .wrap { padding-left: var(--space-4); padding-right: var(--space-4); }
@@ -117,30 +142,35 @@ p, li, dd { text-wrap: pretty; }
 }
 .site-nav a[aria-current="page"] { color: var(--ink); border-bottom-color: var(--fjord); }
 .lang-switch { border-left: 1px solid var(--line); padding-left: var(--space-6); }
+/* On the home page the header sits on the sand of the title field */
+.site-header--sand { background: var(--sand); border-bottom-color: transparent; }
+.site-header--sand .site-nav a { color: var(--ink); }
+.site-header--sand .lang-switch { border-left-color: var(--line-strong); }
 @media (max-width: 639px) {
   .site-nav ul { gap: var(--space-2) var(--space-4); }
   .lang-switch { padding-left: var(--space-4); }
 }
 
-/* ---------- Hero: headline beside the cover composition ---------- */
-.hero { overflow: hidden; }
-.hero > .wrap { align-items: stretch; row-gap: 0; }
-.hero__text { padding-top: var(--space-24); padding-bottom: var(--space-24); }
-.hero__text .lead { margin-top: var(--space-6); }
-.hero__text .lead + p { margin-top: var(--space-4); }
+/* ---------- Hero: the deck's title slide ---------- */
+.hero { background: var(--sand); color: var(--ink); display: flex; align-items: center; min-height: min(calc(100vh - 73px), 880px); overflow: hidden; }
+.hero > .wrap { align-items: center; padding-top: var(--space-16); padding-bottom: var(--space-24); }
+.hero__sub { font-size: 26px; line-height: 32px; margin-top: var(--space-4); max-width: 20em; }
+.hero__text .lead { margin-top: var(--space-8); max-width: 34em; }
+.hero__status { margin-top: var(--space-6); font-size: 14px; line-height: 20px; font-weight: 500; }
 .actions { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-3) var(--space-4); margin-top: var(--space-8); }
-.hero__art { position: relative; min-height: 440px; }
-/* The sand field starts at 60% of the art and runs off the right edge of the page */
-.hero__art::before { content: ""; position: absolute; top: 0; bottom: 0; left: 60%; width: 100vw; background: var(--sand); }
-.hero__art svg { position: absolute; left: 0; bottom: 0; width: 100%; height: auto; overflow: visible; }
-.art-fjord { fill: var(--fjord); }
+.cairn-art svg { width: 100%; height: auto; overflow: visible; }
+.hero__cairn { justify-self: end; width: 100%; max-width: 380px; }
 .art-ink { fill: var(--ink); }
+.art-fjord { fill: var(--fjord); }
 .art-slate { fill: var(--slate); }
+.art-stone { fill: var(--line-strong); }
 .art-clay { fill: var(--clay); }
+.art-soft { fill: var(--fjord-soft); }
 @media (max-width: 899px) {
-  .hero__text { padding-top: var(--space-16); padding-bottom: var(--space-12); }
-  .hero__art { min-height: 0; max-width: 480px; }
-  .hero__art svg { position: relative; }
+  .hero { min-height: 0; }
+  .hero > .wrap { padding-top: var(--space-12); padding-bottom: var(--space-12); }
+  .hero__sub { font-size: 19px; line-height: 26px; }
+  .hero__cairn { max-width: 220px; justify-self: start; margin-top: var(--space-4); }
 }
 
 /* ---------- Page head on inner pages, with a cairn waymark standing on the rule ---------- */
@@ -162,7 +192,7 @@ p, li, dd { text-wrap: pretty; }
   .waymark { display: none; }
 }
 
-/* ---------- Stacked blocks: a rule on top, like a stone laid on another ---------- */
+/* ---------- Blocks and cards ---------- */
 .block { border-top: 1px solid var(--line-strong); padding-top: var(--space-4); }
 .block > * + * { margin-top: var(--space-2); }
 .block h3 + p { margin-top: var(--space-3); }
@@ -172,17 +202,24 @@ p, li, dd { text-wrap: pretty; }
 .card { background: var(--surface-raised); border: 1px solid var(--line); border-radius: var(--radius-md); padding: var(--space-6); }
 .card > * + * { margin-top: var(--space-3); }
 .card > .vv-icon { display: block; color: var(--ink-muted); }
+.card > .vv-label + h3, .on-fjord > .vv-label + h3 { margin-top: var(--space-2); }
 
 /* Status note: where the products stand, set in a sunken well */
 .note { display: flex; align-items: flex-start; gap: var(--space-3); max-width: 38em; box-sizing: border-box; padding: var(--space-4); background: var(--surface-sunken); border-radius: var(--radius-md); font-weight: 500; }
 .note .vv-icon { color: var(--ink-muted); margin-top: 2px; }
 
-/* ---------- The problem: three figures, each with a small chart standing on its rule ---------- */
-.fact { display: flex; flex-direction: column; }
-.fact__chart { height: 104px; display: flex; align-items: flex-end; padding-bottom: 4px; border-bottom: 1px solid var(--line-strong); margin-bottom: var(--space-4); }
-.fact .vv-figure { color: var(--ink); }
-.fact > p + p { margin-top: var(--space-2); }
-.fact > .source { margin-top: var(--space-3); }
+/* ---------- The problem: three figures, the third on fjord ---------- */
+.stat { display: flex; flex-direction: column; box-sizing: border-box; padding: var(--space-6); border-radius: var(--radius-md); background: var(--surface-raised); border: 1px solid var(--line); }
+.stat.on-fjord { background: var(--fjord); border-color: var(--fjord); }
+.stat__chart { height: 104px; display: flex; align-items: flex-end; margin-bottom: var(--space-6); }
+.stat__unit { font-size: 19px; line-height: 26px; font-weight: 500; }
+.stat__text { margin-top: var(--space-3); }
+@media (min-width: 900px) {
+  /* A figure without a unit line keeps the same text start as its neighbours */
+  .stat .figure-xl + .stat__text { margin-top: calc(var(--space-3) + 26px); }
+}
+.stat .source { margin-top: auto; padding-top: var(--space-4); }
+.stat.on-fjord .source { color: inherit; }
 /* One proposal in ten */
 .tally { display: grid; grid-template-columns: repeat(10, minmax(0, 1fr)); gap: 4px; width: 100%; }
 .tally i { height: 16px; box-sizing: border-box; border: 1px solid var(--line-strong); border-radius: var(--radius-sm); }
@@ -192,31 +229,68 @@ p, li, dd { text-wrap: pretty; }
 .span-bar i { box-sizing: border-box; border-radius: var(--radius-sm); }
 .span-bar i:first-child { flex: 3; background: var(--fjord); }
 .span-bar i:last-child { flex: 2; background: var(--fjord-soft); border: 1px dashed var(--fjord); }
-/* Ten proposals, one funded */
+/* Ten proposals for every grant, drawn on the fjord card */
 .span-stack { display: grid; gap: 2px; width: 100%; }
 .span-stack .span-bar { height: 8px; }
 .span-stack .span-bar i:first-child { background: var(--slate); }
-.span-stack .span-bar i:last-child { background: var(--line); border: 0; }
-.span-stack .span-bar.on i:first-child { background: var(--fjord); }
-.span-stack .span-bar.on i:last-child { background: var(--fjord-soft); border: 1px dashed var(--fjord); }
+.span-stack .span-bar i:last-child { background: transparent; border: 1px solid var(--slate); }
+.span-stack .span-bar.on i:first-child { background: var(--on-fjord); }
+.span-stack .span-bar.on i:last-child { background: transparent; border: 1px dashed var(--on-fjord); }
 @media (max-width: 899px) {
-  .fact__chart { height: auto; padding-top: var(--space-2); }
+  .stat__chart { height: auto; }
 }
 
-/* ---------- The products: the phase track as the skeleton of the section ---------- */
-.route.vv-phases { grid-template-columns: 7fr 3fr 2fr; }
-.route .vv-phase { padding-right: var(--space-6); }
-.route .vv-phase:last-child { padding-right: 0; }
-.route .vv-phase > p { margin-top: var(--space-4); }
-.route__ways { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-4); margin-top: var(--space-6); }
-.route__ways + p { max-width: 38em; }
+/* ---------- The statement: navigation before acceleration ---------- */
+.statement .wrap { row-gap: var(--space-8); }
+.statement__mark { display: block; width: 64px; height: 24px; border-radius: var(--radius-stone); background: var(--clay); }
+.statement .lead { max-width: 34em; }
+.statement__sub { font-size: 26px; line-height: 32px; }
 @media (max-width: 899px) {
-  .route.vv-phases { grid-template-columns: minmax(0, 1fr); row-gap: var(--space-8); }
-  .route .vv-phase { padding-right: 0; }
+  .statement__sub { font-size: 19px; line-height: 26px; }
 }
+
+/* ---------- The solution: two steps and what they could buy ---------- */
+.solution { align-items: stretch; }
+.steps2 { display: grid; gap: var(--space-4); align-content: start; }
+.step { display: grid; grid-template-columns: minmax(0, 1fr) auto; column-gap: var(--space-6); row-gap: var(--space-2); align-items: baseline; }
+.step > * + * { margin-top: 0; }
+.step > .vv-label, .step > p:last-child { grid-column: 1 / -1; }
+.step__via { font-size: 14px; line-height: 20px; font-weight: 600; color: var(--fjord); }
+.sum { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: var(--space-2) var(--space-4); align-items: center; padding: var(--space-6); background: var(--surface-sunken); border-radius: var(--radius-md); }
+.sum__label { font-size: 14px; line-height: 20px; font-weight: 600; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.sum__bars { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 4px; }
+.sum__bars i { position: relative; height: 20px; box-sizing: border-box; border-radius: var(--radius-sm); background: var(--slate); }
+.sum__bars i.kept { background: var(--fjord); }
+.sum__bars i.dropped { background: transparent; border: 1px dashed var(--line-strong); }
+.sum__line { grid-column: 1 / -1; margin-top: var(--space-2); font-weight: 500; }
+.payoff { display: flex; flex-direction: column; box-sizing: border-box; height: 100%; padding: var(--space-8); }
+.payoff .display-xl { margin-top: var(--space-6); font-variant-numeric: tabular-nums; }
+.payoff__unit { font-size: 26px; line-height: 32px; font-weight: 600; margin-top: var(--space-2); }
+.payoff__if { margin-top: var(--space-2); margin-bottom: var(--space-8); font-size: 19px; line-height: 26px; }
+.payoff__foot { margin-top: auto; padding-top: var(--space-4); border-top: 1px solid var(--slate); font-size: 14px; line-height: 20px; }
 @media (max-width: 639px) {
-  .vv-phases { grid-template-columns: minmax(0, 1fr); row-gap: var(--space-6); }
-  .route__ways { grid-template-columns: minmax(0, 1fr); }
+  .step { grid-template-columns: minmax(0, 1fr); }
+  .payoff { padding: var(--space-6); }
+}
+
+/* ---------- The product: two ways in, one verdict, then a review ---------- */
+.flow { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-6); align-items: stretch; list-style: none; margin: 0; padding: 0; }
+.flow__in { display: grid; gap: var(--space-4); }
+.flow__verdict { box-sizing: border-box; padding: var(--space-8) var(--space-6); display: flex; flex-direction: column; }
+.flow__verdict > * + * { margin-top: var(--space-3); }
+.flow__verdict .h2 { margin-top: var(--space-2); }
+.loop { display: flex; align-items: flex-start; gap: var(--space-3); margin-top: var(--space-6); padding: var(--space-4) var(--space-6); background: var(--surface-sunken); border-radius: var(--radius-md); }
+.loop .vv-icon { color: var(--fjord); margin-top: 2px; }
+.card--later { background: transparent; border-style: dashed; border-color: var(--line-strong); color: var(--ink-muted); }
+.cairn-row { display: flex; flex-wrap: wrap; align-items: flex-end; gap: var(--space-3) var(--space-4); }
+.flow__verdict > .cairn-row { margin-top: auto; padding-top: var(--space-8); }
+.vv-cairn.cairn-md { width: 44px; gap: 3px; }
+.vv-cairn.cairn-md i { height: 10px; box-sizing: border-box; }
+.vv-cairn.cairn-md i:nth-child(1) { width: 22px; }
+.vv-cairn.cairn-md i:nth-child(2) { width: 32px; }
+.vv-cairn.cairn-md i:nth-child(3) { width: 44px; }
+@media (max-width: 899px) {
+  .flow { grid-template-columns: minmax(0, 1fr); gap: var(--space-4); }
 }
 
 /* ---------- Example verdict, staged on the fjord band ---------- */
@@ -256,23 +330,36 @@ p, li, dd { text-wrap: pretty; }
   .vv-cairn.cairn-lg { align-self: center; }
 }
 
-/* ---------- Closing invitation: a sand band with a cairn standing on the footer ---------- */
-.closing { position: relative; overflow: hidden; }
+/* ---------- Proof: the calibration sketch and three steps ---------- */
+.plot svg { width: 100%; height: auto; overflow: visible; }
+.plot text { font-family: var(--font-sans); font-size: 12px; fill: var(--ink-muted); }
+.plot .plot__key { font-weight: 600; fill: var(--ink); }
+.plot__axis { stroke: var(--line-strong); stroke-width: 1.5; fill: none; }
+.plot__diag { stroke: var(--slate); stroke-width: 1.5; stroke-dasharray: 8 6; fill: none; }
+.plot__dot { fill: var(--fjord); }
+.plot__dot--key { fill: var(--clay); }
+.plot p { margin-top: var(--space-6); max-width: 30em; }
+.proof-steps { display: grid; gap: var(--space-4); list-style: none; margin: 0; padding: 0; counter-reset: proof; align-content: start; }
+.proof-steps li { counter-increment: proof; display: grid; grid-template-columns: 48px minmax(0, 1fr); gap: var(--space-4); box-sizing: border-box; padding: var(--space-6); border-radius: var(--radius-md); background: var(--surface-raised); border: 1px solid var(--line); }
+.proof-steps li::before { content: counter(proof); font-size: 32px; line-height: 36px; font-weight: 500; letter-spacing: -0.01em; font-variant-numeric: tabular-nums; color: var(--fjord); }
+.proof-steps li.on-fjord { background: var(--fjord); border-color: var(--fjord); }
+.proof-steps li.on-fjord::before { color: inherit; }
+.proof-steps h3 + p { margin-top: var(--space-2); }
+
+/* ---------- Closing: the deck's last slide ---------- */
+.closing .wrap { align-items: center; }
+.closing h2 span { display: block; }
+.closing__ask { margin-top: var(--space-12); }
+.closing__ask .lead { margin-top: var(--space-3); max-width: 30em; }
 .closing .actions { margin-top: var(--space-6); }
-.closing__cairn { position: absolute; right: max(var(--space-6), calc((100% - 1216px) / 2 + var(--space-6))); bottom: 4px; display: flex; flex-direction: column; align-items: center; gap: 4px; }
-.closing__cairn i { display: block; height: var(--space-8); border-radius: var(--radius-stone); background: var(--fjord); }
-.closing__cairn i:nth-child(1) { width: 48px; }
-.closing__cairn i:nth-child(2) { width: 96px; }
-.closing__cairn i:nth-child(3) { width: 144px; }
+.closing__cairn { justify-self: end; width: 100%; max-width: 320px; }
 @media (max-width: 899px) {
-  .closing { padding-bottom: calc(var(--space-12) + 120px); }
-}
-@media (max-width: 639px) {
-  .closing__cairn { right: var(--space-4); }
+  .closing__cairn { max-width: 200px; justify-self: start; }
+  .closing__ask { margin-top: var(--space-8); }
 }
 
 /* ---------- How it works ---------- */
-/* What goes in, and the founder's credentials: a specification list */
+/* What goes in: a specification list */
 .spec { border-top: 1px solid var(--line-strong); }
 .spec > div { display: grid; grid-template-columns: 208px minmax(0, 1fr); column-gap: var(--space-6); padding-top: var(--space-4); padding-bottom: var(--space-4); border-bottom: 1px solid var(--line); }
 .spec dt { display: flex; align-items: center; gap: var(--space-2); font-size: 19px; line-height: 26px; font-weight: 600; }
@@ -355,29 +442,37 @@ p, li, dd { text-wrap: pretty; }
 @keyframes settle { from { opacity: 0; transform: translateY(-6px); } }
 @keyframes fade { from { opacity: 0; } }
 
-/* Hero and page heads on load: the text, then the stones, bottom stone first */
-.hero__text > h1, .hero__text > p, .hero__text > .actions, .page-head h1, .page-head .lead,
-.hero__art .stone, .waymark i {
+/* Hero and page heads on load: the text, then the cairn, bottom stone first */
+.hero__text > *, .page-head h1, .page-head .lead, .hero__cairn .stone, .waymark i {
   animation: settle var(--dur-base) var(--ease-out) backwards;
 }
-.hero__text > .lead, .page-head .lead { animation-delay: 60ms; }
-.hero__text > .lead + p { animation-delay: 110ms; }
-.hero__text > .actions { animation-delay: 150ms; }
-.hero__art .s1 { animation-delay: 180ms; }
-.hero__art .s2 { animation-delay: 250ms; }
-.hero__art .s3 { animation-delay: 320ms; }
-.hero__art .s4 { animation-delay: 280ms; }
-.hero__art .s5 { animation-delay: 350ms; }
-.hero__art .s6 { animation-delay: 420ms; }
+.hero__text > :nth-child(2), .page-head .lead { animation-delay: 60ms; }
+.hero__text > :nth-child(3) { animation-delay: 110ms; }
+.hero__text > :nth-child(4) { animation-delay: 150ms; }
+.hero__text > :nth-child(5) { animation-delay: 180ms; }
+.hero__cairn .s1 { animation-delay: 160ms; }
+.hero__cairn .s2 { animation-delay: 240ms; }
+.hero__cairn .s3 { animation-delay: 320ms; }
+.hero__cairn .s4 { animation-delay: 400ms; }
+.hero__cairn .s5 { animation-delay: 480ms; }
 .waymark i:nth-child(3) { animation-delay: 120ms; }
 .waymark i:nth-child(2) { animation-delay: 190ms; }
 .waymark i:nth-child(1) { animation-delay: 260ms; }
 
-/* Phase track: the stops land on the line left to right */
-.js .vv-phases[data-reveal] .vv-phase { opacity: 0; transform: translateY(-6px); transition: opacity var(--dur-fast) var(--ease-out), transform var(--dur-fast) var(--ease-out); }
-.js .vv-phases[data-reveal].is-in .vv-phase { opacity: 1; transform: none; }
-.js .vv-phases[data-reveal] .vv-phase:nth-child(2) { transition-delay: 70ms; }
-.js .vv-phases[data-reveal] .vv-phase:nth-child(3) { transition-delay: 130ms; }
+/* Groups that settle once when they scroll into view: children in order */
+.js [data-reveal="group"] > * { opacity: 0; transform: translateY(-6px); transition: opacity var(--dur-base) var(--ease-out), transform var(--dur-base) var(--ease-out); }
+.js [data-reveal="group"].is-in > * { opacity: 1; transform: none; }
+.js [data-reveal="group"] > :nth-child(2) { transition-delay: 70ms; }
+.js [data-reveal="group"] > :nth-child(3) { transition-delay: 130ms; }
+.js [data-reveal="group"] > :nth-child(4) { transition-delay: 180ms; }
+.js [data-reveal="group"] > :nth-child(5) { transition-delay: 220ms; }
+
+/* The solution: three of six proposals fade to outlines */
+.js .sum[data-reveal] .dropped::after { content: ""; position: absolute; inset: -1px; border-radius: inherit; background: var(--slate); opacity: 1; transition: opacity var(--dur-base) var(--ease-out); }
+.js .sum[data-reveal].is-in .dropped::after { opacity: 0; }
+.js .sum[data-reveal] .dropped:nth-child(4)::after { transition-delay: 250ms; }
+.js .sum[data-reveal] .dropped:nth-child(5)::after { transition-delay: 330ms; }
+.js .sum[data-reveal] .dropped:nth-child(6)::after { transition-delay: 410ms; }
 
 /* Example verdict: the band fades in, the cairn is built bottom-up, the meters fill */
 .js .vv-verdict[data-reveal] .vv-verdict__head { opacity: 0; transition: opacity var(--dur-base) var(--ease-out); }
@@ -401,39 +496,44 @@ p, li, dd { text-wrap: pretty; }
 .js .vv-verdict[data-reveal] .vv-meter__track span:nth-child(9)::after { transition-delay: 280ms; }
 .js .vv-verdict[data-reveal] .vv-meter__track span:nth-child(10)::after { transition-delay: 300ms; }
 
-/* Five verdicts: the tiles land left to right */
-.js .verdicts[data-reveal] .verdict-tile { opacity: 0; transform: translateY(-6px); transition: opacity var(--dur-fast) var(--ease-out), transform var(--dur-fast) var(--ease-out); }
-.js .verdicts[data-reveal].is-in .verdict-tile { opacity: 1; transform: none; }
-.js .verdicts[data-reveal] .verdict-tile:nth-child(2) { transition-delay: 50ms; }
-.js .verdicts[data-reveal] .verdict-tile:nth-child(3) { transition-delay: 90ms; }
-.js .verdicts[data-reveal] .verdict-tile:nth-child(4) { transition-delay: 120ms; }
-.js .verdicts[data-reveal] .verdict-tile:nth-child(5) { transition-delay: 150ms; }
+/* Calibration sketch: the dots appear along the line */
+.js .plot[data-reveal] .plot__dot { opacity: 0; transition: opacity var(--dur-base) var(--ease-out); }
+.js .plot[data-reveal].is-in .plot__dot { opacity: 1; }
+.js .plot[data-reveal] .plot__dot:nth-of-type(2) { transition-delay: 60ms; }
+.js .plot[data-reveal] .plot__dot:nth-of-type(3) { transition-delay: 120ms; }
+.js .plot[data-reveal] .plot__dot:nth-of-type(4) { transition-delay: 180ms; }
+.js .plot[data-reveal] .plot__dot:nth-of-type(5) { transition-delay: 240ms; }
+.js .plot[data-reveal] .plot__dot:nth-of-type(6) { transition-delay: 300ms; }
+.js .plot[data-reveal] .plot__dot:nth-of-type(7) { transition-delay: 360ms; }
 
-/* The closing cairn settles when the invitation scrolls into view */
-.js .closing[data-reveal] .closing__cairn i { opacity: 0; transform: translateY(-6px); transition: opacity var(--dur-base) var(--ease-out), transform var(--dur-base) var(--ease-out); }
-.js .closing[data-reveal].is-in .closing__cairn i { opacity: 1; transform: none; }
-.js .closing[data-reveal] .closing__cairn i:nth-child(2) { transition-delay: 70ms; }
-.js .closing[data-reveal] .closing__cairn i:nth-child(1) { transition-delay: 140ms; }
+/* The closing cairn is built when the last band scrolls into view */
+.js .closing__cairn[data-reveal] .stone { opacity: 0; transform: translateY(-6px); transition: opacity var(--dur-base) var(--ease-out), transform var(--dur-base) var(--ease-out); }
+.js .closing__cairn[data-reveal].is-in .stone { opacity: 1; transform: none; }
+.js .closing__cairn[data-reveal] .s2 { transition-delay: 80ms; }
+.js .closing__cairn[data-reveal] .s3 { transition-delay: 160ms; }
+.js .closing__cairn[data-reveal] .s4 { transition-delay: 240ms; }
+.js .closing__cairn[data-reveal] .s5 { transition-delay: 320ms; }
 
 /* The confirmation that replaces the form fades in */
 .form-sent { animation: fade var(--dur-base) var(--ease-out); }
 
 /* Print: nothing waits for a scroll or an animation */
 @media print {
-  .hero__text > h1, .hero__text > p, .hero__text > .actions, .page-head h1, .page-head .lead, .hero__art .stone, .waymark i, .form-sent { animation: none; }
-  .js .vv-phases[data-reveal] .vv-phase,
-  .js .verdicts[data-reveal] .verdict-tile,
-  .js .closing[data-reveal] .closing__cairn i,
+  .hero__text > *, .page-head h1, .page-head .lead, .hero__cairn .stone, .waymark i, .form-sent { animation: none; }
+  .js [data-reveal="group"] > *,
+  .js .closing__cairn[data-reveal] .stone,
+  .js .plot[data-reveal] .plot__dot,
   .js .vv-verdict[data-reveal] .vv-verdict__head,
   .js .vv-verdict[data-reveal] .vv-verdict__head .vv-cairn i { opacity: 1; transform: none; transition: none; }
   .js .vv-verdict[data-reveal] .vv-meter__track span.on::after { opacity: 1; transition: none; }
+  .js .sum[data-reveal] .dropped::after { opacity: 0; transition: none; }
+  .hero { min-height: 0; }
 }
 
 /* Reduced motion: keep the fades, drop the movement */
 @media (prefers-reduced-motion: reduce) {
-  .hero__text > h1, .hero__text > p, .hero__text > .actions, .page-head h1, .page-head .lead, .hero__art .stone, .waymark i { animation-name: fade; }
-  .js .vv-phases[data-reveal] .vv-phase,
-  .js .verdicts[data-reveal] .verdict-tile,
-  .js .closing[data-reveal] .closing__cairn i,
+  .hero__text > *, .page-head h1, .page-head .lead, .hero__cairn .stone, .waymark i { animation-name: fade; }
+  .js [data-reveal="group"] > *,
+  .js .closing__cairn[data-reveal] .stone,
   .js .vv-verdict[data-reveal] .vv-verdict__head .vv-cairn i { transform: none; }
 }
