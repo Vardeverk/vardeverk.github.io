@@ -44,7 +44,8 @@ If `internal/` is missing, stop and ask the user for it. Do not rebuild it from 
 | Path | What it is |
 |---|---|
 | `CLAUDE.md` | Purpose, status, rules, and this index |
-| `.gitignore` | Keeps `internal/` out of the repository |
+| `.gitignore` | Keeps `internal/`, local tool state, and test screenshots out of the repository |
+| `.gitattributes` | Keeps line endings LF and marks fonts and images binary |
 | `content/site-plan.md` | Pages, sections, navigation, URLs, and what each section is for |
 | `content/copy-en.md` | English text for every page, with the source of each block |
 | `content/copy-no.md` | Norwegian text for every page, with the source of each block |
@@ -53,8 +54,17 @@ If `internal/` is missing, stop and ask the user for it. Do not rebuild it from 
 | `content/facts.md` | Every figure the site may state, with wording, source, and check date |
 | `content/contact.md` | How the contact address, the form, and the privacy note work |
 | `references/website.bib` | Sources for `content/facts.md`, in BibTeX |
-| `site/` | The published website |
-| `.github/workflows/` | GitHub Pages deployment of `site/` |
+| `site/` | The published website: five pages per language, Norwegian at the root and English under `en/`, plus `404.html` for both languages, `sitemap.xml`, and `robots.txt` |
+| `site/assets/tokens.css`, `site/assets/bundle.css` | Copies of the design system's tokens and component bundle. Do not edit; replace from `internal/design-system/` |
+| `site/assets/site.css` | The site's own styles: fonts, type scale, grid, header, footer, forms, and the motion section |
+| `site/assets/fonts/` | Schibsted Grotesk, self-hosted as two variable woff2 subsets, with its Open Font License |
+| `site/assets/logos/` | The wordmark and the reversed wordmark. The descriptor lockups are not shipped while the descriptor is unsettled |
+| `site/assets/email-obfuscate.js` | Builds the contact address in the browser from character codes |
+| `site/assets/form.js` | Contact form: error words next to the field, background send, confirmation in place, native fallback |
+| `site/assets/motion.js` | Adds the `js` class and reveals the phase track and the example verdict once they scroll into view |
+| `site/assets/favicon.svg`, `favicon-32.png`, `apple-touch-icon.png`, `og-image.png` | The letter V from the wordmark as favicon; the wordmark on paper as the Open Graph image |
+| `.github/workflows/pages.yml` | GitHub Pages deployment of `site/` only, on push to `main` |
+| `.claude/`, `.impeccable/`, `.playwright-mcp/` | Local tool state and test screenshots, ignored |
 | `internal/` | Local only, not committed |
 | `internal/background.md` | Project background: company, audiences, product status, decisions |
 | `internal/held-back.md` | What stays off the site, why, and when it can be published |
