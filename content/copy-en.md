@@ -1,0 +1,214 @@
+# English copy
+
+Text for the English pages under `/en/`. Each block names its source:
+
+- **DS**: taken from the design system. Use as written.
+- **Deck**: adapted from the master deck. The user has seen the substance, not this wording.
+- **New**: written for the site. Needs the user's approval.
+
+Figures come from `facts.md`. Do not change a number or its wording without changing it there.
+
+Approved by the user on 29 November 2026: every block marked New, and every block marked "New, added for the build".
+
+## Home
+
+### Hero
+
+- Line above the headline: Know before you write. *(DS)*
+- Headline: Find out whether the opportunity is worth pursuing, before you spend months on the proposal. *(DS)*
+- Supporting sentence: Vardeverk tells researchers, and the offices that support them, which funding calls are worth a proposal before the writing starts, and reviews the draft the way a panel would before it goes in. *(DS)*
+- Primary button: Talk to us about a pilot *(New)*
+- Quiet link: See how a verdict is made *(New)*
+
+### The problem
+
+- Heading: Most proposals fail, and each one costs weeks *(Deck)*
+- Figure 1: **About 1 in 10.** The share of proposals funded in the large European individual grants. ERC Starting Grant 2026: 8.8%. MSCA Postdoctoral Fellowships 2025: 9.6%. *(Deck; facts F1, F2)*
+- Figure 2: **30–50 working days.** The time one proposal takes. A study of an Australian national funding round found 34 working days per proposal. A study of Austrian energy research found about 50. *(Deck; facts F3, F4)*
+- Figure 3: **300–500 working days.** The researcher time behind each grant won, when one proposal in ten succeeds. *(Deck; fact F5, arithmetic)*
+- Source line under figure 1: Sources: European Research Council, ERC 2026 Starting Grants results; European Commission, MSCA Postdoctoral Fellowships 2025 results. Each source links to its URL in `references/website.bib` (`erc2026stg`, `msca2025pf`). *(New, added for the build)*
+- Source line under figure 2: Sources: Herbert et al., BMJ Open, 2013; Schweiger, PLOS ONE, 2023. Each source links to its DOI (`herbert2013`, `schweiger2023`). *(New, added for the build)*
+- Source line under figure 3: Arithmetic from the figures above, not a measured figure. *(New, added for the build)*
+- Closing sentence: We expect cheaper drafting to make this harder, not easier. When one more proposal costs little to write, more are sent, and the odds fall. *(Deck)*
+
+### The products
+
+- Heading: Write fewer proposals, and make each one count *(DS, pitch line)*
+- Lead: One verdict, two ways in, then a review. *(Deck)*
+- **Vardeverk Screen. Bring an idea.** A go/no-go verdict on one idea for a named call. You bring half a page and your profile. The automatic verdict will be free. A check by an expert will be paid. *(DS; "half a page and your profile" from Deck)*
+- **Vardeverk Map. Let the calls come to you.** The calls that fit a profile, found by a crawler and scored against it. For a researcher, a regular digest. For a department or a research-support office, a call map. *(DS; Deck)*
+- **The verdict.** Both routes end in one of five verdicts, with an estimated chance of funding, the reasons, and what would change it. *(Deck)*
+- **Vardeverk Review. Before you submit.** An evaluator-style review of the full draft. It is scored against the call's criteria and checked for compliance, and a person signs it off. *(DS; Deck)*
+- **Vardeverk Draft. Later.** Proposal development together with the researcher will follow later. *(DS)*
+- Phase track labels: Verdict · Review · Draft *(DS)*
+- Status line: Vardeverk is in development. Pilots with researchers and research-support offices are planned for 2027. *(New)*
+
+### Example verdict
+
+- Heading: What the researcher gets *(Deck)*
+- Card content and field labels: see `products.md`.
+- Label under the card: Illustrative mock-up with a fictional researcher. Not real output. *(Deck)*
+
+### The five verdicts
+
+- Heading: Five verdicts, never a bare yes or no *(DS, adapted)*
+- The verdicts: Proceed · Proceed with conditions · Strengthen before proceeding · Do not proceed · Insufficient evidence *(DS)*
+- Text: When about one proposal in ten is funded, most honest verdicts are "Strengthen before proceeding" or "Do not proceed". The value lies in the weeks saved, and in knowing what would change the answer. *(Deck)*
+
+### How the verdicts will be checked
+
+- Heading: How we will know the verdicts are right *(Deck)*
+- Text: Of the proposals we give a 20% chance, about one in five should be funded. That is calibration, and it is what we will measure. *(Deck)*
+- Text: We start with past proposals whose outcome is known, funded and unfunded, and ask whether the verdict ranks them as the panels did. Then researchers try it on real ideas. After that, with consent, each funding decision is recorded and the verdict is recalibrated. *(Deck, without quantities or dates)*
+- Text: Calibration needs hundreds of outcomes. Until then every verdict carries a wide range, and says so. *(Deck)*
+- Text: The checks are those used for clinical prediction models: discrimination, calibration, and net benefit. *(Deck)*
+- Status: The verdicts are not yet validated. *(Deck)*
+- The approved status line from "The products" is repeated at the end of the How it works page, since the site plan states the status wherever a product is described.
+
+### Who it is for
+
+- Heading: Who it is for *(New)*
+- **Researchers.** Before the weeks go in: is this idea, for this call, worth a proposal? *(New)*
+- **Departments and research groups.** Which calls fit which members of staff. *(Deck)*
+- **Research-support offices.** Vardeverk extends the reach of a research-support office. It does not replace it. *(Deck)*
+
+### Status and invitation
+
+- Heading: Take part in a pilot *(New)*
+- Text: We are looking for researchers and research-support offices who want to try a verdict on a real idea in 2027. *(New)*
+- Primary button: Talk to us about a pilot *(New)*
+
+### Page title and description
+
+- Title: Vardeverk: know before you write *(New)*
+- Description: Vardeverk tells researchers which funding calls are worth a proposal before the writing starts, and reviews the draft the way a panel would. *(DS, shortened)*
+
+## How it works
+
+- Page heading: How a verdict is made *(Deck)*
+
+### What goes in
+
+- **The idea.** Half a page to two pages. *(Deck)*
+- **The researcher.** A CV, an ORCID iD, and a publication list. *(Deck)*
+- **The call.** A link to the call. Without one, Screen ranks the schemes that fit. *(Deck; confirm that a call is optional, since the design system describes Screen "for a named call")*
+
+### Four steps
+
+1. **Extract.** The inputs become a structured profile. *(Deck)*
+2. **Decide.** A decision model answers closed questions with probabilities. Is it eligible? Is it in scope? How does it score on fit, track record, novelty, and feasibility? *(Deck)*
+3. **Route.** Clear cases get an automatic verdict. Cases in the grey zone go to a person. *(Deck)*
+4. **Explain.** One page: the reasons, the gaps, and what would change the verdict. *(Deck)*
+
+- Text: Two libraries sit underneath. One holds the rules of each funding scheme, kept current and checked by a person. The other holds funded projects from the public databases. *(Deck)*
+- Text: The method combines structured AI analysis with expert review. *(DS)*
+
+### What a verdict shows
+
+In this order: the recommendation; the confidence, as a probability with its range; the supporting evidence, each line traceable to a source; the critical weaknesses; the required actions, or the conditions for proceeding; and the next decision point. *(DS)*
+
+### Automatic and expert-checked
+
+- Text: An automatic verdict is free, and it says that no person has checked it. *(DS)*
+- Text: An expert-checked verdict names who signed it off: the founder for now, former evaluators later. *(DS)*
+
+### Review
+
+- Text: Once you have decided to write, Vardeverk Review reads the full draft the way an evaluation panel would. It scores the draft against the call's criteria, flags what a panel would mark down, and checks compliance. A person signs it off. *(DS; Deck)*
+
+### What Vardeverk does not do
+
+- Text: Vardeverk does not write the proposal. The researcher writes. Vardeverk decides and reviews. *(Deck)*
+- Text: A verdict is an estimate, not a promise of funding. Not every opportunity should go ahead, and a verdict will often say so. *(DS, adapted)*
+
+### Where it starts
+
+- Text: Vardeverk starts with Horizon Europe, including the European Research Council and the Marie Skłodowska-Curie Actions, and with FRIPRO at the Research Council of Norway. Other funders follow. *(Deck, without dates)*
+
+### Your material
+
+Not approved for publication. The user confirms each statement before it appears. Candidates:
+
+- Unpublished ideas are treated as confidential.
+- Material you submit is not used to train models.
+- Pilots start only after a data protection impact assessment.
+
+### Page title and description
+
+- Title: How a verdict is made | Vardeverk *(New)*
+- Description: What goes into a Vardeverk verdict, the four steps behind it, and what it shows. *(New)*
+
+## About
+
+### The name
+
+- Text: A *varde* is the stone cairn that marks the safe route over the mountain. *Verk* is the workshop. *(DS)*
+
+### The company
+
+- Text: Vardeverk builds decision support for research funding. It is based in Oslo. *(New)*
+- Text: Vardeverk tells researchers, and the offices that support them, which funding calls are worth a proposal before the writing starts, and reviews the draft the way a panel would before it goes in. *(DS)*
+
+### Founder
+
+See `people.md`.
+
+### Advisors
+
+- Heading: Advisors *(New)*
+- Names and affiliations as cleared in `internal/advisors.md`.
+
+### Page title and description
+
+- Title: About Vardeverk *(New)*
+- Description: Vardeverk builds decision support for research funding, in Oslo. *(New)*
+
+## Contact
+
+- Page heading: Contact *(New)*
+- Text: Write to us about a pilot, a call you are considering, or a question about Vardeverk. *(New)*
+- Field labels: Name · E-mail · Message *(New)*
+- Button: Send message *(New)*
+- Note under the form: Please do not send unpublished ideas or drafts through this form. *(New)*
+- Note under the form: The form is handled by Formspree. See the privacy page. *(New)*
+- Text before the address: Or write to *(New)*
+- Fallback without JavaScript: Turn on JavaScript to see the e-mail address, or use the form above. *(New)*
+- Confirmation after sending: Thank you. We have received your message and will reply by e-mail. *(New)*
+- Error next to the name field: Please fill in your name. *(New, added for the build)*
+- Error next to the e-mail field: Please enter a valid e-mail address. *(New, added for the build)*
+- Error next to the message field: Please write a message. *(New, added for the build)*
+- Button while the message is being sent: Sending… *(New, added for the build)*
+- Until the Formspree endpoint exists, the page is built but kept out of the navigation and the sitemap, and marked `noindex`. The two "Talk to us about a pilot" buttons link to it.
+- Title: Contact | Vardeverk *(New)*
+- Description: Contact Vardeverk about a pilot or a question. *(New)*
+
+## Privacy
+
+Draft. The user approves it before publication, and should have it checked against Norwegian data protection rules.
+
+- Page heading: Privacy *(New)*
+- **Who is responsible.** Vardeverk is responsible for the personal data described here. Company details are in the footer. *(New; say who is responsible until the company is registered. The second sentence is left out until the footer has the company details.)*
+- **What we collect.** When you use the contact form, we receive your name, your e-mail address, and your message. We use them to reply to you, and for nothing else. *(New)*
+- **Who processes it.** The form is handled by Formspree, which forwards your message to us by e-mail. *(New; add where Formspree stores data once confirmed)*
+- **What the site does not do.** It sets no cookies, and it uses no analytics or tracking. *(New)*
+- **Hosting.** The site is hosted on GitHub Pages. *(New; add what GitHub logs once confirmed)*
+- **How long we keep it.** We keep your message for as long as the conversation needs, and delete it after that. *(New; the user sets the period)*
+- **Your rights.** You can ask to see, correct, or delete what we hold about you. Write to the address on the contact page. You can also complain to the Norwegian Data Protection Authority, Datatilsynet. *(New)*
+- Title: Privacy | Vardeverk *(New)*
+
+## Not found
+
+- Heading: This page does not exist *(New)*
+- Link: Go to the home page *(New)*
+- GitHub Pages serves one `404.html` for the whole site, so the page carries both languages, Norwegian first and English below, each with its own `lang` attribute. Title: Siden finnes ikke · Page not found | Vardeverk *(New, added for the build)*
+
+## Shared
+
+- Header navigation: How it works · About · Contact *(New)*
+- Language switch: Norsk *(New)*
+- Footer: Privacy *(New)*
+- Skip link, first element on every page: Skip to content *(New, added for the build)*
+- Footer contact label, above the address: Contact *(New, added for the build)*
+- Footer fallback without JavaScript: Turn on JavaScript to see the e-mail address. *(New, added for the build)*
+- Navigation landmark name, not visible: Main *(New, added for the build)*
+- Open Graph image on every page: the wordmark centred on paper, 1200 by 630 px, no other text. Open Graph title and description reuse the page title and description.

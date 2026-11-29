@@ -1,0 +1,4 @@
+# Local-only working material. Never commit, never force-add.
+internal/
+
+.DS_Store
