@@ -40,7 +40,10 @@ h3, .h3 { font-size: 19px; line-height: 26px; font-weight: 600; }
 .muted { color: var(--ink-muted); }
 .prose { max-width: 38em; }
 .block p, .card p { max-width: 38em; }
-h1, h2, h3, .h1, .h2, .h3, .display { text-wrap: balance; }
+h1, h2, h3, .h1, .h2, .h3, .display { text-wrap: balance; hyphens: auto; }
+/* Long compounds, addresses, and URLs break only when nothing else fits */
+body { overflow-wrap: anywhere; }
+.vv-verdict__body > * { min-width: 0; }
 p, li { text-wrap: pretty; }
 .prose > * + * { margin-top: var(--space-4); }
 .prose ul, .prose ol { padding-left: 20px; }
