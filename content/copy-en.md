@@ -118,7 +118,7 @@ Not taken from the deck, because held back: the evidence slide, the competition 
 ### What goes in
 
 - **The idea.** Half a page to two pages. *(Deck)*
-- **The researcher.** A CV, an ORCID iD, and a publication list. *(Deck)*
+- **The researcher.** A CV, an ORCID, a publication list, a LinkedIn profile, or a Google Scholar profile. One or more of these. *(Deck; widened by the user on 29 November 2026)*
 - **The call.** A link to the call. Without one, Screen ranks the schemes that fit. *(Deck; confirm that a call is optional, since the design system describes Screen "for a named call")*
 
 ### Four steps

@@ -117,7 +117,7 @@ The Norwegian home page follows the same story as the English one, in the measur
 ### What goes in
 
 - **Ideen.** En halv til to sider. *(Translated)*
-- **Forskeren.** CV, ORCID-iD og publikasjonsliste. *(Translated)*
+- **Forskeren.** CV, ORCID, publikasjonsliste, LinkedIn-profil eller Google Scholar-profil. Én eller flere av disse. *(Translated)*
 - **Utlysningen.** En lenke til utlysningen. Uten lenke rangerer Screen ordningene som passer. *(Translated; confirm that a call is optional)*
 
 ### Four steps
