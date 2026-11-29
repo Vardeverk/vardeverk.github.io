@@ -111,6 +111,8 @@ The Norwegian home page follows the same story as the English one, in the measur
 ## How it works
 
 - Page heading: Slik blir en vurdering til *(Translated)*
+- Line under the heading: the page description below. *(Approved)*
+- Since 29 November 2026 the section "What Vardeverk does not do" is set as a statement band, with the same sentences and no heading above them. The page closes with the invitation from the home page, unchanged.
 
 ### What goes in
 
@@ -176,12 +178,19 @@ Not approved for publication. The user confirms each statement before it appears
 
 ### Founder
 
-See `people.md`.
+- Heading: Grunnlegger *(Translated)*
+- The name, the LinkedIn link, the two opening sentences, the four points, and the credentials are in `people.md`. The four points are pending approval.
 
 ### Advisors
 
 - Heading: Rådgivere *(Translated)*
-- Names and affiliations as cleared in `internal/advisors.md`.
+- Names, degrees, role lines, biographies, and LinkedIn links are in `people.md`, pending approval by the user and by each advisor.
+- Note under the list: Rådgiverne gir råd som privatpersoner. Arbeidsgiverne er oppgitt for å identifisere dem, og står ikke bak Vardeverk. *(Translated; pending approval)*
+- Link text: LinkedIn. Accessible name: the person's name and "på LinkedIn". Text alternative of a portrait: "Portrett av" and the name. *(Translated)*
+
+### Closing band
+
+- The invitation from the home page, unchanged: Bli med på en pilot · Vi ser etter forskere og forskningsstøttekontorer som vil prøve en vurdering på en reell idé i 2027. · Snakk med oss om en pilot *(Approved on the home page)*
 
 ### Page title and description
 

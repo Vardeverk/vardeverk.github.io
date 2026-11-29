@@ -21,7 +21,7 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Vardeverk">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#f5f3ee">
+<meta name="theme-color" content="#ddd0ba">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/assets/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
@@ -30,10 +30,11 @@
 <link rel="stylesheet" href="/assets/bundle.css">
 <link rel="stylesheet" href="/assets/site.css">
 <script src="/assets/email-obfuscate.js" defer></script>
+<script src="/assets/motion.js" defer></script>
 </head>
 <body class="vv-root">
 <a class="skip-link" href="#main">Skip to content</a>
-<header class="site-header">
+<header class="site-header site-header--sand">
   <div class="wrap">
     <a class="brand" href="/en/"><img src="/assets/logos/vardeverk-wordmark.svg" alt="Vardeverk" width="141" height="22"></a>
     <nav class="site-nav" aria-label="Main">
@@ -48,39 +49,51 @@
 
 <main id="main" tabindex="-1">
 
-  <section class="page-head">
+  <section class="title-field">
     <div class="wrap grid">
-      <div class="col-7">
-        <h1>How a verdict is made</h1>
+      <div class="title-field__text">
+        <h1 class="display">How a verdict is made</h1>
+        <p class="lead">What goes into a Vardeverk verdict, the four steps behind it, and what it shows.</p>
       </div>
       <div class="waymark" aria-hidden="true"><i></i><i></i><i></i></div>
     </div>
   </section>
 
-  <section class="section" aria-labelledby="inputs-h">
-    <div class="wrap grid">
-      <h2 id="inputs-h" class="rail__head">What goes in</h2>
-      <div class="rail__body">
-        <dl class="spec">
-          <div><dt><span class="vv-icon vv-icon--document" aria-hidden="true"></span>The idea</dt><dd>Half a page to two pages.</dd></div>
-          <div><dt><span class="vv-icon vv-icon--researcher" aria-hidden="true"></span>The researcher</dt><dd>A CV, an ORCID iD, and a publication list.</dd></div>
-          <div><dt><span class="vv-icon vv-icon--call" aria-hidden="true"></span>The call</dt><dd>A link to the call. Without one, Screen ranks the schemes that fit.</dd></div>
-        </dl>
+  <section class="section section--roomy" aria-labelledby="inputs-h">
+    <div class="wrap">
+      <h2 id="inputs-h" class="section__head">What goes in</h2>
+      <div class="grid" data-reveal="group">
+        <div class="col-4 card">
+          <span class="vv-icon vv-icon--24 vv-icon--document" aria-hidden="true"></span>
+          <h3>The idea</h3>
+          <p>Half a page to two pages.</p>
+        </div>
+        <div class="col-4 card">
+          <span class="vv-icon vv-icon--24 vv-icon--researcher" aria-hidden="true"></span>
+          <h3>The researcher</h3>
+          <p>A CV, an ORCID iD, and a publication list.</p>
+        </div>
+        <div class="col-4 card">
+          <span class="vv-icon vv-icon--24 vv-icon--call" aria-hidden="true"></span>
+          <h3>The call</h3>
+          <p>A link to the call. Without one, Screen ranks the schemes that fit.</p>
+        </div>
       </div>
     </div>
   </section>
 
-  <section class="section" aria-labelledby="steps-h">
-    <div class="wrap grid">
-      <h2 id="steps-h" class="rail__head">Four steps</h2>
-      <div class="rail__body">
-        <ol class="steps">
-          <li><div><h3>Extract</h3><p>The inputs become a structured profile.</p></div></li>
-          <li><div><h3>Decide</h3><p>A decision model answers closed questions with probabilities. Is it eligible? Is it in scope? How does it score on fit, track record, novelty, and feasibility?</p></div></li>
-          <li><div><h3>Route</h3><p>Clear cases get an automatic verdict. Cases in the grey zone go to a person.</p></div></li>
-          <li><div><h3>Explain</h3><p>One page: the reasons, the gaps, and what would change the verdict.</p></div></li>
-        </ol>
-        <div class="prose mt-6">
+  <section class="section section--roomy" aria-labelledby="steps-h">
+    <div class="wrap">
+      <h2 id="steps-h" class="section__head">Four steps</h2>
+      <ol class="step-row" data-reveal="group">
+        <li><h3>Extract</h3><p>The inputs become a structured profile.</p></li>
+        <li><h3>Decide</h3><p>A decision model answers closed questions with probabilities. Is it eligible? Is it in scope? How does it score on fit, track record, novelty, and feasibility?</p></li>
+        <li><h3>Route</h3><p>Clear cases get an automatic verdict. Cases in the grey zone go to a person.</p></li>
+        <li><h3>Explain</h3><p>One page: the reasons, the gaps, and what would change the verdict.</p></li>
+      </ol>
+      <div class="slab">
+        <span class="vv-icon vv-icon--knowledge-base" aria-hidden="true"></span>
+        <div>
           <p>Two libraries sit underneath. One holds the rules of each funding scheme, kept current and checked by a person. The other holds funded projects from the public databases.</p>
           <p>The method combines structured AI analysis with expert review.</p>
         </div>
@@ -88,7 +101,7 @@
     </div>
   </section>
 
-  <section class="section" aria-labelledby="shows-h">
+  <section class="section section--roomy" aria-labelledby="shows-h">
     <div class="wrap grid">
       <h2 id="shows-h" class="rail__head">What a verdict shows</h2>
       <div class="rail__body">
@@ -118,7 +131,7 @@
     </div>
   </section>
 
-  <section class="section" aria-labelledby="kinds-h">
+  <section class="section section--roomy" aria-labelledby="kinds-h">
     <div class="wrap grid">
       <h2 id="kinds-h" class="rail__head">Automatic and expert-checked</h2>
       <div class="rail__body">
@@ -136,37 +149,55 @@
     </div>
   </section>
 
-  <section class="section" aria-labelledby="review-h">
+  <section class="section section--roomy" aria-labelledby="review-h">
     <div class="wrap grid">
       <h2 id="review-h" class="rail__head">Vardeverk Review</h2>
       <div class="rail__body">
         <div class="prose">
-          <p>Once you have decided to write, Vardeverk Review reads the full draft the way an evaluation panel would. It scores the draft against the call's criteria, flags what a panel would mark down, and checks compliance. A person signs it off.</p>
+          <p class="lead">Once you have decided to write, Vardeverk Review reads the full draft the way an evaluation panel would. It scores the draft against the call’s criteria, flags what a panel would mark down, and checks compliance. A person signs it off.</p>
         </div>
       </div>
     </div>
   </section>
 
-  <section class="section" aria-labelledby="not-h">
-    <div class="wrap grid">
-      <h2 id="not-h" class="rail__head">What Vardeverk does not do</h2>
-      <div class="rail__body">
-        <div class="prose">
-          <p>Vardeverk does not write the proposal. The researcher writes. Vardeverk decides and reviews.</p>
-          <p>A verdict is an estimate, not a promise of funding. Not every opportunity should go ahead, and a verdict will often say so.</p>
-        </div>
-      </div>
+  <section class="band band--ink band--roomy statement" data-theme="dark" aria-labelledby="not-h">
+    <div class="wrap grid" data-reveal="group">
+      <span class="statement__mark" aria-hidden="true"></span>
+      <h2 id="not-h" class="display">Vardeverk does not write the proposal.</h2>
+      <p class="statement__sub">The researcher writes. Vardeverk decides and reviews.</p>
+      <p class="lead">A verdict is an estimate, not a promise of funding. Not every opportunity should go ahead, and a verdict will often say so.</p>
     </div>
   </section>
 
-  <section class="section" aria-labelledby="start-h">
+  <section class="section section--roomy" aria-labelledby="start-h">
     <div class="wrap grid">
       <h2 id="start-h" class="rail__head">Where it starts</h2>
       <div class="rail__body">
         <div class="prose">
           <p>Vardeverk starts with Horizon Europe, including the European Research Council and the Marie Skłodowska-Curie Actions, and with FRIPRO at the Research Council of Norway. Other funders follow.</p>
         </div>
-        <p class="note mt-6"><span class="vv-icon vv-icon--info" aria-hidden="true"></span><span>Vardeverk is in development. Pilots with researchers and research-support offices are planned for 2027.</span></p>
+        <div class="mt-6"><p class="note"><span class="vv-icon vv-icon--info" aria-hidden="true"></span><span>Vardeverk is in development. Pilots with researchers and research-support offices are planned for 2027.</span></p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band band--fjord closing closing--compact" aria-labelledby="closing-h">
+    <div class="wrap grid">
+      <div class="closing__text">
+        <h2 id="closing-h" class="headline">Take part in a pilot</h2>
+        <p class="lead">We are looking for researchers and research-support offices who want to try a verdict on a real idea in 2027.</p>
+        <div class="actions">
+          <a class="vv-btn vv-btn--primary" href="/en/contact/">Talk to us about a pilot</a>
+        </div>
+      </div>
+      <div class="closing__cairn cairn-art" aria-hidden="true" data-reveal>
+        <svg viewBox="0 0 307 314" focusable="false">
+          <rect class="art-ink stone s1" x="0" y="227" width="307" height="87" rx="43.5"/>
+          <rect class="art-slate stone s2" x="32" y="156" width="253" height="75" rx="37.5"/>
+          <g data-theme="dark"><rect class="art-fjord stone s3" x="49" y="96" width="200" height="64" rx="32"/></g>
+          <rect class="art-soft stone s4" x="79" y="44" width="153" height="56" rx="28"/>
+          <g data-theme="dark"><rect class="art-clay stone s5" x="98" y="0" width="107" height="48" rx="24"/></g>
+        </svg>
       </div>
     </div>
   </section>

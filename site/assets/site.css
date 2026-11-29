@@ -27,7 +27,7 @@ body { margin: 0; min-height: 100vh; display: flex; flex-direction: column; over
 main { flex: 1 0 auto; }
 main:focus { outline: none; }
 img, svg { display: block; max-width: 100%; }
-h1, h2, h3, p, ul, ol, dl, dd, figure { margin: 0; }
+h1, h2, h3, h4, p, ul, ol, dl, dd, figure { margin: 0; }
 a { color: var(--fjord); text-decoration-thickness: 1px; text-underline-offset: 0.15em; }
 a:hover { text-decoration-thickness: 2px; }
 :focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
@@ -43,6 +43,10 @@ h1, .h1 { font-size: 36px; line-height: 42px; font-weight: 600; letter-spacing: 
 h2, .h2 { font-size: 26px; line-height: 32px; font-weight: 600; letter-spacing: -0.01em; }
 h3, .h3 { font-size: 19px; line-height: 26px; font-weight: 600; letter-spacing: 0; }
 .lead { font-size: 19px; line-height: 26px; }
+.lead-xl { font-size: 19px; line-height: 26px; font-weight: 500; max-width: 26em; text-wrap: balance; }
+@media (min-width: 900px) {
+  .lead-xl { font-size: 26px; line-height: 32px; letter-spacing: -0.01em; }
+}
 .small { font-size: 14px; line-height: 20px; }
 .muted { color: var(--ink-muted); }
 /* Section headline on the home page: the deck's slide title */
@@ -85,8 +89,10 @@ p, li, dd { text-wrap: pretty; }
   .exhibit__card { grid-column: 5 / -1; }
   .closing__text { grid-column: 1 / span 8; }
   .closing__cairn { grid-column: 10 / -1; }
-  .name-text { grid-column: 6 / span 4; }
-  .name-art { grid-column: 10 / -1; }
+  .title-field__text { grid-column: 1 / span 8; }
+  .title-field__cairn { grid-column: 10 / -1; }
+  .founder__photo { grid-column: 1 / span 4; }
+  .founder__body { grid-column: 6 / -1; }
   .deflist__row > h2 { grid-column: 1 / span 4; }
   .deflist__row > p { grid-column: 6 / -1; }
 }
@@ -110,7 +116,7 @@ p, li, dd { text-wrap: pretty; }
 .band--ink { --focus: var(--fjord); background: var(--paper); color: var(--ink); }
 .on-fjord .vv-label { color: inherit; }
 .band + .section, .hero + .section { border-top: 0; }
-.band--fjord, .band--sand, .band--ink, .hero, .on-fjord, .site-footer, .verdict-tile { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+.band--fjord, .band--sand, .band--ink, .hero, .title-field, .on-fjord, .site-footer, .verdict-tile { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
 /* A solid fjord card: the deck's way of marking the figure that matters */
 .on-fjord { background: var(--fjord); color: var(--on-fjord); border-radius: var(--radius-md); }
 /* On a fjord ground the primary button is the same pair, reversed */
@@ -173,20 +179,24 @@ p, li, dd { text-wrap: pretty; }
   .hero__cairn { max-width: 220px; justify-self: start; margin-top: var(--space-4); }
 }
 
-/* ---------- Page head on inner pages, with a cairn waymark standing on the rule ---------- */
-.page-head { padding-top: var(--space-24); padding-bottom: var(--space-12); }
-.page-head > .wrap { position: relative; }
-.page-head .lead { margin-top: var(--space-4); }
-.page-head + .section { border-top-color: var(--line-strong); }
-.waymark { position: absolute; right: var(--space-6); bottom: calc(4px - var(--space-12)); display: flex; flex-direction: column; align-items: center; gap: 4px; }
-.waymark i { display: block; height: var(--space-6); border-radius: var(--radius-stone); background: var(--slate); }
-.waymark i:nth-child(1) { width: 48px; background: var(--clay); }
-.waymark i:nth-child(2) { width: 80px; }
-.waymark i:nth-child(3) { width: 112px; }
-.waymark--ghost i, .waymark--ghost i:nth-child(1) { background: transparent; border: 1.5px dashed var(--line-strong); box-sizing: border-box; }
+/* ---------- Title field on inner pages: sand, with a cairn waymark standing on its edge ---------- */
+.title-field { background: var(--sand); color: var(--ink); padding-top: var(--space-24); padding-bottom: var(--space-16); overflow: hidden; }
+.title-field > .wrap { position: relative; }
+.title-field .lead { margin-top: var(--space-6); max-width: 34em; }
+.title-field__sub { font-size: 26px; line-height: 32px; margin-top: var(--space-6); max-width: 24em; }
+.title-field + .section { border-top: 0; }
+.waymark { position: absolute; right: var(--space-6); bottom: calc(-1 * var(--space-16)); display: flex; flex-direction: column; align-items: center; gap: 4px; }
+.waymark i { display: block; height: var(--space-8); border-radius: var(--radius-stone); background: var(--slate); }
+.waymark i:nth-child(1) { width: 56px; background: var(--clay); }
+.waymark i:nth-child(2) { width: 104px; }
+.waymark i:nth-child(3) { width: 152px; background: var(--fjord); }
+.waymark--ghost i, .waymark--ghost i:nth-child(1), .waymark--ghost i:nth-child(3) { background: transparent; border: 1.5px dashed var(--line-strong); box-sizing: border-box; }
+.title-field__cairn { align-self: end; justify-self: end; width: 100%; max-width: 260px; margin-bottom: calc(-1 * var(--space-16)); }
 @media (max-width: 899px) {
-  .page-head { padding-top: var(--space-16); padding-bottom: var(--space-8); }
-  .waymark { bottom: calc(4px - var(--space-8)); }
+  .title-field { padding-top: var(--space-16); padding-bottom: var(--space-12); }
+  .title-field__sub { font-size: 19px; line-height: 26px; }
+  .waymark { bottom: calc(-1 * var(--space-12)); }
+  .title-field__cairn { max-width: 160px; justify-self: start; margin-top: var(--space-4); margin-bottom: calc(-1 * var(--space-12)); }
 }
 @media (max-width: 639px) {
   .waymark { display: none; }
@@ -244,7 +254,7 @@ p, li, dd { text-wrap: pretty; }
 .statement .wrap { row-gap: var(--space-8); }
 .statement__mark { display: block; width: 64px; height: 24px; border-radius: var(--radius-stone); background: var(--clay); }
 .statement .lead { max-width: 34em; }
-.statement__sub { font-size: 26px; line-height: 32px; }
+.statement__sub { font-size: 26px; line-height: 32px; max-width: 26em; }
 @media (max-width: 899px) {
   .statement__sub { font-size: 19px; line-height: 26px; }
 }
@@ -349,6 +359,8 @@ p, li, dd { text-wrap: pretty; }
 /* ---------- Closing: the deck's last slide ---------- */
 .closing .wrap { align-items: center; }
 .closing h2 span { display: block; }
+.closing--compact .lead { margin-top: var(--space-3); max-width: 30em; }
+.closing--compact .closing__cairn { max-width: 200px; }
 .closing__ask { margin-top: var(--space-12); }
 .closing__ask .lead { margin-top: var(--space-3); max-width: 30em; }
 .closing .actions { margin-top: var(--space-6); }
@@ -371,8 +383,23 @@ p, li, dd { text-wrap: pretty; }
 .steps li:first-child { border-top-color: var(--line-strong); }
 .steps li::before { content: counter(step); font-size: 32px; line-height: 36px; font-weight: 500; letter-spacing: -0.01em; font-variant-numeric: tabular-nums; color: var(--fjord); }
 .steps h3 + p { margin-top: var(--space-2); }
+/* Four steps in a row, standing on the slab of the two libraries */
+.step-row { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--space-4); list-style: none; margin: 0; padding: 0; counter-reset: step; }
+.step-row li { counter-increment: step; box-sizing: border-box; padding: var(--space-6); border-radius: var(--radius-md); background: var(--surface-raised); border: 1px solid var(--line); }
+.step-row li::before { content: counter(step); display: block; margin-bottom: var(--space-3); font-size: 32px; line-height: 36px; font-weight: 500; letter-spacing: -0.01em; font-variant-numeric: tabular-nums; color: var(--fjord); }
+.step-row h3 + p { margin-top: var(--space-2); }
+.slab { display: flex; align-items: flex-start; gap: var(--space-3); margin-top: var(--space-4); padding: var(--space-6); background: var(--surface-sunken); border-radius: var(--radius-md); }
+.slab .vv-icon { color: var(--fjord); margin-top: 2px; }
+.slab p { max-width: 46em; }
+.slab p + p { margin-top: var(--space-2); }
+@media (max-width: 899px) {
+  .step-row { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 639px) {
+  .step-row { grid-template-columns: minmax(0, 1fr); }
+}
 /* What a verdict shows: the list beside a plan of the card */
-.shows { display: grid; grid-template-columns: minmax(0, 1fr) 264px; gap: var(--space-8); align-items: start; }
+.shows { display: grid; grid-template-columns: minmax(0, 1fr) 320px; gap: var(--space-8); align-items: start; }
 .plan { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1px; background: var(--line); border: 1px solid var(--line); border-radius: var(--radius-md); overflow: hidden; }
 .plan > span { background: var(--surface-raised); padding: var(--space-3) var(--space-3) var(--space-6); }
 .plan > .plan__wide { grid-column: 1 / -1; }
@@ -385,13 +412,38 @@ p, li, dd { text-wrap: pretty; }
   .pair { grid-template-columns: minmax(0, 1fr); }
 }
 
-/* ---------- About: the cairn, drawn as on the cover ---------- */
-.name-art { align-self: end; overflow: hidden; margin-bottom: calc(-1 * var(--space-16)); }
-.name-art svg { width: 100%; height: auto; }
-.creds { list-style: none; padding: 0; max-width: 38em; border-top: 1px solid var(--line-strong); }
+/* ---------- About: the people ---------- */
+/* A portrait is a square. Until a photograph is supplied it shows initials on sand. */
+.portrait { display: flex; align-items: center; justify-content: center; width: 100%; aspect-ratio: 1; box-sizing: border-box; border-radius: var(--radius-md); background: var(--sand); color: var(--ink); overflow: hidden; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+.portrait span { font-size: 56px; line-height: 60px; font-weight: 600; letter-spacing: -0.02em; }
+img.portrait { display: block; height: auto; object-fit: cover; filter: grayscale(1); }
+.person__name { font-size: 26px; line-height: 32px; font-weight: 600; letter-spacing: -0.01em; }
+.person__name small, .advisor h3 small { font-size: inherit; font-weight: 400; color: var(--ink-muted); }
+.person__role { margin-top: var(--space-1); color: var(--ink-muted); }
+.person-link { display: inline-flex; align-items: center; gap: var(--space-2); margin-top: var(--space-3); font-weight: 500; }
+.founder__body > .lead { margin-top: var(--space-6); max-width: 30em; }
+.points { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-6); margin-top: var(--space-8); }
+.creds { list-style: none; margin-top: var(--space-6); padding: 0; max-width: 38em; border-top: 1px solid var(--line-strong); }
 .creds li { padding-top: var(--space-3); padding-bottom: var(--space-3); border-bottom: 1px solid var(--line); font-size: 14px; line-height: 20px; color: var(--ink-muted); }
+.advisors { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-8) var(--space-6); list-style: none; margin: 0; padding: 0; }
+.advisor { display: grid; grid-template-columns: 144px minmax(0, 1fr); column-gap: var(--space-6); align-items: start; border-top: 1px solid var(--line-strong); padding-top: var(--space-6); }
+.advisor .portrait span { font-size: 36px; line-height: 42px; letter-spacing: -0.015em; }
+.advisor p { margin-top: var(--space-3); }
+.advisor .person__role { margin-top: var(--space-1); }
+.advisors + .source { margin-top: var(--space-12); max-width: 46em; }
 @media (max-width: 899px) {
-  .name-art { max-width: 224px; margin-bottom: calc(-1 * var(--space-12)); }
+  /* On a narrow screen the portrait comes first, then the text, then the credentials */
+  .founder__photo { display: contents; }
+  .founder__photo > * { grid-column: 1 / -1; }
+  .founder__photo > .portrait { max-width: 280px; }
+  .founder__body { order: 2; }
+  .founder__photo > .creds { order: 3; margin-top: 0; }
+  .advisors { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 639px) {
+  .points { grid-template-columns: minmax(0, 1fr); }
+  .advisor { grid-template-columns: 96px minmax(0, 1fr); column-gap: var(--space-4); }
+  .advisor .portrait span { font-size: 26px; line-height: 32px; }
 }
 
 /* ---------- Privacy: definition rows ---------- */
@@ -443,10 +495,15 @@ p, li, dd { text-wrap: pretty; }
 @keyframes fade { from { opacity: 0; } }
 
 /* Hero and page heads on load: the text, then the cairn, bottom stone first */
-.hero__text > *, .page-head h1, .page-head .lead, .hero__cairn .stone, .waymark i {
+.hero__text > *, .title-field h1, .title-field .lead, .title-field__sub, .title-field__cairn .stone, .hero__cairn .stone, .waymark i {
   animation: settle var(--dur-base) var(--ease-out) backwards;
 }
-.hero__text > :nth-child(2), .page-head .lead { animation-delay: 60ms; }
+.hero__text > :nth-child(2), .title-field .lead, .title-field__sub { animation-delay: 60ms; }
+.title-field__cairn .s1 { animation-delay: 120ms; }
+.title-field__cairn .s2 { animation-delay: 190ms; }
+.title-field__cairn .s3 { animation-delay: 260ms; }
+.title-field__cairn .s4 { animation-delay: 330ms; }
+.title-field__cairn .s5 { animation-delay: 400ms; }
 .hero__text > :nth-child(3) { animation-delay: 110ms; }
 .hero__text > :nth-child(4) { animation-delay: 150ms; }
 .hero__text > :nth-child(5) { animation-delay: 180ms; }
@@ -519,7 +576,7 @@ p, li, dd { text-wrap: pretty; }
 
 /* Print: nothing waits for a scroll or an animation */
 @media print {
-  .hero__text > *, .page-head h1, .page-head .lead, .hero__cairn .stone, .waymark i, .form-sent { animation: none; }
+  .hero__text > *, .title-field h1, .title-field .lead, .title-field__sub, .title-field__cairn .stone, .hero__cairn .stone, .waymark i, .form-sent { animation: none; }
   .js [data-reveal="group"] > *,
   .js .closing__cairn[data-reveal] .stone,
   .js .plot[data-reveal] .plot__dot,
@@ -532,7 +589,7 @@ p, li, dd { text-wrap: pretty; }
 
 /* Reduced motion: keep the fades, drop the movement */
 @media (prefers-reduced-motion: reduce) {
-  .hero__text > *, .page-head h1, .page-head .lead, .hero__cairn .stone, .waymark i { animation-name: fade; }
+  .hero__text > *, .title-field h1, .title-field .lead, .title-field__sub, .title-field__cairn .stone, .hero__cairn .stone, .waymark i { animation-name: fade; }
   .js [data-reveal="group"] > *,
   .js .closing__cairn[data-reveal] .stone,
   .js .vv-verdict[data-reveal] .vv-verdict__head .vv-cairn i { transform: none; }

@@ -21,7 +21,7 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Vardeverk">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#f5f3ee">
+<meta name="theme-color" content="#ddd0ba">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/assets/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
@@ -30,10 +30,11 @@
 <link rel="stylesheet" href="/assets/bundle.css">
 <link rel="stylesheet" href="/assets/site.css">
 <script src="/assets/email-obfuscate.js" defer></script>
+<script src="/assets/motion.js" defer></script>
 </head>
 <body class="vv-root">
 <a class="skip-link" href="#main">Skip to content</a>
-<header class="site-header">
+<header class="site-header site-header--sand">
   <div class="wrap">
     <a class="brand" href="/en/"><img src="/assets/logos/vardeverk-wordmark.svg" alt="Vardeverk" width="141" height="22"></a>
     <nav class="site-nav" aria-label="Main">
@@ -48,55 +49,125 @@
 
 <main id="main" tabindex="-1">
 
-  <section class="page-head">
+  <section class="title-field">
     <div class="wrap grid">
-      <div class="col-7">
-        <h1>About Vardeverk</h1>
+      <div class="title-field__text">
+        <h1 class="display">About Vardeverk</h1>
+        <p class="title-field__sub">A <em>varde</em> is the stone cairn that marks the safe route over the mountain. <em>Verk</em> is the workshop.</p>
       </div>
-    </div>
-  </section>
-
-  <section class="section name" aria-labelledby="name-h">
-    <div class="wrap grid">
-      <h2 id="name-h" class="rail__head">The name</h2>
-      <p class="name-text lead">A <em>varde</em> is the stone cairn that marks the safe route over the mountain. <em>Verk</em> is the workshop.</p>
-      <div class="name-art" aria-hidden="true">
-        <svg viewBox="0 0 224 216" focusable="false">
-          <rect class="art-fjord" x="0" y="112" width="224" height="112" rx="4"/>
-          <rect class="art-slate" x="20" y="76" width="184" height="32" rx="16"/>
-          <rect class="art-slate" x="48" y="40" width="128" height="32" rx="16"/>
-          <rect class="art-clay" x="76" y="4" width="72" height="32" rx="16"/>
+      <div class="title-field__cairn cairn-art" aria-hidden="true">
+        <svg viewBox="0 0 307 314" focusable="false">
+          <rect class="art-ink stone s1" x="0" y="227" width="307" height="87" rx="43.5"/>
+          <rect class="art-fjord stone s2" x="32" y="156" width="253" height="75" rx="37.5"/>
+          <rect class="art-slate stone s3" x="49" y="96" width="200" height="64" rx="32"/>
+          <rect class="art-stone stone s4" x="79" y="44" width="153" height="56" rx="28"/>
+          <rect class="art-clay stone s5" x="98" y="0" width="107" height="48" rx="24"/>
         </svg>
       </div>
     </div>
   </section>
 
-  <section class="section" aria-labelledby="company-h">
+  <section class="section section--roomy" aria-labelledby="company-h">
     <div class="wrap grid">
       <h2 id="company-h" class="rail__head">The company</h2>
       <div class="rail__body">
         <div class="prose">
-          <p>Vardeverk builds decision support for research funding. It is based in Oslo.</p>
-          <p>Vardeverk tells researchers, and the offices that support them, which funding calls are worth a proposal before the writing starts, and reviews the draft the way a panel would before it goes in.</p>
+          <p class="lead-xl">Vardeverk builds decision support for research funding. It is based in Oslo.</p>
+          <p class="lead">Vardeverk tells researchers, and the offices that support them, which funding calls are worth a proposal before the writing starts, and reviews the draft the way a panel would before it goes in.</p>
         </div>
       </div>
     </div>
   </section>
 
-  <section class="section" aria-labelledby="founder-h">
-    <div class="wrap grid">
-      <h2 id="founder-h" class="rail__head">Founder</h2>
-      <div class="rail__body">
-        <div class="prose">
-          <h3>Benjamin P. Geisler, MD MPH · Founder</h3>
-          <p>Ben Geisler is a physician and decision scientist. He is a board-certified internist, was a hospitalist at Massachusetts General Hospital and an instructor at Harvard Medical School, and worked for years as a senior consultant in health economics and outcomes research. He is a PhD candidate in health economics at the University of Oslo.</p>
-          <p>Whether a proposal is worth writing is a value-of-information question, and that is his field.</p>
+  <section class="section section--roomy" aria-labelledby="founder-h">
+    <div class="wrap">
+      <h2 id="founder-h" class="section__head">Founder</h2>
+      <div class="grid founder">
+        <div class="founder__photo">
+          <div class="portrait" aria-hidden="true"><span>BG</span></div>
+          <ul class="creds">
+            <li>MD, Charité Berlin</li>
+            <li>MPH, Harvard</li>
+            <li>decision-sciences research fellowship, Boston</li>
+          </ul>
         </div>
-        <ul class="creds mt-6">
-          <li>MD, Charité Berlin</li>
-          <li>MPH, Harvard</li>
-          <li>decision-sciences research fellowship, Boston</li>
-        </ul>
+        <div class="founder__body">
+          <h3 class="person__name">Benjamin P. Geisler<small>, MD MPH</small></h3>
+          <a class="person-link" href="https://www.linkedin.com/in/bengeisler/" rel="noopener" aria-label="Benjamin P. Geisler on LinkedIn"><span class="vv-icon vv-icon--external" aria-hidden="true"></span>LinkedIn</a>
+          <p class="lead">Ben Geisler is a physician and decision scientist. Whether a proposal is worth writing is a value-of-information question, and that is his field.</p>
+          <div class="points">
+            <div class="block"><h4 class="h3">Decision science</h4><p>A decision-sciences research fellowship in Boston, and a PhD in health economics under way at the University of Oslo.</p></div>
+            <div class="block"><h4 class="h3">Evidence as panels judge it</h4><p>Health technology assessment and EU consortium work, years as a senior consultant in health economics and outcomes research, and long-standing editorial work at Value in Health and PLOS Medicine.</p></div>
+            <div class="block"><h4 class="h3">The researcher’s side</h4><p>A board-certified internist, formerly a hospitalist at Massachusetts General Hospital and an instructor at Harvard Medical School.</p></div>
+            <div class="block"><h4 class="h3">The parts, built</h4><p>A proposal pipeline of his own, used for a Horizon Europe call.</p></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--roomy" aria-labelledby="advisors-h">
+    <div class="wrap">
+      <h2 id="advisors-h" class="section__head">Advisors</h2>
+      <ul class="advisors">
+        <li class="advisor">
+          <div class="portrait" aria-hidden="true"><span>PK</span></div>
+          <div>
+            <h3>Philipp Kellmeyer<small>, MD MSc</small></h3>
+            <p class="person__role">Junior Professor of Responsible AI and Digital Health, University of Mannheim</p>
+            <p>Philipp Kellmeyer is a board-certified neurologist and junior professor of responsible AI and digital health at the University of Mannheim. He heads the Human-Technology Interaction Lab at the University Medical Center Freiburg and sits on the board of the International Neuroethics Society.</p>
+            
+          </div>
+        </li>
+        <li class="advisor">
+          <div class="portrait" aria-hidden="true"><span>NB</span></div>
+          <div>
+            <h3>Nicolay Bérard-Andersen</h3>
+            <p class="person__role">Senior Innovation Adviser, UiO Growth House</p>
+            <p>Nicolay Bérard-Andersen is senior innovation adviser at UiO Growth House, the University of Oslo’s innovation unit for life sciences, health, and technology. He is a serial entrepreneur with long experience in the medical device industry, and an engineer from ETH Zürich.</p>
+            <a class="person-link" href="https://www.linkedin.com/in/nicolayba/" rel="noopener" aria-label="Nicolay Bérard-Andersen on LinkedIn"><span class="vv-icon vv-icon--external" aria-hidden="true"></span>LinkedIn</a>
+          </div>
+        </li>
+        <li class="advisor">
+          <div class="portrait" aria-hidden="true"><span>KW</span></div>
+          <div>
+            <h3>Ketil Widerberg<small>, MBA</small></h3>
+            <p class="person__role">General Manager, Oslo Cancer Cluster</p>
+            <p>Ketil Widerberg is general manager of Oslo Cancer Cluster. He came from the biopharmaceutical company Photocure, where he ran oncology projects and business development, and holds an MBA from the University of Cambridge.</p>
+            <a class="person-link" href="https://www.linkedin.com/in/widerberg/" rel="noopener" aria-label="Ketil Widerberg on LinkedIn"><span class="vv-icon vv-icon--external" aria-hidden="true"></span>LinkedIn</a>
+          </div>
+        </li>
+        <li class="advisor">
+          <div class="portrait" aria-hidden="true"><span>AM</span></div>
+          <div>
+            <h3>Alex Moltzau<small>, MSc</small></h3>
+            <p class="person__role">KI Norge, Norwegian Digitalisation Agency</p>
+            <p>Alex Moltzau is setting up KI Norge, the Norwegian government’s AI unit at the Norwegian Digitalisation Agency. Before that he was a seconded national expert at the European AI Office in Brussels, where he helped write implementing acts for the EU AI Act. He is a policy fellow at the Centre for Science and Policy, University of Cambridge.</p>
+            <a class="person-link" href="https://www.linkedin.com/in/alexandermoltzau/" rel="noopener" aria-label="Alex Moltzau on LinkedIn"><span class="vv-icon vv-icon--external" aria-hidden="true"></span>LinkedIn</a>
+          </div>
+        </li>
+      </ul>
+      <p class="source mt-8">The advisors give their advice in a personal capacity. Their employers are named to identify them, and do not endorse Vardeverk.</p>
+    </div>
+  </section>
+
+  <section class="band band--fjord closing closing--compact" aria-labelledby="closing-h">
+    <div class="wrap grid">
+      <div class="closing__text">
+        <h2 id="closing-h" class="headline">Take part in a pilot</h2>
+        <p class="lead">We are looking for researchers and research-support offices who want to try a verdict on a real idea in 2027.</p>
+        <div class="actions">
+          <a class="vv-btn vv-btn--primary" href="/en/contact/">Talk to us about a pilot</a>
+        </div>
+      </div>
+      <div class="closing__cairn cairn-art" aria-hidden="true" data-reveal>
+        <svg viewBox="0 0 307 314" focusable="false">
+          <rect class="art-ink stone s1" x="0" y="227" width="307" height="87" rx="43.5"/>
+          <rect class="art-slate stone s2" x="32" y="156" width="253" height="75" rx="37.5"/>
+          <g data-theme="dark"><rect class="art-fjord stone s3" x="49" y="96" width="200" height="64" rx="32"/></g>
+          <rect class="art-soft stone s4" x="79" y="44" width="153" height="56" rx="28"/>
+          <g data-theme="dark"><rect class="art-clay stone s5" x="98" y="0" width="107" height="48" rx="24"/></g>
+        </svg>
       </div>
     </div>
   </section>

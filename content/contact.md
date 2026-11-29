@@ -22,7 +22,10 @@ How visitors reach Vardeverk. The measures here reduce spam; they do not prevent
 
 ## Limits to know
 
-- Formspree's free plan accepts 50 submissions a month. Past that, messages are held back until the plan is upgraded.
+- Formspree's free plan accepts 50 submissions a month. Past that, messages are held in an over-limit folder until the plan is upgraded. Checked on 29 November 2026.
+- The free plan links up to two e-mail addresses for notifications.
+- The free dashboard shows the last 30 days of submissions. Older submissions are kept by Formspree, not deleted. The Privacy page promises deletion when a conversation is over, so messages have to be deleted in the Formspree dashboard as well as in the mailbox.
+- Formspree's own reCAPTCHA page is turned off in the form's settings. It would send a visitor to a challenge from a second third party, and the site allows only Formspree. The honeypot field stays.
 - A custom confirmation page appears to need a paid plan. Check this when the form is created.
 
 ## Privacy

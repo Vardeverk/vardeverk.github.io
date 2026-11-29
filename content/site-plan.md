@@ -83,6 +83,16 @@ The form, the contact address placeholder, and one sentence on what to write abo
 
 What the site collects, who processes it, and how to ask for access or deletion. See `contact.md` and the copy files.
 
+## Inner pages, third pass of 29 November 2026
+
+The user asked for better inner pages, and for the advisors, photographs, fuller biographies, and LinkedIn links on one page. The tables above are the earlier plan. The inner pages now run as follows. New copy is listed in `people.md` and the copy files as pending approval.
+
+- **Every inner page** opens with a sand title field under the sand header: the page heading in display type, a line beneath it where the page has one, and a cairn of three stones standing on the lower edge. How it works and About close with the invitation to a pilot on a fjord band.
+- **How it works.** What goes in, as three cards with icons. The four steps as a numbered row standing on the slab of the two libraries. What a verdict shows, beside the plan of the card. Automatic and expert-checked, as two cards. Vardeverk Review. "Vardeverk does not write the proposal." as a statement band in the dark tokens. Where it starts, with the status note.
+- **About.** The title field carries the sentence about the name and the cairn of five stones. Then the company, the founder, and the advisors, all on this one page. The founder block has a portrait, the name with degrees, a LinkedIn link, two opening sentences, four points, and the credentials under the portrait. The advisors are a list of four, each with a portrait, name and degrees, a role line, a short biography, and a LinkedIn link, followed by the note that they advise in a personal capacity.
+- **Portraits.** Square, black and white. Until a photograph is supplied the slot shows the person's initials on sand. See `people.md`.
+- **Contact, Privacy, Not found.** The same title field. The page that does not exist shows the three stones as dashed outlines.
+
 ## Decisions of 29 November 2026
 
 - Norwegian at `/`, English at `/en/`, confirmed. The Norwegian pages use the language code `nb`; the `x-default` alternate points to the Norwegian page.

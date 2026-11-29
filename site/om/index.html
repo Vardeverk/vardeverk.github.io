@@ -21,7 +21,7 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Vardeverk">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#f5f3ee">
+<meta name="theme-color" content="#ddd0ba">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/assets/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
@@ -30,10 +30,11 @@
 <link rel="stylesheet" href="/assets/bundle.css">
 <link rel="stylesheet" href="/assets/site.css">
 <script src="/assets/email-obfuscate.js" defer></script>
+<script src="/assets/motion.js" defer></script>
 </head>
 <body class="vv-root">
 <a class="skip-link" href="#main">Hopp til innholdet</a>
-<header class="site-header">
+<header class="site-header site-header--sand">
   <div class="wrap">
     <a class="brand" href="/"><img src="/assets/logos/vardeverk-wordmark.svg" alt="Vardeverk" width="141" height="22"></a>
     <nav class="site-nav" aria-label="Hovedmeny">
@@ -48,55 +49,125 @@
 
 <main id="main" tabindex="-1">
 
-  <section class="page-head">
+  <section class="title-field">
     <div class="wrap grid">
-      <div class="col-7">
-        <h1>Om Vardeverk</h1>
+      <div class="title-field__text">
+        <h1 class="display">Om Vardeverk</h1>
+        <p class="title-field__sub">En <em>varde</em> er steinrøysa som viser den trygge veien over fjellet. <em>Verk</em> er verkstedet.</p>
       </div>
-    </div>
-  </section>
-
-  <section class="section name" aria-labelledby="name-h">
-    <div class="wrap grid">
-      <h2 id="name-h" class="rail__head">Navnet</h2>
-      <p class="name-text lead">En <em>varde</em> er steinrøysa som viser den trygge veien over fjellet. <em>Verk</em> er verkstedet.</p>
-      <div class="name-art" aria-hidden="true">
-        <svg viewBox="0 0 224 216" focusable="false">
-          <rect class="art-fjord" x="0" y="112" width="224" height="112" rx="4"/>
-          <rect class="art-slate" x="20" y="76" width="184" height="32" rx="16"/>
-          <rect class="art-slate" x="48" y="40" width="128" height="32" rx="16"/>
-          <rect class="art-clay" x="76" y="4" width="72" height="32" rx="16"/>
+      <div class="title-field__cairn cairn-art" aria-hidden="true">
+        <svg viewBox="0 0 307 314" focusable="false">
+          <rect class="art-ink stone s1" x="0" y="227" width="307" height="87" rx="43.5"/>
+          <rect class="art-fjord stone s2" x="32" y="156" width="253" height="75" rx="37.5"/>
+          <rect class="art-slate stone s3" x="49" y="96" width="200" height="64" rx="32"/>
+          <rect class="art-stone stone s4" x="79" y="44" width="153" height="56" rx="28"/>
+          <rect class="art-clay stone s5" x="98" y="0" width="107" height="48" rx="24"/>
         </svg>
       </div>
     </div>
   </section>
 
-  <section class="section" aria-labelledby="company-h">
+  <section class="section section--roomy" aria-labelledby="company-h">
     <div class="wrap grid">
       <h2 id="company-h" class="rail__head">Selskapet</h2>
       <div class="rail__body">
         <div class="prose">
-          <p>Vardeverk utvikler beslutningsstøtte for forskningsfinansiering. Selskapet holder til i Oslo.</p>
-          <p>Vardeverk forteller forskere, og kontorene som støtter dem, hvilke utlysninger som er verdt en søknad før skrivingen begynner, og vurderer utkastet slik et fagpanel ville gjort før det sendes inn.</p>
+          <p class="lead-xl">Vardeverk utvikler beslutningsstøtte for forskningsfinansiering. Selskapet holder til i Oslo.</p>
+          <p class="lead">Vardeverk forteller forskere, og kontorene som støtter dem, hvilke utlysninger som er verdt en søknad før skrivingen begynner, og vurderer utkastet slik et fagpanel ville gjort før det sendes inn.</p>
         </div>
       </div>
     </div>
   </section>
 
-  <section class="section" aria-labelledby="founder-h">
-    <div class="wrap grid">
-      <h2 id="founder-h" class="rail__head">Grunnlegger</h2>
-      <div class="rail__body">
-        <div class="prose">
-          <h3>Benjamin P. Geisler, MD MPH · Grunnlegger</h3>
-          <p>Ben Geisler er lege og beslutningsforsker. Han er spesialist i indremedisin, har vært sykehuslege ved Massachusetts General Hospital og instruktør ved Harvard Medical School, og har arbeidet i flere år som seniorkonsulent i helseøkonomi. Han er ph.d.-kandidat i helseøkonomi ved Universitetet i Oslo.</p>
-          <p>Om en søknad er verdt å skrive, er et spørsmål om informasjonsverdi, og det er hans fagfelt.</p>
+  <section class="section section--roomy" aria-labelledby="founder-h">
+    <div class="wrap">
+      <h2 id="founder-h" class="section__head">Grunnlegger</h2>
+      <div class="grid founder">
+        <div class="founder__photo">
+          <div class="portrait" aria-hidden="true"><span>BG</span></div>
+          <ul class="creds">
+            <li>MD, Charité Berlin</li>
+            <li>MPH, Harvard</li>
+            <li>forskerstipend i beslutningsvitenskap, Boston</li>
+          </ul>
         </div>
-        <ul class="creds mt-6">
-          <li>MD, Charité Berlin</li>
-          <li>MPH, Harvard</li>
-          <li>forskerstipend i beslutningsvitenskap, Boston</li>
-        </ul>
+        <div class="founder__body">
+          <h3 class="person__name">Benjamin P. Geisler<small>, MD MPH</small></h3>
+          <a class="person-link" href="https://www.linkedin.com/in/bengeisler/" rel="noopener" aria-label="Benjamin P. Geisler på LinkedIn"><span class="vv-icon vv-icon--external" aria-hidden="true"></span>LinkedIn</a>
+          <p class="lead">Ben Geisler er lege og beslutningsforsker. Om en søknad er verdt å skrive, er et spørsmål om informasjonsverdi, og det er hans fagfelt.</p>
+          <div class="points">
+            <div class="block"><h4 class="h3">Beslutningsvitenskap</h4><p>Forskerstipend i beslutningsvitenskap i Boston, og en pågående ph.d. i helseøkonomi ved Universitetet i Oslo.</p></div>
+            <div class="block"><h4 class="h3">Dokumentasjon slik paneler vurderer den</h4><p>Metodevurdering og arbeid i EU-konsortier, flere år som seniorkonsulent i helseøkonomi, og mangeårig redaksjonelt arbeid i Value in Health og PLOS Medicine.</p></div>
+            <div class="block"><h4 class="h3">Forskerens side</h4><p>Spesialist i indremedisin, tidligere sykehuslege ved Massachusetts General Hospital og instruktør ved Harvard Medical School.</p></div>
+            <div class="block"><h4 class="h3">Delene er bygget</h4><p>En egen søknadspipeline, brukt til en utlysning i Horisont Europa.</p></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--roomy" aria-labelledby="advisors-h">
+    <div class="wrap">
+      <h2 id="advisors-h" class="section__head">Rådgivere</h2>
+      <ul class="advisors">
+        <li class="advisor">
+          <div class="portrait" aria-hidden="true"><span>PK</span></div>
+          <div>
+            <h3>Philipp Kellmeyer<small>, MD MSc</small></h3>
+            <p class="person__role">Juniorprofessor i ansvarlig KI og digital helse, Universitetet i Mannheim</p>
+            <p>Philipp Kellmeyer er spesialist i nevrologi og juniorprofessor i ansvarlig KI og digital helse ved Universitetet i Mannheim. Han leder Human-Technology Interaction Lab ved universitetsklinikken i Freiburg og sitter i styret for International Neuroethics Society.</p>
+            
+          </div>
+        </li>
+        <li class="advisor">
+          <div class="portrait" aria-hidden="true"><span>NB</span></div>
+          <div>
+            <h3>Nicolay Bérard-Andersen</h3>
+            <p class="person__role">Seniorrådgiver for innovasjon, UiO Growth House</p>
+            <p>Nicolay Bérard-Andersen er seniorrådgiver for innovasjon ved UiO Growth House, Universitetet i Oslos innovasjonsenhet for livsvitenskap, helse og teknologi. Han er seriegründer med lang erfaring fra medisinsk-teknisk industri, og sivilingeniør fra ETH Zürich.</p>
+            <a class="person-link" href="https://www.linkedin.com/in/nicolayba/" rel="noopener" aria-label="Nicolay Bérard-Andersen på LinkedIn"><span class="vv-icon vv-icon--external" aria-hidden="true"></span>LinkedIn</a>
+          </div>
+        </li>
+        <li class="advisor">
+          <div class="portrait" aria-hidden="true"><span>KW</span></div>
+          <div>
+            <h3>Ketil Widerberg<small>, MBA</small></h3>
+            <p class="person__role">Daglig leder, Oslo Cancer Cluster</p>
+            <p>Ketil Widerberg er daglig leder i Oslo Cancer Cluster. Han kom fra biofarmasiselskapet Photocure, der han ledet onkologiprosjekter og forretningsutvikling, og har en MBA fra University of Cambridge.</p>
+            <a class="person-link" href="https://www.linkedin.com/in/widerberg/" rel="noopener" aria-label="Ketil Widerberg på LinkedIn"><span class="vv-icon vv-icon--external" aria-hidden="true"></span>LinkedIn</a>
+          </div>
+        </li>
+        <li class="advisor">
+          <div class="portrait" aria-hidden="true"><span>AM</span></div>
+          <div>
+            <h3>Alex Moltzau<small>, MSc</small></h3>
+            <p class="person__role">KI Norge, Digitaliseringsdirektoratet</p>
+            <p>Alex Moltzau bygger opp KI Norge, statens KI-enhet i Digitaliseringsdirektoratet. Før det var han nasjonal ekspert ved EUs KI-kontor i Brussel, der han var med på å skrive gjennomføringsrettsakter til KI-forordningen. Han er policy fellow ved Centre for Science and Policy ved University of Cambridge.</p>
+            <a class="person-link" href="https://www.linkedin.com/in/alexandermoltzau/" rel="noopener" aria-label="Alex Moltzau på LinkedIn"><span class="vv-icon vv-icon--external" aria-hidden="true"></span>LinkedIn</a>
+          </div>
+        </li>
+      </ul>
+      <p class="source mt-8">Rådgiverne gir råd som privatpersoner. Arbeidsgiverne er oppgitt for å identifisere dem, og står ikke bak Vardeverk.</p>
+    </div>
+  </section>
+
+  <section class="band band--fjord closing closing--compact" aria-labelledby="closing-h">
+    <div class="wrap grid">
+      <div class="closing__text">
+        <h2 id="closing-h" class="headline">Bli med på en pilot</h2>
+        <p class="lead">Vi ser etter forskere og forskningsstøttekontorer som vil prøve en vurdering på en reell idé i 2027.</p>
+        <div class="actions">
+          <a class="vv-btn vv-btn--primary" href="/kontakt/">Snakk med oss om en pilot</a>
+        </div>
+      </div>
+      <div class="closing__cairn cairn-art" aria-hidden="true" data-reveal>
+        <svg viewBox="0 0 307 314" focusable="false">
+          <rect class="art-ink stone s1" x="0" y="227" width="307" height="87" rx="43.5"/>
+          <rect class="art-slate stone s2" x="32" y="156" width="253" height="75" rx="37.5"/>
+          <g data-theme="dark"><rect class="art-fjord stone s3" x="49" y="96" width="200" height="64" rx="32"/></g>
+          <rect class="art-soft stone s4" x="79" y="44" width="153" height="56" rx="28"/>
+          <g data-theme="dark"><rect class="art-clay stone s5" x="98" y="0" width="107" height="48" rx="24"/></g>
+        </svg>
       </div>
     </div>
   </section>

@@ -112,6 +112,8 @@ Not taken from the deck, because held back: the evidence slide, the competition 
 ## How it works
 
 - Page heading: How a verdict is made *(Deck)*
+- Line under the heading: the page description below. *(Approved)*
+- Since 29 November 2026 the section "What Vardeverk does not do" is set as a statement band, with the same sentences and no heading above them. The page closes with the invitation from the home page, unchanged.
 
 ### What goes in
 
@@ -177,12 +179,19 @@ Not approved for publication. The user confirms each statement before it appears
 
 ### Founder
 
-See `people.md`.
+- Heading: Founder *(New)*
+- The name, the LinkedIn link, the two opening sentences, the four points, and the credentials are in `people.md`. The opening sentences are approved. The four points are pending approval.
 
 ### Advisors
 
 - Heading: Advisors *(New)*
-- Names and affiliations as cleared in `internal/advisors.md`.
+- Names, degrees, role lines, biographies, and LinkedIn links are in `people.md`, pending approval by the user and by each advisor.
+- Note under the list: The advisors give their advice in a personal capacity. Their employers are named to identify them, and do not endorse Vardeverk. *(New; pending approval)*
+- Link text: LinkedIn. Accessible name: the person's name and "on LinkedIn". Text alternative of a portrait: "Portrait of" and the name. *(New)*
+
+### Closing band
+
+- The invitation from the home page, unchanged: Take part in a pilot · We are looking for researchers and research-support offices who want to try a verdict on a real idea in 2027. · Talk to us about a pilot *(Approved on the home page)*
 
 ### Page title and description
 

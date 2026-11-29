@@ -50,14 +50,15 @@ If `internal/` is missing, stop and ask the user for it. Do not rebuild it from 
 | `content/copy-en.md` | English text for every page, with the source of each block |
 | `content/copy-no.md` | Norwegian text for every page, with the source of each block |
 | `content/products.md` | Product facts, the five verdicts, and the example verdict card |
-| `content/people.md` | The founder's name, credentials, and biography |
+| `content/people.md` | The founder and the advisors: names, role lines, biographies, LinkedIn addresses, and the rules for photographs |
 | `content/facts.md` | Every figure the site may state, with wording, source, and check date |
 | `content/contact.md` | How the contact address, the form, and the privacy note work |
 | `references/website.bib` | Sources for `content/facts.md`, in BibTeX |
 | `site/` | The published website: five pages per language, Norwegian at the root and English under `en/`, plus `404.html` for both languages, `sitemap.xml`, and `robots.txt` |
 | `site/assets/tokens.css`, `site/assets/bundle.css` | Copies of the design system's tokens and component bundle. Do not edit; replace from `internal/design-system/` |
-| `site/assets/site.css` | The site's own styles: fonts, type scale, grid and heading rail, bands, the title field, charts, the product flow, verdict tiles, the calibration sketch, forms, dark footer, and the motion section |
+| `site/assets/site.css` | The site's own styles: fonts, type scale, grid and heading rail, bands, the home title field, the title field of the inner pages, charts, the product flow, verdict tiles, the calibration sketch, the step row, the people block with portraits, forms, dark footer, and the motion section |
 | `site/assets/fonts/` | Schibsted Grotesk, self-hosted as two variable woff2 subsets, with its Open Font License |
+| `site/assets/people/` | Portraits for the About page, one `.jpg` per person, named as `content/people.md` says. The folder exists once the first photograph is supplied; until then the page shows initials |
 | `site/assets/logos/` | The wordmark and the reversed wordmark. The descriptor lockups are not shipped while the descriptor is unsettled |
 | `site/assets/email-obfuscate.js` | Builds the contact address in the browser from character codes |
 | `site/assets/form.js` | Contact form: error words next to the field, background send, confirmation in place, native fallback |
@@ -68,7 +69,7 @@ If `internal/` is missing, stop and ask the user for it. Do not rebuild it from 
 | `internal/` | Local only, not committed |
 | `internal/background.md` | Project background: company, audiences, product status, decisions |
 | `internal/held-back.md` | What stays off the site, why, and when it can be published |
-| `internal/advisors.md` | Advisors to list by name, with consent status |
+| `internal/advisors.md` | Advisors to list by name, with consent status and the open points per person |
 | `internal/addresses.md` | Contact address and form endpoint |
 | `internal/open-questions.md` | Decisions and inputs the user still owes |
 | `internal/design-system/` | Copy of the Vardeverk design system, version `1795954972-d6c2`, copied 29 November 2026. Do not edit; ask the user for a fresh copy. |
