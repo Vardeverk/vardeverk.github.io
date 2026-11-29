@@ -28,26 +28,26 @@ The block opens with the first sentence of the biography and the "Why this field
 
 ## Advisors
 
-The user confirmed on 29 November 2026 that all four advisors agree to be named. They appear in the order below. Names and degrees are as the user gave them. The role lines and biographies are drafts written from each person's public professional pages, and they are pending approval by the user and by the advisor concerned.
+The user confirmed on 29 November 2026 that all four advisors agree to be named. They appear in the order below. Names and degrees are as the user gave them, with the corrections of 29 November 2026: Philipp Kellmeyer holds an MD and an MPhil, and Nicolay Bérard-Andersen an MSc, Dipl. Ing. The role lines and biographies are drafts written from each person's public professional pages, and they are pending approval by the user and by the advisor concerned.
 
 | Name and degrees | Role line, English | Role line, Norwegian | LinkedIn |
 |---|---|---|---|
-| Philipp Kellmeyer, MD MSc | Junior Professor of Responsible AI and Digital Health, University of Mannheim | Juniorprofessor i ansvarlig KI og digital helse, Universitetet i Mannheim | Not supplied yet |
-| Nicolay Bérard-Andersen | Senior Innovation Adviser, UiO Growth House | Seniorrådgiver for innovasjon, UiO Growth House | https://www.linkedin.com/in/nicolayba/ |
+| Philipp Kellmeyer, MD MPhil | Junior Professor of Responsible AI and Digital Health, University of Mannheim | Juniorprofessor i ansvarlig KI og digital helse, Universitetet i Mannheim | Not supplied yet |
+| Nicolay Bérard-Andersen, MSc | Senior Innovation Adviser, UiO Growth House | Seniorrådgiver for innovasjon, UiO Growth House | https://www.linkedin.com/in/nicolayba/ |
 | Ketil Widerberg, MBA | General Manager, Oslo Cancer Cluster | Daglig leder, Oslo Cancer Cluster | https://www.linkedin.com/in/widerberg/ |
 | Alex Moltzau, MSc | KI Norge, Norwegian Digitalisation Agency | KI Norge, Digitaliseringsdirektoratet | https://www.linkedin.com/in/alexandermoltzau/ |
 
 Biographies, English (pending approval):
 
 - **Philipp Kellmeyer.** Philipp Kellmeyer is a board-certified neurologist and junior professor of responsible AI and digital health at the University of Mannheim. He heads the Human-Technology Interaction Lab at the University Medical Center Freiburg and sits on the board of the International Neuroethics Society.
-- **Nicolay Bérard-Andersen.** Nicolay Bérard-Andersen is senior innovation adviser at UiO Growth House, the University of Oslo's innovation unit for life sciences, health, and technology. He is a serial entrepreneur with long experience in the medical device industry, and an engineer from ETH Zürich.
+- **Nicolay Bérard-Andersen.** Nicolay Bérard-Andersen is senior innovation adviser at UiO Growth House, the University of Oslo's innovation unit for life sciences, health, and technology. He is a serial entrepreneur with long experience in the medical device industry, and holds an MSc, Dipl. Ing., from ETH Zürich.
 - **Ketil Widerberg.** Ketil Widerberg is general manager of Oslo Cancer Cluster. He came from the biopharmaceutical company Photocure, where he ran oncology projects and business development, and holds an MBA from the University of Cambridge.
 - **Alex Moltzau.** Alex Moltzau is setting up KI Norge, the Norwegian government's AI unit at the Norwegian Digitalisation Agency. Before that he was a seconded national expert at the European AI Office in Brussels, where he helped write implementing acts for the EU AI Act. He is a policy fellow at the Centre for Science and Policy, University of Cambridge.
 
 Biographies, Norwegian (pending approval and the bokmål review):
 
 - **Philipp Kellmeyer.** Philipp Kellmeyer er spesialist i nevrologi og juniorprofessor i ansvarlig KI og digital helse ved Universitetet i Mannheim. Han leder Human-Technology Interaction Lab ved universitetsklinikken i Freiburg og sitter i styret for International Neuroethics Society.
-- **Nicolay Bérard-Andersen.** Nicolay Bérard-Andersen er seniorrådgiver for innovasjon ved UiO Growth House, Universitetet i Oslos innovasjonsenhet for livsvitenskap, helse og teknologi. Han er seriegründer med lang erfaring fra medisinsk-teknisk industri, og sivilingeniør fra ETH Zürich.
+- **Nicolay Bérard-Andersen.** Nicolay Bérard-Andersen er seniorrådgiver for innovasjon ved UiO Growth House, Universitetet i Oslos innovasjonsenhet for livsvitenskap, helse og teknologi. Han er seriegründer med lang erfaring fra medisinsk-teknisk industri, og har en MSc, Dipl. Ing., fra ETH Zürich.
 - **Ketil Widerberg.** Ketil Widerberg er daglig leder i Oslo Cancer Cluster. Han kom fra biofarmasiselskapet Photocure, der han ledet onkologiprosjekter og forretningsutvikling, og har en MBA fra University of Cambridge.
 - **Alex Moltzau.** Alex Moltzau bygger opp KI Norge, statens KI-enhet i Digitaliseringsdirektoratet. Før det var han nasjonal ekspert ved EUs KI-kontor i Brussel, der han var med på å skrive gjennomføringsrettsakter til KI-forordningen. Han er policy fellow ved Centre for Science and Policy ved University of Cambridge.
 
@@ -66,6 +66,7 @@ Rules for the advisors:
 
 - A portrait is a square crop, shown in black and white.
 - Files go in `site/assets/people/`, one per person: `ben-geisler.jpg`, `philipp-kellmeyer.jpg`, `nicolay-berard-andersen.jpg`, `ketil-widerberg.jpg`, `alex-moltzau.jpg`. At least 800 pixels on the short side.
+- The user asked on 29 November 2026 for each person’s LinkedIn photograph. LinkedIn does not serve them without a sign-in, so the user saves the files.
 - Until a file exists, the page shows the person's initials on sand.
 - Use only a photograph that the person has supplied or cleared, and that the photographer allows to be used.
 - The text alternative is "Portrait of" and the name; in Norwegian "Portrett av" and the name.
