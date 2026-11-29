@@ -36,7 +36,7 @@
 <a class="skip-link" href="#main">Hopp til innholdet</a>
 <header class="site-header">
   <div class="wrap">
-    <a class="brand" href="/"><img src="/assets/logos/vardeverk-wordmark.svg" alt="Vardeverk" width="115" height="18"></a>
+    <a class="brand" href="/"><img src="/assets/logos/vardeverk-wordmark.svg" alt="Vardeverk" width="141" height="22"></a>
     <nav class="site-nav" aria-label="Hovedmeny">
       <ul>
         <li><a href="/slik-virker-det/">Slik virker det</a></li>
@@ -51,7 +51,7 @@
 
   <section class="hero" aria-labelledby="hero-h">
     <div class="wrap grid">
-      <div class="col-7">
+      <div class="hero__text">
         <h1 id="hero-h" class="display">Vit før dere skriver.</h1>
         <p class="lead prose">Finn ut om muligheten er verdt å forfølge, før dere bruker måneder på søknaden.</p>
         <p class="prose">Vardeverk forteller forskere, og kontorene som støtter dem, hvilke utlysninger som er verdt en søknad før skrivingen begynner, og vurderer utkastet slik et fagpanel ville gjort før det sendes inn.</p>
@@ -59,6 +59,18 @@
           <a class="vv-btn vv-btn--primary" href="/kontakt/">Snakk med oss om en pilot</a>
           <a class="vv-btn vv-btn--quiet" href="/slik-virker-det/">Se hvordan en vurdering blir til</a>
         </div>
+      </div>
+      <div class="hero__art" aria-hidden="true">
+        <svg viewBox="0 0 480 440" focusable="false">
+          <rect class="art-fjord" x="32" y="200" width="224" height="248" rx="4"/>
+          <rect class="art-ink" x="336" y="320" width="128" height="128" rx="4"/>
+          <rect class="art-slate stone s1" x="52" y="164" width="184" height="32" rx="16"/>
+          <rect class="art-slate stone s2" x="80" y="128" width="128" height="32" rx="16"/>
+          <rect class="art-clay stone s3" x="108" y="92" width="72" height="32" rx="16"/>
+          <rect class="art-fjord stone s4" x="348" y="284" width="104" height="32" rx="16"/>
+          <rect class="art-fjord stone s5" x="364" y="248" width="72" height="32" rx="16"/>
+          <rect class="art-fjord stone s6" x="380" y="212" width="40" height="32" rx="16"/>
+        </svg>
       </div>
     </div>
   </section>
@@ -71,17 +83,37 @@
         </div>
       </div>
       <div class="grid">
-        <div class="col-4 block">
+        <div class="col-4 fact">
+          <div class="fact__chart" aria-hidden="true">
+            <div class="tally"><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+          </div>
           <p class="vv-figure">Omtrent 1 av 10</p>
           <p>Andelen søknader som innvilges i de store europeiske individuelle utlysningene. ERC Starting Grant 2026: 8,8&nbsp;%. MSCA Postdoctoral Fellowships 2025: 9,6&nbsp;%.</p>
           <p class="source">Kilder: <a href="https://erc.europa.eu/news-events/news/erc-2026-starting-grants-results">Det europeiske forskningsrådet, resultater for ERC Starting Grant 2026</a>; <a href="https://marie-sklodowska-curie-actions.ec.europa.eu/whats-new/news/msca-awards-eu4043-million-to-postdoctoral-researchers">Europakommisjonen, resultater for MSCA Postdoctoral Fellowships 2025</a>.</p>
         </div>
-        <div class="col-4 block">
+        <div class="col-4 fact">
+          <div class="fact__chart" aria-hidden="true">
+            <div class="span-bar"><i></i><i></i></div>
+          </div>
           <p class="vv-figure">30–50 arbeidsdager</p>
           <p>Tiden én søknad tar. En studie av en australsk nasjonal utlysning fant 34 arbeidsdager per søknad. En studie av østerriksk energiforskning fant rundt 50.</p>
           <p class="source">Kilder: <a href="https://doi.org/10.1136/bmjopen-2013-002800">Herbert mfl., BMJ Open, 2013</a>; <a href="https://doi.org/10.1371/journal.pone.0282320">Schweiger, PLOS ONE, 2023</a>.</p>
         </div>
-        <div class="col-4 block">
+        <div class="col-4 fact">
+          <div class="fact__chart" aria-hidden="true">
+            <div class="span-stack">
+              <div class="span-bar on"><i></i><i></i></div>
+              <div class="span-bar"><i></i><i></i></div>
+              <div class="span-bar"><i></i><i></i></div>
+              <div class="span-bar"><i></i><i></i></div>
+              <div class="span-bar"><i></i><i></i></div>
+              <div class="span-bar"><i></i><i></i></div>
+              <div class="span-bar"><i></i><i></i></div>
+              <div class="span-bar"><i></i><i></i></div>
+              <div class="span-bar"><i></i><i></i></div>
+              <div class="span-bar"><i></i><i></i></div>
+            </div>
+          </div>
           <p class="vv-figure">300–500 arbeidsdager</p>
           <p>Forskertiden bak hver innvilgede søknad, når én av ti søknader lykkes.</p>
           <p class="source">Regnestykke ut fra tallene over, ikke et målt tall.</p>
@@ -104,108 +136,100 @@
           <p class="lead">Én vurdering, to veier inn, og så en gjennomgang av utkastet.</p>
         </div>
       </div>
-      <ol class="vv-phases" data-reveal>
-        <li class="vv-phase vv-phase--current"><div class="vv-phase__name">Vurdering</div><div class="vv-phase__desc">Vardeverk Screen eller Vardeverk Map</div></li>
-        <li class="vv-phase"><div class="vv-phase__name">Review</div><div class="vv-phase__desc">Vardeverk Review</div></li>
-        <li class="vv-phase vv-phase--upcoming"><div class="vv-phase__name">Draft</div><div class="vv-phase__desc">Vardeverk Draft. Senere.</div></li>
-      </ol>
-      <div class="grid mt-8">
-        <article class="col-6 card">
-          <h3>Vardeverk Screen. Kom med en idé.</h3>
-          <p>En vurdering av én idé opp mot en bestemt utlysning: gå videre eller ikke. Dere kommer med en halv side og profilen deres. Den automatiske vurderingen blir gratis. En kontroll utført av en ekspert blir en betalt tjeneste.</p>
-        </article>
-        <article class="col-6 card">
-          <h3>Vardeverk Map. La utlysningene komme til dere.</h3>
-          <p>Utlysningene som passer til en profil, hentet automatisk fra finansiørenes portaler og vurdert opp mot profilen. For en forsker: et jevnlig sammendrag. For et institutt eller et forskningsstøttekontor: et utlysningskart.</p>
-        </article>
-      </div>
-      <div class="grid mt-8">
-        <div class="col-7 block">
-          <h3>Vurderingen</h3>
-          <p>Begge veier ender i én av fem vurderinger, med en anslått sjanse for innvilgelse, begrunnelsen og hva som ville endret den.</p>
-        </div>
-      </div>
-      <div class="grid mt-8">
-        <div class="col-7 block">
-          <h3>Vardeverk Review. Før dere sender inn.</h3>
+      <ol class="vv-phases route" data-reveal>
+        <li class="vv-phase vv-phase--current">
+          <div class="vv-phase__name">Vurdering</div>
+          <div class="vv-phase__desc">Vardeverk Screen eller Vardeverk Map</div>
+          <div class="route__ways">
+            <article class="card">
+              <span class="vv-icon vv-icon--24 vv-icon--decision" aria-hidden="true"></span>
+              <h3>Vardeverk Screen. Kom med en idé.</h3>
+              <p>En vurdering av én idé opp mot en bestemt utlysning: gå videre eller ikke. Dere kommer med en halv side og profilen deres. Den automatiske vurderingen blir gratis. En kontroll utført av en ekspert blir en betalt tjeneste.</p>
+            </article>
+            <article class="card">
+              <span class="vv-icon vv-icon--24 vv-icon--map" aria-hidden="true"></span>
+              <h3>Vardeverk Map. La utlysningene komme til dere.</h3>
+              <p>Utlysningene som passer til en profil, hentet automatisk fra finansiørenes portaler og vurdert opp mot profilen. For en forsker: et jevnlig sammendrag. For et institutt eller et forskningsstøttekontor: et utlysningskart.</p>
+            </article>
+          </div>
+          <p><strong>Vurderingen.</strong> Begge veier ender i én av fem vurderinger, med en anslått sjanse for innvilgelse, begrunnelsen og hva som ville endret den.</p>
+        </li>
+        <li class="vv-phase">
+          <div class="vv-phase__name">Review</div>
+          <div class="vv-phase__desc">Vardeverk Review. Før dere sender inn.</div>
           <p>En gjennomgang av hele utkastet slik et fagpanel ville vurdert det. Utkastet vurderes mot utlysningens kriterier og kontrolleres mot de formelle kravene, og en person går god for resultatet.</p>
-        </div>
-        <div class="col-5 block">
-          <h3 class="muted">Vardeverk Draft. Senere.</h3>
+        </li>
+        <li class="vv-phase vv-phase--upcoming">
+          <div class="vv-phase__name">Draft</div>
+          <div class="vv-phase__desc">Vardeverk Draft. Senere.</div>
           <p>Søknadsutvikling sammen med forskeren kommer senere.</p>
-        </div>
-      </div>
-      <div class="grid mt-8">
-        <p class="col-7 status-line">Vardeverk er under utvikling. Piloter med forskere og forskningsstøttekontorer er planlagt for 2027.</p>
-      </div>
+        </li>
+      </ol>
+      <p class="note mt-8"><span class="vv-icon vv-icon--info" aria-hidden="true"></span><span>Vardeverk er under utvikling. Piloter med forskere og forskningsstøttekontorer er planlagt for 2027.</span></p>
     </div>
   </section>
 
-  <section class="section" aria-labelledby="example-h">
-    <div class="wrap">
-      <div class="grid">
-        <div class="col-7 section__head">
-          <h2 id="example-h">Dette får forskeren</h2>
-        </div>
+  <section class="band band--fjord" aria-labelledby="example-h">
+    <div class="wrap grid">
+      <div class="exhibit__head">
+        <h2 id="example-h">Dette får forskeren</h2>
+        <p class="caption">Illustrasjon med en oppdiktet forsker. Ikke et reelt resultat.</p>
       </div>
-      <div class="grid">
-        <div class="col-8">
-            <article class="vv-verdict" data-verdict="conditions" data-reveal>
-              <div class="vv-verdict__head"><span class="vv-cairn" aria-hidden="true"><i></i><i></i><i></i></span> Gå videre med forbehold</div>
-              <div class="vv-verdict__body">
-                <div class="vv-verdict__intro">
-                  <p class="vv-verdict__context">ERC Starting Grant 2027 · Panel LS7 · Dr. A. Eksempel</p>
-                  <p class="vv-verdict__rec">Gå videre med forbehold. Ideen passer til utlysningen, og to mangler bør lukkes før skrivingen begynner.</p>
-                </div>
-                <div class="vv-verdict__field">
-                  <span class="vv-label">Grunnlag</span>
-                  <ul>
-                    <li>Forskningsspørsmålet ligger innenfor panelets beskrevne fagområde. Kilde: utlysningsteksten.</li>
-                    <li>To førsteforfatterartikler på feltet de siste tre årene. Kilde: publikasjonslisten.</li>
-                  </ul>
-                </div>
-                <div class="vv-verdict__field">
-                  <span class="vv-label">Sikkerhet</span>
-                  <div class="vv-figure">24&nbsp;%</div>
-                  <p class="muted">Anslått sjanse for innvilgelse. Intervall 15–35&nbsp;%. Snitt for utlysningen: omtrent 9&nbsp;%.</p>
-                  <p class="muted">Automatisk vurdering. Ikke kontrollert av en person.</p>
-                </div>
-                <div class="vv-verdict__field vv-verdict__scores">
-                  <span class="vv-label">Skårer</span>
-                  <div class="meters">
-                    <div class="vv-meter"><span class="vv-label">Samsvar med utlysningen</span><span class="vv-meter__value">8 <small>av 10</small></span><div class="vv-meter__track" aria-hidden="true"><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span><span></span><span></span></div></div>
-                    <div class="vv-meter"><span class="vv-label">Merittering</span><span class="vv-meter__value">6 <small>av 10</small></span><div class="vv-meter__track" aria-hidden="true"><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span><span></span><span></span><span></span><span></span></div></div>
-                    <div class="vv-meter"><span class="vv-label">Nyhetsverdi</span><span class="vv-meter__value">8 <small>av 10</small></span><div class="vv-meter__track" aria-hidden="true"><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span><span></span><span></span></div></div>
-                    <div class="vv-meter"><span class="vv-label">Gjennomførbarhet</span><span class="vv-meter__value">6 <small>av 10</small></span><div class="vv-meter__track" aria-hidden="true"><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span><span></span><span></span><span></span><span></span></div></div>
-                  </div>
-                </div>
-                <div class="vv-verdict__field">
-                  <span class="vv-label">Svakheter</span>
-                  <ul>
-                    <li>Ingen foreløpige data for delmål 2.</li>
-                    <li>Ingen samarbeidspartner oppgitt for hovedmetoden.</li>
-                  </ul>
-                </div>
-                <div class="vv-verdict__field">
-                  <span class="vv-label">Forbehold</span>
-                  <ul>
-                    <li>Legg til foreløpige data for delmål 2.</li>
-                    <li>Oppgi en samarbeidspartner for metoden.</li>
-                  </ul>
-                </div>
-                <div class="vv-verdict__field">
-                  <span class="vv-label">Passer også til</span>
-                  <p>FRIPRO, forskerprosjekt for tidlig karriere</p>
-                </div>
-                <div class="vv-verdict__field">
-                  <span class="vv-label">Hva søknaden er verdt</span>
-                  <p>24&nbsp;% × 1,5 millioner euro ≈ 360&nbsp;000 euro i forventet verdi, for omtrent 40 arbeidsdager med skriving.</p>
-                </div>
-                <div class="vv-verdict__next"><strong>Neste beslutning:</strong> Ny vurdering når de foreløpige dataene foreligger.</div>
+      <div class="exhibit__card">
+        <article class="vv-verdict" data-verdict="conditions" data-reveal>
+          <div class="vv-verdict__head"><span class="vv-cairn" aria-hidden="true"><i></i><i></i><i></i></span> Gå videre med forbehold</div>
+          <div class="vv-verdict__body">
+            <div class="vv-verdict__intro">
+              <p class="vv-verdict__context">ERC Starting Grant 2027 · Panel LS7 · Dr. A. Eksempel</p>
+              <p class="vv-verdict__rec">Gå videre med forbehold. Ideen passer til utlysningen, og to mangler bør lukkes før skrivingen begynner.</p>
+            </div>
+            <div class="vv-verdict__field">
+              <span class="vv-label">Grunnlag</span>
+              <ul>
+                <li>Forskningsspørsmålet ligger innenfor panelets beskrevne fagområde. Kilde: utlysningsteksten.</li>
+                <li>To førsteforfatterartikler på feltet de siste tre årene. Kilde: publikasjonslisten.</li>
+              </ul>
+            </div>
+            <div class="vv-verdict__field">
+              <span class="vv-label">Sikkerhet</span>
+              <div class="vv-figure">24&nbsp;%</div>
+              <p class="muted">Anslått sjanse for innvilgelse. Intervall 15–35&nbsp;%. Snitt for utlysningen: omtrent 9&nbsp;%.</p>
+              <p class="muted">Automatisk vurdering. Ikke kontrollert av en person.</p>
+            </div>
+            <div class="vv-verdict__field vv-verdict__scores">
+              <span class="vv-label">Skårer</span>
+              <div class="meters">
+                <div class="vv-meter"><span class="vv-label">Samsvar med utlysningen</span><span class="vv-meter__value">8 <small>av 10</small></span><div class="vv-meter__track" aria-hidden="true"><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span><span></span><span></span></div></div>
+                <div class="vv-meter"><span class="vv-label">Merittering</span><span class="vv-meter__value">6 <small>av 10</small></span><div class="vv-meter__track" aria-hidden="true"><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span><span></span><span></span><span></span><span></span></div></div>
+                <div class="vv-meter"><span class="vv-label">Nyhetsverdi</span><span class="vv-meter__value">8 <small>av 10</small></span><div class="vv-meter__track" aria-hidden="true"><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span><span></span><span></span></div></div>
+                <div class="vv-meter"><span class="vv-label">Gjennomførbarhet</span><span class="vv-meter__value">6 <small>av 10</small></span><div class="vv-meter__track" aria-hidden="true"><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span><span></span><span></span><span></span><span></span></div></div>
               </div>
-            </article>
-          <p class="caption">Illustrasjon med en oppdiktet forsker. Ikke et reelt resultat.</p>
-        </div>
+            </div>
+            <div class="vv-verdict__field">
+              <span class="vv-label">Svakheter</span>
+              <ul>
+                <li>Ingen foreløpige data for delmål 2.</li>
+                <li>Ingen samarbeidspartner oppgitt for hovedmetoden.</li>
+              </ul>
+            </div>
+            <div class="vv-verdict__field">
+              <span class="vv-label">Forbehold</span>
+              <ul>
+                <li>Legg til foreløpige data for delmål 2.</li>
+                <li>Oppgi en samarbeidspartner for metoden.</li>
+              </ul>
+            </div>
+            <div class="vv-verdict__field">
+              <span class="vv-label">Passer også til</span>
+              <p>FRIPRO, forskerprosjekt for tidlig karriere</p>
+            </div>
+            <div class="vv-verdict__field">
+              <span class="vv-label">Hva søknaden er verdt</span>
+              <p>24&nbsp;% × 1,5 millioner euro ≈ 360&nbsp;000 euro i forventet verdi, for omtrent 40 arbeidsdager med skriving.</p>
+            </div>
+            <div class="vv-verdict__next"><strong>Neste beslutning:</strong> Ny vurdering når de foreløpige dataene foreligger.</div>
+          </div>
+        </article>
       </div>
     </div>
   </section>
@@ -217,12 +241,12 @@
           <h2 id="verdicts-h">Fem vurderinger, aldri bare ja eller nei</h2>
         </div>
       </div>
-      <ul class="badges" role="list">
-        <li><span class="vv-badge" data-verdict="proceed"><span class="vv-cairn" aria-hidden="true"><i></i><i></i><i></i></span> Gå videre</span></li>
-        <li><span class="vv-badge" data-verdict="conditions"><span class="vv-cairn" aria-hidden="true"><i></i><i></i><i></i></span> Gå videre med forbehold</span></li>
-        <li><span class="vv-badge" data-verdict="strengthen"><span class="vv-cairn" aria-hidden="true"><i></i><i></i><i></i></span> Styrk før dere går videre</span></li>
-        <li><span class="vv-badge" data-verdict="stop"><span class="vv-cairn" aria-hidden="true"><i></i><i></i><i></i></span> Ikke gå videre</span></li>
-        <li><span class="vv-badge" data-verdict="unknown"><span class="vv-cairn" aria-hidden="true"><i></i><i></i><i></i></span> Utilstrekkelig grunnlag</span></li>
+      <ul class="verdicts" data-reveal>
+        <li class="verdict-tile" data-verdict="proceed"><span class="verdict-tile__word">Gå videre</span><span class="vv-cairn cairn-lg" aria-hidden="true"><i></i><i></i><i></i></span></li>
+        <li class="verdict-tile" data-verdict="conditions"><span class="verdict-tile__word">Gå videre med forbehold</span><span class="vv-cairn cairn-lg" aria-hidden="true"><i></i><i></i><i></i></span></li>
+        <li class="verdict-tile" data-verdict="strengthen"><span class="verdict-tile__word">Styrk før dere går videre</span><span class="vv-cairn cairn-lg" aria-hidden="true"><i></i><i></i><i></i></span></li>
+        <li class="verdict-tile" data-verdict="stop"><span class="verdict-tile__word">Ikke gå videre</span><span class="vv-cairn cairn-lg" aria-hidden="true"><i></i><i></i><i></i></span></li>
+        <li class="verdict-tile" data-verdict="unknown"><span class="verdict-tile__word">Utilstrekkelig grunnlag</span><span class="vv-cairn cairn-lg" aria-hidden="true"><i></i><i></i><i></i></span></li>
       </ul>
       <div class="grid mt-8">
         <p class="col-7 prose">Når omtrent én av ti søknader innvilges, vil de fleste ærlige vurderinger være «Styrk før dere går videre» eller «Ikke gå videre». Verdien ligger i ukene dere sparer, og i å vite hva som ville endret svaret.</p>
@@ -232,15 +256,15 @@
 
   <section class="section" aria-labelledby="calibration-h">
     <div class="wrap grid">
-      <div class="col-7">
-        <h2 id="calibration-h">Slik vil vi vite at vurderingene stemmer</h2>
-        <div class="prose mt-6">
+      <h2 id="calibration-h" class="rail__head">Slik vil vi vite at vurderingene stemmer</h2>
+      <div class="rail__body">
+        <div class="prose">
           <p>Av søknadene vi gir 20&nbsp;% sjanse, bør omtrent én av fem bli innvilget. Det kalles kalibrering, og det er det vi skal måle.</p>
           <p>Vi begynner med tidligere søknader der utfallet er kjent, både innvilgede og avslåtte, og spør om vurderingen rangerer dem slik panelene gjorde. Deretter prøver forskere den på reelle ideer. Etter det registrerer vi, med samtykke, hver tildelingsbeslutning og kalibrerer vurderingen på nytt.</p>
           <p>Kalibrering krever flere hundre utfall. Inntil da har hver vurdering et bredt usikkerhetsintervall, og den sier det.</p>
           <p>Kontrollene er de samme som brukes for kliniske prediksjonsmodeller: diskriminering, kalibrering og netto nytte.</p>
-          <p class="status-line">Vurderingene er ikke validert ennå.</p>
         </div>
+        <p class="note mt-6"><span class="vv-icon vv-icon--info" aria-hidden="true"></span><span>Vurderingene er ikke validert ennå.</span></p>
       </div>
     </div>
   </section>
@@ -254,14 +278,17 @@
       </div>
       <div class="grid">
         <div class="col-4 block">
+          <span class="vv-icon vv-icon--24 vv-icon--researcher" aria-hidden="true"></span>
           <h3>Forskere</h3>
           <p>Før ukene går med: Er denne ideen, for denne utlysningen, verdt en søknad?</p>
         </div>
         <div class="col-4 block">
+          <span class="vv-icon vv-icon--24 vv-icon--team" aria-hidden="true"></span>
           <h3>Institutter og forskningsgrupper</h3>
           <p>Hvilke utlysninger som passer for hvilke medarbeidere.</p>
         </div>
         <div class="col-4 block">
+          <span class="vv-icon vv-icon--24 vv-icon--expert-review" aria-hidden="true"></span>
           <h3>Forskningsstøtte og EU-kontorer</h3>
           <p>Vardeverk utvider rekkevidden til EU-kontorene. Det erstatter dem ikke.</p>
         </div>
@@ -269,7 +296,7 @@
     </div>
   </section>
 
-  <section class="section" aria-labelledby="pilot-h">
+  <section class="band band--sand closing" aria-labelledby="pilot-h" data-reveal>
     <div class="wrap grid">
       <div class="col-7">
         <h2 id="pilot-h">Bli med på en pilot</h2>
@@ -279,13 +306,15 @@
         </div>
       </div>
     </div>
+    <div class="closing__cairn" aria-hidden="true"><i></i><i></i><i></i></div>
   </section>
 
 </main>
 
-<footer class="site-footer">
+<footer class="site-footer" data-theme="dark">
   <div class="wrap">
-    <div>
+    <div class="footer-brand"><img src="/assets/logos/vardeverk-wordmark-reversed.svg" alt="Vardeverk" width="141" height="22"></div>
+    <div class="footer-contact">
       <span class="vv-label">Kontakt</span>
       <p><span data-contact>Slå på JavaScript for å se e-postadressen.</span></p>
     </div>

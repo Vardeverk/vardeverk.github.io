@@ -35,7 +35,7 @@
 <a class="skip-link" href="#main">Hopp til innholdet</a>
 <header class="site-header">
   <div class="wrap">
-    <a class="brand" href="/"><img src="/assets/logos/vardeverk-wordmark.svg" alt="Vardeverk" width="115" height="18"></a>
+    <a class="brand" href="/"><img src="/assets/logos/vardeverk-wordmark.svg" alt="Vardeverk" width="141" height="22"></a>
     <nav class="site-nav" aria-label="Hovedmeny">
       <ul>
         <li><a href="/slik-virker-det/" aria-current="page">Slik virker det</a></li>
@@ -53,38 +53,28 @@
       <div class="col-7">
         <h1>Slik blir en vurdering til</h1>
       </div>
+      <div class="waymark" aria-hidden="true"><i></i><i></i><i></i></div>
     </div>
   </section>
 
   <section class="section" aria-labelledby="inputs-h">
-    <div class="wrap">
-      <div class="grid">
-        <div class="col-7 section__head">
-          <h2 id="inputs-h">Hva som går inn</h2>
-        </div>
-      </div>
-      <div class="grid">
-        <div class="col-4 block">
-          <h3 class="with-icon"><span class="vv-icon vv-icon--document" aria-hidden="true"></span>Ideen</h3>
-          <p>En halv til to sider.</p>
-        </div>
-        <div class="col-4 block">
-          <h3 class="with-icon"><span class="vv-icon vv-icon--researcher" aria-hidden="true"></span>Forskeren</h3>
-          <p>CV, ORCID-iD og publikasjonsliste.</p>
-        </div>
-        <div class="col-4 block">
-          <h3 class="with-icon"><span class="vv-icon vv-icon--call" aria-hidden="true"></span>Utlysningen</h3>
-          <p>En lenke til utlysningen. Uten lenke rangerer Screen ordningene som passer.</p>
-        </div>
+    <div class="wrap grid">
+      <h2 id="inputs-h" class="rail__head">Hva som går inn</h2>
+      <div class="rail__body">
+        <dl class="spec">
+          <div><dt><span class="vv-icon vv-icon--document" aria-hidden="true"></span>Ideen</dt><dd>En halv til to sider.</dd></div>
+          <div><dt><span class="vv-icon vv-icon--researcher" aria-hidden="true"></span>Forskeren</dt><dd>CV, ORCID-iD og publikasjonsliste.</dd></div>
+          <div><dt><span class="vv-icon vv-icon--call" aria-hidden="true"></span>Utlysningen</dt><dd>En lenke til utlysningen. Uten lenke rangerer Screen ordningene som passer.</dd></div>
+        </dl>
       </div>
     </div>
   </section>
 
   <section class="section" aria-labelledby="steps-h">
     <div class="wrap grid">
-      <div class="col-7">
-        <h2 id="steps-h">Fire steg</h2>
-        <ol class="steps mt-8">
+      <h2 id="steps-h" class="rail__head">Fire steg</h2>
+      <div class="rail__body">
+        <ol class="steps">
           <li><div><h3>Trekk ut</h3><p>Opplysningene blir til en strukturert profil.</p></div></li>
           <li><div><h3>Vurder</h3><p>En beslutningsmodell besvarer lukkede spørsmål med sannsynligheter. Er søknaden støtteberettiget? Er den innenfor utlysningens tema? Hvordan skårer den på samsvar, merittering, nyhetsverdi og gjennomførbarhet?</p></div></li>
           <li><div><h3>Fordel</h3><p>Klare saker får en automatisk vurdering. Saker i gråsonen går til en person.</p></div></li>
@@ -100,18 +90,29 @@
 
   <section class="section" aria-labelledby="shows-h">
     <div class="wrap grid">
-      <div class="col-7">
-        <h2 id="shows-h">Hva en vurdering viser</h2>
-        <div class="prose mt-6">
-          <p>I denne rekkefølgen:</p>
-          <ol>
-            <li>anbefalingen;</li>
-            <li>sikkerheten, som en sannsynlighet med usikkerhetsintervall;</li>
-            <li>grunnlaget, der hver linje kan spores til en kilde;</li>
-            <li>de kritiske svakhetene;</li>
-            <li>nødvendige tiltak, eller forbeholdene for å gå videre;</li>
-            <li>og neste beslutningspunkt.</li>
-          </ol>
+      <h2 id="shows-h" class="rail__head">Hva en vurdering viser</h2>
+      <div class="rail__body">
+        <div class="shows">
+          <div class="prose">
+            <p>I denne rekkefølgen:</p>
+            <ol>
+              <li>anbefalingen;</li>
+              <li>sikkerheten, som en sannsynlighet med usikkerhetsintervall;</li>
+              <li>grunnlaget, der hver linje kan spores til en kilde;</li>
+              <li>de kritiske svakhetene;</li>
+              <li>nødvendige tiltak, eller forbeholdene for å gå videre;</li>
+              <li>og neste beslutningspunkt.</li>
+            </ol>
+          </div>
+          <div class="plan" aria-hidden="true">
+            <span class="plan__head"><span class="vv-cairn"><i></i><i></i><i></i></span></span>
+            <span class="plan__wide vv-label">Anbefaling</span>
+            <span class="vv-label">Grunnlag</span>
+            <span class="vv-label">Sikkerhet</span>
+            <span class="vv-label">Svakheter</span>
+            <span class="vv-label">Forbehold</span>
+            <span class="plan__wide vv-label">Neste beslutning</span>
+          </div>
         </div>
       </div>
     </div>
@@ -119,11 +120,17 @@
 
   <section class="section" aria-labelledby="kinds-h">
     <div class="wrap grid">
-      <div class="col-7">
-        <h2 id="kinds-h">Automatisk og ekspertkontrollert</h2>
-        <div class="prose mt-6">
-          <p>En automatisk vurdering er gratis, og den sier at ingen person har kontrollert den.</p>
-          <p>En ekspertkontrollert vurdering oppgir hvem som har gått god for den: grunnleggeren inntil videre, tidligere evaluatorer senere.</p>
+      <h2 id="kinds-h" class="rail__head">Automatisk og ekspertkontrollert</h2>
+      <div class="rail__body">
+        <div class="pair">
+          <div class="card">
+            <span class="vv-icon vv-icon--24 vv-icon--model" aria-hidden="true"></span>
+            <p>En automatisk vurdering er gratis, og den sier at ingen person har kontrollert den.</p>
+          </div>
+          <div class="card">
+            <span class="vv-icon vv-icon--24 vv-icon--expert-review" aria-hidden="true"></span>
+            <p>En ekspertkontrollert vurdering oppgir hvem som har gått god for den: grunnleggeren inntil videre, tidligere evaluatorer senere.</p>
+          </div>
         </div>
       </div>
     </div>
@@ -131,9 +138,9 @@
 
   <section class="section" aria-labelledby="review-h">
     <div class="wrap grid">
-      <div class="col-7">
-        <h2 id="review-h">Vardeverk Review</h2>
-        <div class="prose mt-6">
+      <h2 id="review-h" class="rail__head">Vardeverk Review</h2>
+      <div class="rail__body">
+        <div class="prose">
           <p>Når dere har bestemt dere for å skrive, leser Vardeverk Review hele utkastet slik et fagpanel ville gjort. Utkastet vurderes mot utlysningens kriterier, det et panel ville trukket for, blir markert, og de formelle kravene kontrolleres. En person går god for resultatet.</p>
         </div>
       </div>
@@ -142,9 +149,9 @@
 
   <section class="section" aria-labelledby="not-h">
     <div class="wrap grid">
-      <div class="col-7">
-        <h2 id="not-h">Hva Vardeverk ikke gjør</h2>
-        <div class="prose mt-6">
+      <h2 id="not-h" class="rail__head">Hva Vardeverk ikke gjør</h2>
+      <div class="rail__body">
+        <div class="prose">
           <p>Vardeverk skriver ikke søknaden. Forskeren skriver. Vardeverk vurderer og gjennomgår.</p>
           <p>En vurdering er et anslag, ikke et løfte om finansiering. Ikke alle muligheter bør forfølges, og en vurdering vil ofte si nettopp det.</p>
         </div>
@@ -154,21 +161,22 @@
 
   <section class="section" aria-labelledby="start-h">
     <div class="wrap grid">
-      <div class="col-7">
-        <h2 id="start-h">Hvor det begynner</h2>
-        <div class="prose mt-6">
+      <h2 id="start-h" class="rail__head">Hvor det begynner</h2>
+      <div class="rail__body">
+        <div class="prose">
           <p>Vardeverk begynner med Horisont Europa, medregnet Det europeiske forskningsrådet (ERC) og Marie Skłodowska-Curie-tiltakene (MSCA), og med FRIPRO i Forskningsrådet. Andre finansiører følger.</p>
-          <p class="status-line">Vardeverk er under utvikling. Piloter med forskere og forskningsstøttekontorer er planlagt for 2027.</p>
         </div>
+        <p class="note mt-6"><span class="vv-icon vv-icon--info" aria-hidden="true"></span><span>Vardeverk er under utvikling. Piloter med forskere og forskningsstøttekontorer er planlagt for 2027.</span></p>
       </div>
     </div>
   </section>
 
 </main>
 
-<footer class="site-footer">
+<footer class="site-footer" data-theme="dark">
   <div class="wrap">
-    <div>
+    <div class="footer-brand"><img src="/assets/logos/vardeverk-wordmark-reversed.svg" alt="Vardeverk" width="141" height="22"></div>
+    <div class="footer-contact">
       <span class="vv-label">Kontakt</span>
       <p><span data-contact>Slå på JavaScript for å se e-postadressen.</span></p>
     </div>

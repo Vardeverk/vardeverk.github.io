@@ -24,14 +24,14 @@ A later language gets its own folder, such as `/de/`, with the same five pages.
 
 | Section | Purpose | Components |
 |---|---|---|
-| Hero | Say what Vardeverk does in one view, with one primary action | Wordmark in the header, one primary button, one quiet link |
-| The problem | Three sourced figures that show why the decision before writing matters | Three figures in the `figure` style, with source lines |
-| The products | One verdict, two ways in, then a review | `PhaseTrack` with Verdict, Review, and Draft; Draft stays `upcoming` |
-| Example verdict | Show what a researcher receives | `VerdictCard`, `DecisionBadge`, `ScoreMeter`; labelled as an illustration |
-| The five verdicts | Name all five, and say that most honest verdicts are not "Proceed" | Five `DecisionBadge` items with word and glyph |
+| Hero | Say what Vardeverk does in one view, with one primary action | Wordmark in the header, one primary button, one quiet link; beside the text, the block-and-stone composition of the design system's cover |
+| The problem | Three sourced figures that show why the decision before writing matters | Three figures in the `figure` style, with source lines; above each, a small chart without words: one unit in ten, the 30 to 50 day span, ten proposals stacked with one funded |
+| The products | One verdict, two ways in, then a review | `PhaseTrack` with Verdict, Review, and Draft as the skeleton of the section; Screen and Map hang under the Verdict stop; Draft stays `upcoming` |
+| Example verdict | Show what a researcher receives | `VerdictCard` and `ScoreMeter` on a full-width `fjord` band; labelled as an illustration beside the heading |
+| The five verdicts | Name all five, and say that most honest verdicts are not "Proceed" | Five tiles in the status colour pairs, each with the verdict word and the cairn glyph at large scale |
 | How the verdicts will be checked | Say what calibration is, and that it is not yet shown | Text only |
 | Who it is for | Researchers; departments and groups; research-support offices | Three plain blocks |
-| Status and invitation | State where Vardeverk stands and invite pilot partners | One primary button |
+| Status and invitation | State where Vardeverk stands and invite pilot partners | One primary button, on a `sand` band with a cairn standing on the footer |
 
 ## How it works
 
@@ -73,6 +73,19 @@ What the site collects, who processes it, and how to ask for access or deletion.
 - The "Your material" section of How it works is left out until the user confirms each statement.
 - The Advisors section and the company details are left out until consent and the registration exist.
 - One `404.html` for both languages, Norwegian first.
+
+## Visual design, second pass of 29 November 2026
+
+The user asked for a stronger visual design inside the design system. No copy changed.
+
+- The composition follows the design system's cover: plain blocks in paper, sand, fjord, and ink, stacked stones, and one clay capstone per view.
+- Evidence sits beside the text: the charts in the problem section, the verdict card, the plan of the card on How it works, and the founder's credentials.
+- Inner pages use a heading rail: the section heading in the first four columns and the content from the sixth. Each page head carries a cairn waymark standing on its rule; the not-found page shows it in dashed outline. About shows the cairn large in "The name" instead.
+- The status of the products appears in a sunken note with the `info` icon.
+- The footer uses the design system's dark tokens as the block the page stands on. This is not a dark mode; the site stays light only.
+- Icons from the design system's set mark the two ways in, the three audiences, the three inputs, and the two kinds of verdict. Each sits next to its label.
+- The Open Graph image is the cover composition with the wordmark, and no other text.
+- Type uses only the steps of the design system's scale. Motion stays within the rule: the hero stones and the waymark settle on load, and the phase track, the verdict card, the five tiles, and the closing cairn reveal once on scroll.
 
 ## On every page
 

@@ -35,7 +35,7 @@
 <a class="skip-link" href="#main">Skip to content</a>
 <header class="site-header">
   <div class="wrap">
-    <a class="brand" href="/en/"><img src="/assets/logos/vardeverk-wordmark.svg" alt="Vardeverk" width="115" height="18"></a>
+    <a class="brand" href="/en/"><img src="/assets/logos/vardeverk-wordmark.svg" alt="Vardeverk" width="141" height="22"></a>
     <nav class="site-nav" aria-label="Main">
       <ul>
         <li><a href="/en/how-it-works/">How it works</a></li>
@@ -56,22 +56,26 @@
     </div>
   </section>
 
-  <section class="section" aria-labelledby="name-h">
+  <section class="section name" aria-labelledby="name-h">
     <div class="wrap grid">
-      <div class="col-7">
-        <h2 id="name-h">The name</h2>
-        <div class="prose mt-6">
-          <p>A <em>varde</em> is the stone cairn that marks the safe route over the mountain. <em>Verk</em> is the workshop.</p>
-        </div>
+      <h2 id="name-h" class="rail__head">The name</h2>
+      <p class="name-text lead">A <em>varde</em> is the stone cairn that marks the safe route over the mountain. <em>Verk</em> is the workshop.</p>
+      <div class="name-art" aria-hidden="true">
+        <svg viewBox="0 0 224 216" focusable="false">
+          <rect class="art-fjord" x="0" y="112" width="224" height="112" rx="4"/>
+          <rect class="art-slate" x="20" y="76" width="184" height="32" rx="16"/>
+          <rect class="art-slate" x="48" y="40" width="128" height="32" rx="16"/>
+          <rect class="art-clay" x="76" y="4" width="72" height="32" rx="16"/>
+        </svg>
       </div>
     </div>
   </section>
 
   <section class="section" aria-labelledby="company-h">
     <div class="wrap grid">
-      <div class="col-7">
-        <h2 id="company-h">The company</h2>
-        <div class="prose mt-6">
+      <h2 id="company-h" class="rail__head">The company</h2>
+      <div class="rail__body">
+        <div class="prose">
           <p>Vardeverk builds decision support for research funding. It is based in Oslo.</p>
           <p>Vardeverk tells researchers, and the offices that support them, which funding calls are worth a proposal before the writing starts, and reviews the draft the way a panel would before it goes in.</p>
         </div>
@@ -81,23 +85,28 @@
 
   <section class="section" aria-labelledby="founder-h">
     <div class="wrap grid">
-      <div class="col-7">
-        <h2 id="founder-h">Founder</h2>
-        <div class="prose mt-6">
+      <h2 id="founder-h" class="rail__head">Founder</h2>
+      <div class="rail__body">
+        <div class="prose">
           <h3>Benjamin P. Geisler, MD MPH · Founder</h3>
           <p>Ben Geisler is a physician and decision scientist. He is a board-certified internist, was a hospitalist at Massachusetts General Hospital and an instructor at Harvard Medical School, and worked for years as a senior consultant in health economics and outcomes research. He is a PhD candidate in health economics at the University of Oslo.</p>
           <p>Whether a proposal is worth writing is a value-of-information question, and that is his field.</p>
-          <p class="small muted">MD, Charité Berlin · MPH, Harvard · decision-sciences research fellowship, Boston</p>
         </div>
+        <ul class="creds mt-6">
+          <li>MD, Charité Berlin</li>
+          <li>MPH, Harvard</li>
+          <li>decision-sciences research fellowship, Boston</li>
+        </ul>
       </div>
     </div>
   </section>
 
 </main>
 
-<footer class="site-footer">
+<footer class="site-footer" data-theme="dark">
   <div class="wrap">
-    <div>
+    <div class="footer-brand"><img src="/assets/logos/vardeverk-wordmark-reversed.svg" alt="Vardeverk" width="141" height="22"></div>
+    <div class="footer-contact">
       <span class="vv-label">Contact</span>
       <p><span data-contact>Turn on JavaScript to see the e-mail address.</span></p>
     </div>

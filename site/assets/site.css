@@ -1,4 +1,6 @@
-/* Vardeverk website. Builds on tokens.css and bundle.css from the design system. */
+/* Vardeverk website. Builds on tokens.css and bundle.css from the design system.
+   Composition follows the system's cover: plain blocks in paper, sand, fjord and ink,
+   stacked stones, one clay capstone per view, hairlines, no shadows. */
 
 /* Schibsted Grotesk, self-hosted. One variable file per subset, weights 400 to 600. */
 @font-face {
@@ -18,56 +20,63 @@
   unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
 }
 
-/* Base */
+/* ---------- Base ---------- */
 html { background: var(--paper); -webkit-text-size-adjust: 100%; }
-body { margin: 0; min-height: 100vh; display: flex; flex-direction: column; }
+body { margin: 0; min-height: 100vh; display: flex; flex-direction: column; overflow-wrap: anywhere; }
 main { flex: 1 0 auto; }
 main:focus { outline: none; }
 img, svg { display: block; max-width: 100%; }
-h1, h2, h3, p, ul, ol, figure { margin: 0; }
+h1, h2, h3, p, ul, ol, dl, dd, figure { margin: 0; }
 a { color: var(--fjord); text-decoration-thickness: 1px; text-underline-offset: 0.15em; }
 a:hover { text-decoration-thickness: 2px; }
 :focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
-::selection { background: var(--fjord-soft); }
+::selection { background: var(--fjord-soft); color: var(--ink); }
+strong { font-weight: 600; }
 
-/* Type scale from the design system */
+/* ---------- Type: only the steps of the design system's scale ---------- */
 .display { font-size: 56px; line-height: 60px; font-weight: 600; letter-spacing: -0.02em; }
 h1, .h1 { font-size: 36px; line-height: 42px; font-weight: 600; letter-spacing: -0.015em; }
 h2, .h2 { font-size: 26px; line-height: 32px; font-weight: 600; letter-spacing: -0.01em; }
-h3, .h3 { font-size: 19px; line-height: 26px; font-weight: 600; }
-.lead { font-size: 19px; line-height: 28px; }
+h3, .h3 { font-size: 19px; line-height: 26px; font-weight: 600; letter-spacing: 0; }
+.lead { font-size: 19px; line-height: 26px; }
 .small { font-size: 14px; line-height: 20px; }
 .muted { color: var(--ink-muted); }
+h1, h2, h3, .h1, .h2, .h3, .display { text-wrap: balance; }
+p, li, dd { text-wrap: pretty; }
 .prose { max-width: 38em; }
-.block p, .card p { max-width: 38em; }
-h1, h2, h3, .h1, .h2, .h3, .display { text-wrap: balance; hyphens: auto; }
-/* Long compounds, addresses, and URLs break only when nothing else fits */
-body { overflow-wrap: anywhere; }
-.vv-verdict__body > * { min-width: 0; }
-p, li { text-wrap: pretty; }
 .prose > * + * { margin-top: var(--space-4); }
 .prose ul, .prose ol { padding-left: 20px; }
 .prose li + li { margin-top: var(--space-2); }
-strong { font-weight: 600; }
-
 @media (max-width: 899px) {
   .display { font-size: 36px; line-height: 42px; letter-spacing: -0.015em; }
-  h1, .h1 { font-size: 30px; line-height: 36px; }
-  h2, .h2 { font-size: 22px; line-height: 28px; }
-  .lead { font-size: 17px; line-height: 26px; }
+}
+@media (max-width: 639px) {
+  h1, h2, h3, .h1, .h2, .h3, .display { hyphens: auto; }
 }
 
-/* Layout: a 12-column grid, left-aligned, text at most seven columns wide */
-.wrap { width: 100%; max-width: 1216px; margin-inline: auto; padding-inline: var(--space-6); box-sizing: border-box; }
+/* ---------- Layout: 12 columns, left-aligned, text at most seven wide ---------- */
+.wrap { width: 100%; max-width: 1216px; margin-left: auto; margin-right: auto; padding-left: var(--space-6); padding-right: var(--space-6); box-sizing: border-box; }
 .grid { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: var(--space-6); row-gap: var(--space-8); }
-.col-4 { grid-column: span 4; }
-.col-5 { grid-column: span 5; }
-.col-6 { grid-column: span 6; }
-.col-7 { grid-column: span 7; }
-.col-8 { grid-column: span 8; }
-.col-12 { grid-column: 1 / -1; }
+.grid > * { grid-column: 1 / -1; }
+@media (min-width: 900px) {
+  .col-4 { grid-column: span 4; }
+  .col-5 { grid-column: span 5; }
+  .col-6 { grid-column: span 6; }
+  .col-7 { grid-column: span 7; }
+  .col-8 { grid-column: span 8; }
+  /* Heading rail: the section heading in the first four columns, the content from the sixth */
+  .rail__head { grid-column: 1 / span 4; position: sticky; top: var(--space-8); align-self: start; }
+  .rail__body { grid-column: 6 / -1; }
+  .hero__text { grid-column: 1 / span 7; }
+  .hero__art { grid-column: 8 / -1; }
+  .exhibit__head { grid-column: 1 / span 4; position: sticky; top: var(--space-8); align-self: start; }
+  .exhibit__card { grid-column: 5 / -1; }
+  .name-text { grid-column: 6 / span 4; }
+  .name-art { grid-column: 10 / -1; }
+  .deflist__row > h2 { grid-column: 1 / span 4; }
+  .deflist__row > p { grid-column: 6 / -1; }
+}
 .section { padding-top: var(--space-16); padding-bottom: var(--space-16); border-top: 1px solid var(--line); }
-.section--first { border-top: 0; }
 .section__head { margin-bottom: var(--space-8); }
 .section__head .lead { margin-top: var(--space-3); }
 .stack > * + * { margin-top: var(--space-6); }
@@ -76,28 +85,33 @@ strong { font-weight: 600; }
 .mt-6 { margin-top: var(--space-6); }
 .mt-8 { margin-top: var(--space-8); }
 
+/* Bands: full-width fields in fjord or sand. Text on fjord is on-fjord; text on sand is ink. */
+.band { padding-top: var(--space-16); padding-bottom: var(--space-16); }
+.band--fjord { background: var(--fjord); color: var(--on-fjord); }
+.band--sand { background: var(--sand); color: var(--ink); }
+.band + .section { border-top: 0; }
+.band--fjord, .band--sand, .site-footer, .verdict-tile, .hero__art { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+
 @media (max-width: 899px) {
-  .grid > * { grid-column: 1 / -1; }
   .grid { row-gap: var(--space-6); }
-  .section { padding-top: var(--space-12); padding-bottom: var(--space-12); }
+  .section, .band { padding-top: var(--space-12); padding-bottom: var(--space-12); }
 }
 @media (max-width: 639px) {
-  .wrap { padding-inline: var(--space-4); }
+  .wrap { padding-left: var(--space-4); padding-right: var(--space-4); }
 }
 
-/* Skip link */
+/* ---------- Skip link ---------- */
 .skip-link { position: absolute; top: -200px; left: var(--space-4); z-index: 10; padding: var(--space-2) var(--space-4); background: var(--fjord); color: var(--on-fjord); border-radius: var(--radius-md); font-weight: 600; text-decoration: none; }
 .skip-link:focus { top: var(--space-4); }
 .visually-hidden { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
 
-/* Header */
+/* ---------- Header ---------- */
 .site-header { border-bottom: 1px solid var(--line); }
 .site-header .wrap { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--space-3) var(--space-6); min-height: 72px; padding-top: var(--space-4); padding-bottom: var(--space-4); }
 .brand { display: inline-block; padding-top: var(--space-1); padding-bottom: var(--space-1); }
-.brand img { height: 18px; width: auto; }
+.brand img { height: 22px; width: auto; }
 .site-nav ul { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-2) var(--space-6); list-style: none; margin: 0; padding: 0; }
-.site-nav a { display: inline-block; font-size: 15px; line-height: 20px; font-weight: 500; color: var(--ink-muted); text-decoration: none; padding-top: var(--space-2); padding-bottom: var(--space-2); border-bottom: 2px solid transparent; }
-.site-nav a { transition: color var(--dur-fast) ease, border-bottom-color var(--dur-fast) ease; }
+.site-nav a { display: inline-block; font-size: 14px; line-height: 20px; font-weight: 500; color: var(--ink-muted); text-decoration: none; padding-top: var(--space-2); padding-bottom: var(--space-2); border-bottom: 2px solid transparent; transition: color var(--dur-fast) ease, border-bottom-color var(--dur-fast) ease; }
 @media (hover: hover) and (pointer: fine) {
   .site-nav a:hover { color: var(--ink); border-bottom-color: var(--line-strong); }
 }
@@ -108,38 +122,106 @@ strong { font-weight: 600; }
   .lang-switch { padding-left: var(--space-4); }
 }
 
-/* Page head on inner pages */
-.page-head { padding-top: var(--space-16); padding-bottom: var(--space-12); }
-.page-head .lead { margin-top: var(--space-4); }
-@media (max-width: 899px) {
-  .page-head { padding-top: var(--space-12); padding-bottom: var(--space-8); }
-}
-
-/* Hero */
-.hero { padding-top: var(--space-24); padding-bottom: var(--space-16); }
-.hero .lead { margin-top: var(--space-6); }
-.hero .lead + p { margin-top: var(--space-4); }
+/* ---------- Hero: headline beside the cover composition ---------- */
+.hero { overflow: hidden; }
+.hero > .wrap { align-items: stretch; row-gap: 0; }
+.hero__text { padding-top: var(--space-24); padding-bottom: var(--space-24); }
+.hero__text .lead { margin-top: var(--space-6); }
+.hero__text .lead + p { margin-top: var(--space-4); }
 .actions { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-3) var(--space-4); margin-top: var(--space-8); }
+.hero__art { position: relative; min-height: 440px; }
+/* The sand field starts at 60% of the art and runs off the right edge of the page */
+.hero__art::before { content: ""; position: absolute; top: 0; bottom: 0; left: 60%; width: 100vw; background: var(--sand); }
+.hero__art svg { position: absolute; left: 0; bottom: 0; width: 100%; height: auto; overflow: visible; }
+.art-fjord { fill: var(--fjord); }
+.art-ink { fill: var(--ink); }
+.art-slate { fill: var(--slate); }
+.art-clay { fill: var(--clay); }
 @media (max-width: 899px) {
-  .hero { padding-top: var(--space-16); padding-bottom: var(--space-12); }
+  .hero__text { padding-top: var(--space-16); padding-bottom: var(--space-12); }
+  .hero__art { min-height: 0; max-width: 480px; }
+  .hero__art svg { position: relative; }
 }
 
-/* Stacked blocks: a hairline on top, like a stone laid on another */
+/* ---------- Page head on inner pages, with a cairn waymark standing on the rule ---------- */
+.page-head { padding-top: var(--space-24); padding-bottom: var(--space-12); }
+.page-head > .wrap { position: relative; }
+.page-head .lead { margin-top: var(--space-4); }
+.page-head + .section { border-top-color: var(--line-strong); }
+.waymark { position: absolute; right: var(--space-6); bottom: calc(4px - var(--space-12)); display: flex; flex-direction: column; align-items: center; gap: 4px; }
+.waymark i { display: block; height: var(--space-6); border-radius: var(--radius-stone); background: var(--slate); }
+.waymark i:nth-child(1) { width: 48px; background: var(--clay); }
+.waymark i:nth-child(2) { width: 80px; }
+.waymark i:nth-child(3) { width: 112px; }
+.waymark--ghost i, .waymark--ghost i:nth-child(1) { background: transparent; border: 1.5px dashed var(--line-strong); box-sizing: border-box; }
+@media (max-width: 899px) {
+  .page-head { padding-top: var(--space-16); padding-bottom: var(--space-8); }
+  .waymark { bottom: calc(4px - var(--space-8)); }
+}
+@media (max-width: 639px) {
+  .waymark { display: none; }
+}
+
+/* ---------- Stacked blocks: a rule on top, like a stone laid on another ---------- */
 .block { border-top: 1px solid var(--line-strong); padding-top: var(--space-4); }
 .block > * + * { margin-top: var(--space-2); }
-.block .vv-figure { color: var(--ink); }
 .block h3 + p { margin-top: var(--space-3); }
+.block > .vv-icon { display: block; color: var(--ink-muted); margin-bottom: var(--space-3); }
+.block p, .card p { max-width: 38em; }
 .source { font-size: 14px; line-height: 20px; color: var(--ink-muted); margin-top: var(--space-3); }
 .card { background: var(--surface-raised); border: 1px solid var(--line); border-radius: var(--radius-md); padding: var(--space-6); }
 .card > * + * { margin-top: var(--space-3); }
-.status-line { font-weight: 500; }
+.card > .vv-icon { display: block; color: var(--ink-muted); }
 
-/* Phase track on small screens: one stone under another */
-@media (max-width: 639px) {
-  .vv-phases { grid-template-columns: 1fr; row-gap: var(--space-6); }
+/* Status note: where the products stand, set in a sunken well */
+.note { display: flex; align-items: flex-start; gap: var(--space-3); max-width: 38em; box-sizing: border-box; padding: var(--space-4); background: var(--surface-sunken); border-radius: var(--radius-md); font-weight: 500; }
+.note .vv-icon { color: var(--ink-muted); margin-top: 2px; }
+
+/* ---------- The problem: three figures, each with a small chart standing on its rule ---------- */
+.fact { display: flex; flex-direction: column; }
+.fact__chart { height: 104px; display: flex; align-items: flex-end; padding-bottom: 4px; border-bottom: 1px solid var(--line-strong); margin-bottom: var(--space-4); }
+.fact .vv-figure { color: var(--ink); }
+.fact > p + p { margin-top: var(--space-2); }
+.fact > .source { margin-top: var(--space-3); }
+/* One proposal in ten */
+.tally { display: grid; grid-template-columns: repeat(10, minmax(0, 1fr)); gap: 4px; width: 100%; }
+.tally i { height: 16px; box-sizing: border-box; border: 1px solid var(--line-strong); border-radius: var(--radius-sm); }
+.tally i.on { background: var(--fjord); border-color: var(--fjord); }
+/* 30 working days for certain, up to 50 */
+.span-bar { display: flex; gap: 2px; width: 100%; height: 16px; }
+.span-bar i { box-sizing: border-box; border-radius: var(--radius-sm); }
+.span-bar i:first-child { flex: 3; background: var(--fjord); }
+.span-bar i:last-child { flex: 2; background: var(--fjord-soft); border: 1px dashed var(--fjord); }
+/* Ten proposals, one funded */
+.span-stack { display: grid; gap: 2px; width: 100%; }
+.span-stack .span-bar { height: 8px; }
+.span-stack .span-bar i:first-child { background: var(--slate); }
+.span-stack .span-bar i:last-child { background: var(--line); border: 0; }
+.span-stack .span-bar.on i:first-child { background: var(--fjord); }
+.span-stack .span-bar.on i:last-child { background: var(--fjord-soft); border: 1px dashed var(--fjord); }
+@media (max-width: 899px) {
+  .fact__chart { height: auto; padding-top: var(--space-2); }
 }
 
-/* Example verdict */
+/* ---------- The products: the phase track as the skeleton of the section ---------- */
+.route.vv-phases { grid-template-columns: 7fr 3fr 2fr; }
+.route .vv-phase { padding-right: var(--space-6); }
+.route .vv-phase:last-child { padding-right: 0; }
+.route .vv-phase > p { margin-top: var(--space-4); }
+.route__ways { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-4); margin-top: var(--space-6); }
+.route__ways + p { max-width: 38em; }
+@media (max-width: 899px) {
+  .route.vv-phases { grid-template-columns: minmax(0, 1fr); row-gap: var(--space-8); }
+  .route .vv-phase { padding-right: 0; }
+}
+@media (max-width: 639px) {
+  .vv-phases { grid-template-columns: minmax(0, 1fr); row-gap: var(--space-6); }
+  .route__ways { grid-template-columns: minmax(0, 1fr); }
+}
+
+/* ---------- Example verdict, staged on the fjord band ---------- */
+.vv-verdict { color: var(--ink); }
+.vv-verdict__body > * { min-width: 0; }
 .vv-verdict__intro { grid-column: 1 / -1; }
 .vv-verdict__context { font-size: 14px; line-height: 20px; color: var(--ink-muted); margin-bottom: var(--space-2); }
 .vv-verdict__field p { font-size: 14px; line-height: 20px; }
@@ -147,27 +229,90 @@ strong { font-weight: 600; }
 .vv-verdict__field .vv-figure { color: var(--ink); }
 .vv-verdict__scores { grid-column: 1 / -1; }
 .meters { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-4) var(--space-8); }
-.caption { font-size: 14px; line-height: 20px; color: var(--ink-muted); margin-top: var(--space-3); }
+.caption { font-size: 14px; line-height: 20px; margin-top: var(--space-3); }
 @media (max-width: 639px) {
-  .vv-verdict__body { grid-template-columns: 1fr; }
-  .vv-verdict__rec { font-size: 22px; line-height: 30px; }
-  .meters { grid-template-columns: 1fr; }
+  .vv-verdict__body { grid-template-columns: minmax(0, 1fr); }
+  .meters { grid-template-columns: minmax(0, 1fr); }
 }
 
-/* Five verdicts */
-.badges { display: flex; flex-wrap: wrap; gap: var(--space-3); list-style: none; margin: 0; padding: 0; }
+/* ---------- The five verdicts: the cairn glyph at exhibit scale ---------- */
+.verdicts { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: var(--space-2); list-style: none; margin: 0; padding: 0; }
+.verdict-tile { display: flex; flex-direction: column; justify-content: space-between; gap: var(--space-8); min-height: 184px; box-sizing: border-box; padding: var(--space-6); border-radius: var(--radius-md); }
+.verdict-tile[data-verdict="proceed"] { color: var(--status-proceed); background: var(--status-proceed-soft); }
+.verdict-tile[data-verdict="conditions"] { color: var(--status-conditions); background: var(--status-conditions-soft); }
+.verdict-tile[data-verdict="strengthen"] { color: var(--status-strengthen); background: var(--status-strengthen-soft); }
+.verdict-tile[data-verdict="stop"] { color: var(--status-stop); background: var(--status-stop-soft); }
+.verdict-tile[data-verdict="unknown"] { color: var(--status-unknown); background: var(--status-unknown-soft); }
+.verdict-tile__word { font-size: 19px; line-height: 26px; font-weight: 600; }
+.vv-cairn.cairn-lg { width: 72px; gap: 4px; align-self: flex-start; }
+.vv-cairn.cairn-lg i { height: 16px; border-width: 2px; box-sizing: border-box; }
+.vv-cairn.cairn-lg i:nth-child(1) { width: 36px; }
+.vv-cairn.cairn-lg i:nth-child(2) { width: 52px; }
+.vv-cairn.cairn-lg i:nth-child(3) { width: 72px; }
+[data-verdict="unknown"] .vv-cairn.cairn-lg i { border-width: 1.5px; }
+@media (max-width: 899px) {
+  .verdicts { grid-template-columns: minmax(0, 1fr); }
+  .verdict-tile { flex-direction: row-reverse; justify-content: flex-end; align-items: center; gap: var(--space-6); min-height: 0; padding: var(--space-4) var(--space-6); }
+  .vv-cairn.cairn-lg { align-self: center; }
+}
 
+/* ---------- Closing invitation: a sand band with a cairn standing on the footer ---------- */
+.closing { position: relative; overflow: hidden; }
+.closing .actions { margin-top: var(--space-6); }
+.closing__cairn { position: absolute; right: max(var(--space-6), calc((100% - 1216px) / 2 + var(--space-6))); bottom: 4px; display: flex; flex-direction: column; align-items: center; gap: 4px; }
+.closing__cairn i { display: block; height: var(--space-8); border-radius: var(--radius-stone); background: var(--fjord); }
+.closing__cairn i:nth-child(1) { width: 48px; }
+.closing__cairn i:nth-child(2) { width: 96px; }
+.closing__cairn i:nth-child(3) { width: 144px; }
+@media (max-width: 899px) {
+  .closing { padding-bottom: calc(var(--space-12) + 120px); }
+}
+@media (max-width: 639px) {
+  .closing__cairn { right: var(--space-4); }
+}
+
+/* ---------- How it works ---------- */
+/* What goes in, and the founder's credentials: a specification list */
+.spec { border-top: 1px solid var(--line-strong); }
+.spec > div { display: grid; grid-template-columns: 208px minmax(0, 1fr); column-gap: var(--space-6); padding-top: var(--space-4); padding-bottom: var(--space-4); border-bottom: 1px solid var(--line); }
+.spec dt { display: flex; align-items: center; gap: var(--space-2); font-size: 19px; line-height: 26px; font-weight: 600; }
+.spec dt .vv-icon { color: var(--ink-muted); }
+.spec dd { margin: 0; padding-top: 1px; }
 /* Numbered steps */
 .steps { list-style: none; padding: 0; counter-reset: step; }
 .steps li { counter-increment: step; display: grid; grid-template-columns: 48px minmax(0, 1fr); gap: var(--space-4); border-top: 1px solid var(--line); padding-top: var(--space-4); padding-bottom: var(--space-6); }
+.steps li:first-child { border-top-color: var(--line-strong); }
 .steps li::before { content: counter(step); font-size: 32px; line-height: 36px; font-weight: 500; letter-spacing: -0.01em; font-variant-numeric: tabular-nums; color: var(--fjord); }
 .steps h3 + p { margin-top: var(--space-2); }
+/* What a verdict shows: the list beside a plan of the card */
+.shows { display: grid; grid-template-columns: minmax(0, 1fr) 264px; gap: var(--space-8); align-items: start; }
+.plan { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1px; background: var(--line); border: 1px solid var(--line); border-radius: var(--radius-md); overflow: hidden; }
+.plan > span { background: var(--surface-raised); padding: var(--space-3) var(--space-3) var(--space-6); }
+.plan > .plan__wide { grid-column: 1 / -1; }
+.plan > .plan__head { grid-column: 1 / -1; background: var(--surface-sunken); padding: var(--space-2) var(--space-3); color: var(--ink-muted); display: flex; }
+/* Automatic and expert-checked */
+.pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-6); }
+@media (max-width: 639px) {
+  .spec > div { grid-template-columns: minmax(0, 1fr); row-gap: var(--space-1); }
+  .shows { grid-template-columns: minmax(0, 1fr); }
+  .pair { grid-template-columns: minmax(0, 1fr); }
+}
 
-/* Icon beside a label */
-.with-icon { display: flex; align-items: center; gap: var(--space-2); }
-.with-icon .vv-icon { color: var(--ink-muted); }
+/* ---------- About: the cairn, drawn as on the cover ---------- */
+.name-art { align-self: end; overflow: hidden; margin-bottom: calc(-1 * var(--space-16)); }
+.name-art svg { width: 100%; height: auto; }
+.creds { list-style: none; padding: 0; max-width: 38em; border-top: 1px solid var(--line-strong); }
+.creds li { padding-top: var(--space-3); padding-bottom: var(--space-3); border-bottom: 1px solid var(--line); font-size: 14px; line-height: 20px; color: var(--ink-muted); }
+@media (max-width: 899px) {
+  .name-art { max-width: 224px; margin-bottom: calc(-1 * var(--space-12)); }
+}
 
-/* Form */
+/* ---------- Privacy: definition rows ---------- */
+.deflist { border-top: 1px solid var(--line-strong); }
+.deflist__row { padding-top: var(--space-6); padding-bottom: var(--space-6); border-bottom: 1px solid var(--line); row-gap: var(--space-2); }
+.deflist__row > p { max-width: 38em; }
+
+/* ---------- Form ---------- */
 .form { display: grid; gap: var(--space-6); max-width: 38em; }
 .field { display: grid; gap: var(--space-2); }
 .field label { font-weight: 500; }
@@ -181,16 +326,27 @@ strong { font-weight: 600; }
 .form-note { font-size: 14px; line-height: 20px; color: var(--ink-muted); }
 .form-sent { font-weight: 500; }
 
-/* Footer */
-.site-footer { border-top: 1px solid var(--line); padding-top: var(--space-12); padding-bottom: var(--space-12); margin-top: var(--space-8); }
-.site-footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-start; gap: var(--space-6) var(--space-8); font-size: 14px; line-height: 20px; }
-.site-footer .vv-label { display: block; margin-bottom: var(--space-2); }
-.footer-links { display: flex; flex-wrap: wrap; gap: var(--space-2) var(--space-6); list-style: none; margin: 0; padding: 0; }
+/* ---------- Footer: the system's dark theme, as the ink block the page stands on ---------- */
+.site-footer { --focus: var(--fjord); background: var(--paper); color: var(--ink); padding-top: var(--space-12); padding-bottom: var(--space-12); }
+.site-footer .wrap { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: var(--space-6); row-gap: var(--space-8); align-items: start; font-size: 14px; line-height: 20px; }
+.site-footer .wrap > * { grid-column: 1 / -1; }
+.footer-brand img { height: 22px; width: auto; }
+.footer-contact .vv-label { display: block; margin-bottom: var(--space-2); }
+.footer-links { display: flex; flex-wrap: wrap; justify-content: flex-start; gap: var(--space-2) var(--space-6); list-style: none; margin: 0; padding: 0; }
 .footer-links a { display: inline-block; padding-top: var(--space-1); padding-bottom: var(--space-1); }
+@media (min-width: 900px) {
+  .site-footer .wrap > .footer-brand { grid-column: 1 / span 5; }
+  .site-footer .wrap > .footer-contact { grid-column: 6 / span 4; }
+  .site-footer .wrap > .footer-links { grid-column: 10 / -1; justify-content: flex-end; }
+}
 
-/* Motion. Fades and position changes only, 150 to 200 ms, ease-out, one-shot.
-   The hero settle is CSS alone. The reveals need the .js class, which motion.js adds
-   only when an IntersectionObserver exists, so nothing stays hidden without JavaScript. */
+/* ---------- Not found ---------- */
+.not-found { padding-top: var(--space-16); padding-bottom: var(--space-16); }
+.not-found + .not-found { border-top: 1px solid var(--line); }
+
+/* ---------- Motion. Fades and position changes only, 150 to 200 ms, ease-out, one-shot.
+   Stones settle from above. The reveals need the .js class, which motion.js adds only
+   when an IntersectionObserver exists, so nothing stays hidden without JavaScript. ---------- */
 :root {
   --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
   --dur-fast: 150ms;
@@ -199,21 +355,31 @@ strong { font-weight: 600; }
 @keyframes settle { from { opacity: 0; transform: translateY(-6px); } }
 @keyframes fade { from { opacity: 0; } }
 
-/* 1. Stones settling: the hero on load, and the head of each inner page */
-.hero h1, .hero .lead, .hero .lead + p, .hero .actions, .page-head h1, .page-head .lead {
+/* Hero and page heads on load: the text, then the stones, bottom stone first */
+.hero__text > h1, .hero__text > p, .hero__text > .actions, .page-head h1, .page-head .lead,
+.hero__art .stone, .waymark i {
   animation: settle var(--dur-base) var(--ease-out) backwards;
 }
-.hero .lead, .page-head .lead { animation-delay: 60ms; }
-.hero .lead + p { animation-delay: 110ms; }
-.hero .actions { animation-delay: 150ms; }
+.hero__text > .lead, .page-head .lead { animation-delay: 60ms; }
+.hero__text > .lead + p { animation-delay: 110ms; }
+.hero__text > .actions { animation-delay: 150ms; }
+.hero__art .s1 { animation-delay: 180ms; }
+.hero__art .s2 { animation-delay: 250ms; }
+.hero__art .s3 { animation-delay: 320ms; }
+.hero__art .s4 { animation-delay: 280ms; }
+.hero__art .s5 { animation-delay: 350ms; }
+.hero__art .s6 { animation-delay: 420ms; }
+.waymark i:nth-child(3) { animation-delay: 120ms; }
+.waymark i:nth-child(2) { animation-delay: 190ms; }
+.waymark i:nth-child(1) { animation-delay: 260ms; }
 
-/* 2. Phase track: the stops land on the line left to right */
+/* Phase track: the stops land on the line left to right */
 .js .vv-phases[data-reveal] .vv-phase { opacity: 0; transform: translateY(-6px); transition: opacity var(--dur-fast) var(--ease-out), transform var(--dur-fast) var(--ease-out); }
 .js .vv-phases[data-reveal].is-in .vv-phase { opacity: 1; transform: none; }
 .js .vv-phases[data-reveal] .vv-phase:nth-child(2) { transition-delay: 70ms; }
 .js .vv-phases[data-reveal] .vv-phase:nth-child(3) { transition-delay: 130ms; }
 
-/* 3 and 4. Example verdict: the band fades in, the cairn is built bottom-up, the meters fill */
+/* Example verdict: the band fades in, the cairn is built bottom-up, the meters fill */
 .js .vv-verdict[data-reveal] .vv-verdict__head { opacity: 0; transition: opacity var(--dur-base) var(--ease-out); }
 .js .vv-verdict[data-reveal].is-in .vv-verdict__head { opacity: 1; }
 .js .vv-verdict[data-reveal] .vv-verdict__head .vv-cairn i { opacity: 0; transform: translateY(-2px); transition: opacity var(--dur-fast) var(--ease-out), transform var(--dur-fast) var(--ease-out); }
@@ -235,13 +401,29 @@ strong { font-weight: 600; }
 .js .vv-verdict[data-reveal] .vv-meter__track span:nth-child(9)::after { transition-delay: 280ms; }
 .js .vv-verdict[data-reveal] .vv-meter__track span:nth-child(10)::after { transition-delay: 300ms; }
 
+/* Five verdicts: the tiles land left to right */
+.js .verdicts[data-reveal] .verdict-tile { opacity: 0; transform: translateY(-6px); transition: opacity var(--dur-fast) var(--ease-out), transform var(--dur-fast) var(--ease-out); }
+.js .verdicts[data-reveal].is-in .verdict-tile { opacity: 1; transform: none; }
+.js .verdicts[data-reveal] .verdict-tile:nth-child(2) { transition-delay: 50ms; }
+.js .verdicts[data-reveal] .verdict-tile:nth-child(3) { transition-delay: 90ms; }
+.js .verdicts[data-reveal] .verdict-tile:nth-child(4) { transition-delay: 120ms; }
+.js .verdicts[data-reveal] .verdict-tile:nth-child(5) { transition-delay: 150ms; }
+
+/* The closing cairn settles when the invitation scrolls into view */
+.js .closing[data-reveal] .closing__cairn i { opacity: 0; transform: translateY(-6px); transition: opacity var(--dur-base) var(--ease-out), transform var(--dur-base) var(--ease-out); }
+.js .closing[data-reveal].is-in .closing__cairn i { opacity: 1; transform: none; }
+.js .closing[data-reveal] .closing__cairn i:nth-child(2) { transition-delay: 70ms; }
+.js .closing[data-reveal] .closing__cairn i:nth-child(1) { transition-delay: 140ms; }
+
 /* The confirmation that replaces the form fades in */
 .form-sent { animation: fade var(--dur-base) var(--ease-out); }
 
 /* Print: nothing waits for a scroll or an animation */
 @media print {
-  .hero h1, .hero .lead, .hero .lead + p, .hero .actions, .page-head h1, .page-head .lead, .form-sent { animation: none; }
+  .hero__text > h1, .hero__text > p, .hero__text > .actions, .page-head h1, .page-head .lead, .hero__art .stone, .waymark i, .form-sent { animation: none; }
   .js .vv-phases[data-reveal] .vv-phase,
+  .js .verdicts[data-reveal] .verdict-tile,
+  .js .closing[data-reveal] .closing__cairn i,
   .js .vv-verdict[data-reveal] .vv-verdict__head,
   .js .vv-verdict[data-reveal] .vv-verdict__head .vv-cairn i { opacity: 1; transform: none; transition: none; }
   .js .vv-verdict[data-reveal] .vv-meter__track span.on::after { opacity: 1; transition: none; }
@@ -249,11 +431,9 @@ strong { font-weight: 600; }
 
 /* Reduced motion: keep the fades, drop the movement */
 @media (prefers-reduced-motion: reduce) {
-  .hero h1, .hero .lead, .hero .lead + p, .hero .actions, .page-head h1, .page-head .lead { animation-name: fade; }
+  .hero__text > h1, .hero__text > p, .hero__text > .actions, .page-head h1, .page-head .lead, .hero__art .stone, .waymark i { animation-name: fade; }
   .js .vv-phases[data-reveal] .vv-phase,
+  .js .verdicts[data-reveal] .verdict-tile,
+  .js .closing[data-reveal] .closing__cairn i,
   .js .vv-verdict[data-reveal] .vv-verdict__head .vv-cairn i { transform: none; }
 }
-
-/* Not found */
-.not-found { padding-top: var(--space-16); padding-bottom: var(--space-16); }
-.not-found + .not-found { border-top: 1px solid var(--line); }

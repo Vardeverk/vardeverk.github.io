@@ -211,4 +211,4 @@ Draft. The user approves it before publication, and should have it checked again
 - Footer contact label, above the address: Contact *(New, added for the build)*
 - Footer fallback without JavaScript: Turn on JavaScript to see the e-mail address. *(New, added for the build)*
 - Navigation landmark name, not visible: Main *(New, added for the build)*
-- Open Graph image on every page: the wordmark centred on paper, 1200 by 630 px, no other text. Open Graph title and description reuse the page title and description.
+- Open Graph image on every page: the design system's cover composition with the wordmark, 1200 by 630 px, no other text. Open Graph title and description reuse the page title and description.
