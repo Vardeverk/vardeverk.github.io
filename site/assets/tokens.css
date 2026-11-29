@@ -1,0 +1,67 @@
+/* Generated from tokens.json. Light theme on :root; dark theme on [data-theme="dark"]. */
+:root {
+  --paper: #f5f3ee;
+  --surface-raised: #fcfbf8;
+  --surface-sunken: #eae6de;
+  --line: #d6d1c6;
+  --line-strong: #837f77;
+  --ink: #1c252d;
+  --ink-muted: #56606a;
+  --fjord: #2d4c66;
+  --fjord-soft: #dfe6ec;
+  --on-fjord: #f5f3ee;
+  --slate: #5d6b78;
+  --clay: #97563a;
+  --sand: #ddd0ba;
+  --focus: var(--fjord);
+  --status-proceed: #234e6c;
+  --status-proceed-soft: #dce6ee;
+  --status-conditions: #2c5f62;
+  --status-conditions-soft: #dbe9e8;
+  --status-strengthen: #7f5014;
+  --status-strengthen-soft: #f2e5cd;
+  --status-stop: #8a3a29;
+  --status-stop-soft: #f2e0d9;
+  --status-unknown: #555b62;
+  --status-unknown-soft: #e6e4df;
+  --shadow-float: 0 8px 24px rgba(28,37,45,0.12);
+  --font-sans: "Schibsted Grotesk", "Helvetica Neue", Arial, system-ui, sans-serif;
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-12: 48px;
+  --space-16: 64px;
+  --space-24: 96px;
+  --radius-sm: 2px;
+  --radius-md: 4px;
+  --radius-stone: 999px;
+}
+[data-theme="dark"] {
+  --paper: #14191e;
+  --surface-raised: #1b2228;
+  --surface-sunken: #0f1317;
+  --line: #2e3740;
+  --line-strong: #76808a;
+  --ink: #ece8e1;
+  --ink-muted: #a7afb7;
+  --fjord: #93b3cd;
+  --fjord-soft: #203140;
+  --on-fjord: #14191e;
+  --slate: #8e9ca9;
+  --clay: #d49b7d;
+  --sand: #3b352c;
+  --status-proceed: #9cc0dc;
+  --status-proceed-soft: #1d3344;
+  --status-conditions: #93cbc8;
+  --status-conditions-soft: #1a3436;
+  --status-strengthen: #e0b36e;
+  --status-strengthen-soft: #3a2e1a;
+  --status-stop: #eb9f8b;
+  --status-stop-soft: #3d231d;
+  --status-unknown: #b4b9bf;
+  --status-unknown-soft: #2a2f35;
+  --shadow-float: 0 8px 24px rgba(0,0,0,0.45);
+}

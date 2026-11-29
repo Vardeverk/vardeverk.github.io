@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://vardeverk.no/</loc>
+    <xhtml:link rel="alternate" hreflang="nb" href="https://vardeverk.no/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vardeverk.no/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vardeverk.no/"/>
+  </url>
+  <url>
+    <loc>https://vardeverk.no/en/</loc>
+    <xhtml:link rel="alternate" hreflang="nb" href="https://vardeverk.no/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vardeverk.no/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vardeverk.no/"/>
+  </url>
+  <url>
+    <loc>https://vardeverk.no/slik-virker-det/</loc>
+    <xhtml:link rel="alternate" hreflang="nb" href="https://vardeverk.no/slik-virker-det/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vardeverk.no/en/how-it-works/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vardeverk.no/slik-virker-det/"/>
+  </url>
+  <url>
+    <loc>https://vardeverk.no/en/how-it-works/</loc>
+    <xhtml:link rel="alternate" hreflang="nb" href="https://vardeverk.no/slik-virker-det/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vardeverk.no/en/how-it-works/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vardeverk.no/slik-virker-det/"/>
+  </url>
+  <url>
+    <loc>https://vardeverk.no/om/</loc>
+    <xhtml:link rel="alternate" hreflang="nb" href="https://vardeverk.no/om/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vardeverk.no/en/about/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vardeverk.no/om/"/>
+  </url>
+  <url>
+    <loc>https://vardeverk.no/en/about/</loc>
+    <xhtml:link rel="alternate" hreflang="nb" href="https://vardeverk.no/om/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vardeverk.no/en/about/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vardeverk.no/om/"/>
+  </url>
+  <url>
+    <loc>https://vardeverk.no/personvern/</loc>
+    <xhtml:link rel="alternate" hreflang="nb" href="https://vardeverk.no/personvern/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vardeverk.no/en/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vardeverk.no/personvern/"/>
+  </url>
+  <url>
+    <loc>https://vardeverk.no/en/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="nb" href="https://vardeverk.no/personvern/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vardeverk.no/en/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vardeverk.no/personvern/"/>
+  </url>
+</urlset>

@@ -2,3 +2,10 @@
 internal/
 
 .DS_Store
+
+# Playwright screenshots from local testing
+.playwright-mcp/
+
+# Local tool state
+.impeccable/
+.claude/
