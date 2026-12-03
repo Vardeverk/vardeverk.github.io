@@ -44,7 +44,7 @@ Biographies, English (pending approval):
 - **Nicolay Bérard-Andersen.** Nicolay Bérard-Andersen is senior innovation adviser at UiO Growth House, the University of Oslo's innovation unit for life sciences, health, and technology. He is a serial entrepreneur with long experience in the medical device industry, and holds an MSc, Dipl. Ing., from ETH Zürich.
 - **Ketil Widerberg.** Ketil Widerberg is general manager of Oslo Cancer Cluster. He came from the biopharmaceutical company Photocure, where he ran oncology projects and business development, and holds an MBA from the University of Cambridge.
 - **Alex Moltzau.** Alex Moltzau is setting up KI Norge, the Norwegian government's AI unit at the Norwegian Digitalisation Agency. Before that he was a seconded national expert at the European AI Office in Brussels, where he helped write implementing acts for the EU AI Act. He is a policy fellow at the Centre for Science and Policy, University of Cambridge.
-- **Torleif Tollefsrud Gjølberg.** Torleif Tollefsrud Gjølberg is chief scientific officer and co-founder of Authera. He holds a PhD from the University of Oslo. *(Role and degree as the user gave them on 29 November 2026.)*
+- **Torleif Tollefsrud Gjølberg.** Torleif Tollefsrud Gjølberg is chief scientific officer and co-founder of Authera. He holds a PhD from the University of Oslo and a part-time position as a researcher at Oslo University Hospital. *(Role and degree as the user gave them on 29 November 2026; the hospital position on 3 December 2026.)*
 
 Biographies, Norwegian (pending approval and the bokmål review):
 
@@ -52,7 +52,7 @@ Biographies, Norwegian (pending approval and the bokmål review):
 - **Nicolay Bérard-Andersen.** Nicolay Bérard-Andersen er seniorrådgiver for innovasjon ved UiO Growth House, Universitetet i Oslos innovasjonsenhet for livsvitenskap, helse og teknologi. Han er seriegründer med lang erfaring fra medisinsk-teknisk industri, og har en MSc, Dipl. Ing., fra ETH Zürich.
 - **Ketil Widerberg.** Ketil Widerberg er daglig leder i Oslo Cancer Cluster. Han kom fra biofarmasiselskapet Photocure, der han ledet onkologiprosjekter og forretningsutvikling, og har en MBA fra University of Cambridge.
 - **Alex Moltzau.** Alex Moltzau bygger opp KI Norge, statens KI-enhet i Digitaliseringsdirektoratet. Før det var han nasjonal ekspert ved EUs KI-kontor i Brussel, der han var med på å skrive gjennomføringsrettsakter til KI-forordningen. Han er policy fellow ved Centre for Science and Policy ved University of Cambridge.
-- **Torleif Tollefsrud Gjølberg.** Torleif Tollefsrud Gjølberg er forskningsdirektør og medgründer i Authera. Han har en ph.d. fra Universitetet i Oslo.
+- **Torleif Tollefsrud Gjølberg.** Torleif Tollefsrud Gjølberg er forskningsdirektør og medgründer i Authera. Han har en ph.d. fra Universitetet i Oslo og holder en bistilling som forsker ved Oslo Universitetssykehus.
 
 Note under the list (pending approval):
 
