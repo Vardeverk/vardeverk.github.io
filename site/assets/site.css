@@ -1,6 +1,7 @@
 /* Vardeverk website. Builds on tokens.css and bundle.css from the design system.
    The home page follows the master deck: a sand title field, the argument in large type,
-   solid fjord cards for the figure that matters, and a cairn of five stones.
+   solid fjord cards for the figure that matters, and a cairn of four stones drawn in two plates:
+   an ink key line over an offset colour plate, on a slate ground line.
    Blocks in paper, sand, fjord and ink; hairlines; no shadows; one clay capstone per view. */
 
 /* Schibsted Grotesk, self-hosted. One variable file per subset, weights 400 to 600. */
@@ -84,11 +85,9 @@ p, li, dd { text-wrap: pretty; }
   .rail__head { grid-column: 1 / span 4; position: sticky; top: var(--space-8); align-self: start; }
   .rail__body { grid-column: 6 / -1; }
   .hero__text { grid-column: 1 / span 7; }
-  .hero__cairn { grid-column: 9 / -1; }
+  .hero__cairn { grid-column: 8 / -1; align-self: end; }
   .exhibit__head { grid-column: 1 / span 4; position: sticky; top: var(--space-8); align-self: start; }
   .exhibit__card { grid-column: 5 / -1; }
-  .closing__text { grid-column: 1 / span 8; }
-  .closing__cairn { grid-column: 10 / -1; }
   .title-field__text { grid-column: 1 / span 8; }
   .title-field__cairn { grid-column: 10 / -1; }
   .founder__photo { grid-column: 1 / span 4; }
@@ -165,18 +164,19 @@ p, li, dd { text-wrap: pretty; }
 .hero__status { margin-top: var(--space-6); font-size: 14px; line-height: 20px; font-weight: 500; }
 .actions { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-3) var(--space-4); margin-top: var(--space-8); }
 .cairn-art svg { width: 100%; height: auto; overflow: visible; }
-.hero__cairn { justify-self: end; width: 100%; max-width: 380px; }
-.art-ink { fill: var(--ink); }
+.hero__cairn { justify-self: end; width: 87%; max-width: 520px; }
 .art-fjord { fill: var(--fjord); }
 .art-slate { fill: var(--slate); }
 .art-stone { fill: var(--line-strong); }
 .art-clay { fill: var(--clay); }
-.art-soft { fill: var(--fjord-soft); }
+/* The cairn is drawn as an elevation: stones in hairline, the capstone filled, standing on a ground line */
+.cairn-line { fill: none; stroke: var(--ink); stroke-width: 2px; stroke-linejoin: round; stroke-linecap: round; vector-effect: non-scaling-stroke; }
+.cairn-ground { fill: none; stroke: var(--slate); stroke-width: 1px; stroke-linecap: round; vector-effect: non-scaling-stroke; }
 @media (max-width: 899px) {
   .hero { min-height: 0; }
   .hero > .wrap { padding-top: var(--space-12); padding-bottom: var(--space-12); }
   .hero__sub { font-size: 19px; line-height: 26px; }
-  .hero__cairn { max-width: 220px; justify-self: start; margin-top: var(--space-4); }
+  .hero__cairn { max-width: 366px; justify-self: start; margin-top: var(--space-4); }
 }
 
 /* ---------- Title field on inner pages: sand, with a cairn waymark standing on its edge ---------- */
@@ -185,12 +185,9 @@ p, li, dd { text-wrap: pretty; }
 .title-field .lead { margin-top: var(--space-6); max-width: 34em; }
 .title-field__sub { font-size: 26px; line-height: 32px; margin-top: var(--space-6); max-width: 24em; }
 .title-field + .section { border-top: 0; }
-.waymark { position: absolute; right: var(--space-6); bottom: calc(-1 * var(--space-16)); display: flex; flex-direction: column; align-items: center; gap: 4px; }
-.waymark i { display: block; height: var(--space-8); border-radius: var(--radius-stone); background: var(--slate); }
-.waymark i:nth-child(1) { width: 56px; background: var(--clay); }
-.waymark i:nth-child(2) { width: 104px; }
-.waymark i:nth-child(3) { width: 152px; background: var(--fjord); }
-.waymark--ghost i, .waymark--ghost i:nth-child(1), .waymark--ghost i:nth-child(3) { background: transparent; border: 1.5px dashed var(--line-strong); box-sizing: border-box; }
+.waymark { position: absolute; right: var(--space-6); bottom: calc(-1 * var(--space-16)); width: 150px; }
+.waymark svg { display: block; width: 100%; height: auto; overflow: visible; }
+.waymark--ghost .cairn-line { stroke: var(--line-strong); stroke-dasharray: 4 5; }
 .title-field__cairn { align-self: end; justify-self: end; width: 100%; max-width: 260px; margin-bottom: calc(-1 * var(--space-16)); }
 @media (max-width: 899px) {
   .title-field { padding-top: var(--space-16); padding-bottom: var(--space-12); }
@@ -252,7 +249,9 @@ p, li, dd { text-wrap: pretty; }
 
 /* ---------- The statement: navigation before acceleration ---------- */
 .statement .wrap { row-gap: var(--space-8); }
-.statement__mark { display: block; width: 64px; height: 24px; border-radius: var(--radius-stone); background: var(--clay); }
+.statement__mark { display: block; width: 56px; }
+.statement__mark svg { overflow: visible; }
+.statement__mark svg { display: block; width: 100%; height: auto; }
 .statement .lead { max-width: 34em; }
 .statement__sub { font-size: 26px; line-height: 32px; max-width: 26em; }
 @media (max-width: 899px) {
@@ -269,9 +268,11 @@ p, li, dd { text-wrap: pretty; }
 .sum { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: var(--space-2) var(--space-4); align-items: center; padding: var(--space-6); background: var(--surface-sunken); border-radius: var(--radius-md); }
 .sum__label { font-size: 14px; line-height: 20px; font-weight: 600; font-variant-numeric: tabular-nums; white-space: nowrap; }
 .sum__bars { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 4px; }
-.sum__bars i { position: relative; height: 20px; box-sizing: border-box; border-radius: var(--radius-sm); background: var(--slate); }
+/* Proposals in the two-plate language at small size: ink key line over a flat plate, in register.
+   A dropped proposal keeps its line, dashed, and loses its plate, as in the verdict for missing evidence. */
+.sum__bars i { position: relative; height: 24px; box-sizing: border-box; border: 1.5px solid var(--ink); border-radius: var(--radius-sm); background: var(--slate); }
 .sum__bars i.kept { background: var(--fjord); }
-.sum__bars i.dropped { background: transparent; border: 1px dashed var(--line-strong); }
+.sum__bars i.dropped { background: transparent; border-style: dashed; }
 .sum__line { grid-column: 1 / -1; margin-top: var(--space-2); font-weight: 500; }
 .payoff { display: flex; flex-direction: column; box-sizing: border-box; height: 100%; padding: var(--space-8); }
 .payoff .display-xl { margin-top: var(--space-6); font-variant-numeric: tabular-nums; }
@@ -328,16 +329,19 @@ p, li, dd { text-wrap: pretty; }
 .verdict-tile[data-verdict="stop"] { color: var(--status-stop); background: var(--status-stop-soft); }
 .verdict-tile[data-verdict="unknown"] { color: var(--status-unknown); background: var(--status-unknown-soft); }
 .verdict-tile__word { font-size: 19px; line-height: 26px; font-weight: 600; }
-.vv-cairn.cairn-lg { width: 72px; gap: 4px; align-self: flex-start; }
-.vv-cairn.cairn-lg i { height: 16px; border-width: 2px; box-sizing: border-box; }
-.vv-cairn.cairn-lg i:nth-child(1) { width: 36px; }
-.vv-cairn.cairn-lg i:nth-child(2) { width: 52px; }
-.vv-cairn.cairn-lg i:nth-child(3) { width: 72px; }
-[data-verdict="unknown"] .vv-cairn.cairn-lg i { border-width: 1.5px; }
+/* Each verdict drawn in the two-plate language: key line in ink, plates in the tile's status colour,
+   standing on a slate ground line. Under 200 px the plate sits exactly under the line.
+   A capstone without plate = conditions; dashed lines and no plates = insufficient evidence. */
+.verdict-tile__art { display: block; width: 136px; align-self: flex-start; }
+.verdict-tile__art svg { display: block; width: 100%; height: auto; overflow: visible; }
+.vd-plate { fill: currentColor; }
+.vd-line { fill: none; stroke: var(--ink); stroke-width: 2px; stroke-linejoin: round; stroke-linecap: round; vector-effect: non-scaling-stroke; }
+.vd--open .vd-line { stroke-width: 1.5px; stroke-dasharray: 4 4; }
+.vd-ground { fill: none; stroke: var(--slate); stroke-width: 1px; stroke-linecap: round; vector-effect: non-scaling-stroke; }
 @media (max-width: 899px) {
   .verdicts { grid-template-columns: minmax(0, 1fr); }
   .verdict-tile { flex-direction: row-reverse; justify-content: flex-end; align-items: center; gap: var(--space-6); min-height: 0; padding: var(--space-4) var(--space-6); }
-  .vv-cairn.cairn-lg { align-self: center; }
+  .verdict-tile__art { width: 96px; flex: none; align-self: center; }
 }
 
 /* ---------- Proof: the calibration sketch and three steps ---------- */
@@ -360,13 +364,21 @@ p, li, dd { text-wrap: pretty; }
 .closing .wrap { align-items: center; }
 .closing h2 span { display: block; }
 .closing--compact .lead { margin-top: var(--space-3); max-width: 30em; }
-.closing--compact .closing__cairn { max-width: 200px; }
 .closing__ask { margin-top: var(--space-12); }
 .closing__ask .lead { margin-top: var(--space-3); max-width: 30em; }
 .closing .actions { margin-top: var(--space-6); }
-.closing__cairn { justify-self: end; width: 100%; max-width: 320px; }
+/* The headline across the measure; the ask below a hairline, its title left and its text right.
+   The compact band puts its heading left and the text with the button right. */
+.closing__ask { border-top: 1px solid var(--on-fjord); padding-top: var(--space-6); }
+@media (min-width: 900px) {
+  .closing__ask, .closing--compact .closing__text { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: var(--space-6); align-items: start; }
+  .closing__ask > *, .closing--compact .closing__text > * { grid-column: 7 / -1; }
+  .closing__ask > h3 { grid-column: 1 / span 5; grid-row: 1 / span 2; }
+  .closing__ask > .lead { margin-top: 0; }
+  .closing--compact .closing__text > h2 { grid-column: 1 / span 5; grid-row: 1 / span 2; }
+  .closing--compact .closing__text > .lead { margin-top: 0; }
+}
 @media (max-width: 899px) {
-  .closing__cairn { max-width: 200px; justify-self: start; }
   .closing__ask { margin-top: var(--space-8); }
 }
 
@@ -495,26 +507,32 @@ img.portrait { display: block; height: auto; object-fit: cover; filter: grayscal
 @keyframes fade { from { opacity: 0; } }
 
 /* Hero and page heads on load: the text, then the cairn, bottom stone first */
-.hero__text > *, .title-field h1, .title-field .lead, .title-field__sub, .title-field__cairn .stone, .hero__cairn .stone, .waymark i {
+.hero__text > *, .title-field h1, .title-field .lead, .title-field__sub, .title-field__cairn .stone, .hero__cairn .cairn-line, .waymark .stone {
   animation: settle var(--dur-base) var(--ease-out) backwards;
 }
+/* The home cairn builds in two stages: the key lines settle bottom stone first,
+   then, once the capstone line has landed, the colour plates fade in bottom first. Done by about 1 s. */
+.hero__cairn .stone > [class^="art-"] { animation: fade 180ms var(--ease-out) backwards; }
 .hero__text > :nth-child(2), .title-field .lead, .title-field__sub { animation-delay: 60ms; }
 .title-field__cairn .s1 { animation-delay: 120ms; }
 .title-field__cairn .s2 { animation-delay: 190ms; }
 .title-field__cairn .s3 { animation-delay: 260ms; }
 .title-field__cairn .s4 { animation-delay: 330ms; }
-.title-field__cairn .s5 { animation-delay: 400ms; }
 .hero__text > :nth-child(3) { animation-delay: 110ms; }
 .hero__text > :nth-child(4) { animation-delay: 150ms; }
 .hero__text > :nth-child(5) { animation-delay: 180ms; }
-.hero__cairn .s1 { animation-delay: 160ms; }
-.hero__cairn .s2 { animation-delay: 240ms; }
-.hero__cairn .s3 { animation-delay: 320ms; }
-.hero__cairn .s4 { animation-delay: 400ms; }
-.hero__cairn .s5 { animation-delay: 480ms; }
-.waymark i:nth-child(3) { animation-delay: 120ms; }
-.waymark i:nth-child(2) { animation-delay: 190ms; }
-.waymark i:nth-child(1) { animation-delay: 260ms; }
+.hero__cairn .s1 .cairn-line { animation-delay: 160ms; }
+.hero__cairn .s2 .cairn-line { animation-delay: 240ms; }
+.hero__cairn .s3 .cairn-line { animation-delay: 320ms; }
+.hero__cairn .s4 .cairn-line { animation-delay: 400ms; }
+.hero__cairn .s1 > [class^="art-"] { animation-delay: 600ms; }
+.hero__cairn .s2 > [class^="art-"] { animation-delay: 680ms; }
+.hero__cairn .s3 > [class^="art-"] { animation-delay: 760ms; }
+.hero__cairn .s4 > [class^="art-"] { animation-delay: 840ms; }
+.waymark .s1 { animation-delay: 120ms; }
+.waymark .s2 { animation-delay: 190ms; }
+.waymark .s3 { animation-delay: 260ms; }
+.waymark .s4 { animation-delay: 330ms; }
 
 /* Groups that settle once when they scroll into view: children in order */
 .js [data-reveal="group"] > * { opacity: 0; transform: translateY(-6px); transition: opacity var(--dur-base) var(--ease-out), transform var(--dur-base) var(--ease-out); }
@@ -525,7 +543,7 @@ img.portrait { display: block; height: auto; object-fit: cover; filter: grayscal
 .js [data-reveal="group"] > :nth-child(5) { transition-delay: 220ms; }
 
 /* The solution: three of six proposals fade to outlines */
-.js .sum[data-reveal] .dropped::after { content: ""; position: absolute; inset: -1px; border-radius: inherit; background: var(--slate); opacity: 1; transition: opacity var(--dur-base) var(--ease-out); }
+.js .sum[data-reveal] .dropped::after { content: ""; position: absolute; inset: -1.5px; box-sizing: border-box; border: 1.5px solid var(--ink); border-radius: inherit; background: var(--slate); opacity: 1; transition: opacity var(--dur-base) var(--ease-out); }
 .js .sum[data-reveal].is-in .dropped::after { opacity: 0; }
 .js .sum[data-reveal] .dropped:nth-child(4)::after { transition-delay: 250ms; }
 .js .sum[data-reveal] .dropped:nth-child(5)::after { transition-delay: 330ms; }
@@ -563,23 +581,22 @@ img.portrait { display: block; height: auto; object-fit: cover; filter: grayscal
 .js .plot[data-reveal] .plot__dot:nth-of-type(6) { transition-delay: 300ms; }
 .js .plot[data-reveal] .plot__dot:nth-of-type(7) { transition-delay: 360ms; }
 
-/* The closing cairn is built when the last band scrolls into view */
-.js .closing__cairn[data-reveal] .stone { opacity: 0; transform: translateY(-6px); transition: opacity var(--dur-base) var(--ease-out), transform var(--dur-base) var(--ease-out); }
-.js .closing__cairn[data-reveal].is-in .stone { opacity: 1; transform: none; }
-.js .closing__cairn[data-reveal] .s2 { transition-delay: 80ms; }
-.js .closing__cairn[data-reveal] .s3 { transition-delay: 160ms; }
-.js .closing__cairn[data-reveal] .s4 { transition-delay: 240ms; }
-.js .closing__cairn[data-reveal] .s5 { transition-delay: 320ms; }
+/* The five verdicts: each tile settles, then its stones land bottom first, line and plate together */
+.js .verdicts[data-reveal] .stone { opacity: 0; transform: translateY(-4px); transition: opacity var(--dur-fast) var(--ease-out), transform var(--dur-fast) var(--ease-out); }
+.js .verdicts[data-reveal].is-in .stone { opacity: 1; transform: none; }
+.js .verdicts[data-reveal] .s1 { transition-delay: 60ms; }
+.js .verdicts[data-reveal] .s2 { transition-delay: 130ms; }
+.js .verdicts[data-reveal] .s3 { transition-delay: 200ms; }
 
 /* The confirmation that replaces the form fades in */
 .form-sent { animation: fade var(--dur-base) var(--ease-out); }
 
 /* Print: nothing waits for a scroll or an animation */
 @media print {
-  .hero__text > *, .title-field h1, .title-field .lead, .title-field__sub, .title-field__cairn .stone, .hero__cairn .stone, .waymark i, .form-sent { animation: none; }
+  .hero__text > *, .title-field h1, .title-field .lead, .title-field__sub, .title-field__cairn .stone, .hero__cairn .cairn-line, .hero__cairn .stone > [class^="art-"], .waymark .stone, .form-sent { animation: none; }
   .js [data-reveal="group"] > *,
-  .js .closing__cairn[data-reveal] .stone,
   .js .plot[data-reveal] .plot__dot,
+  .js .verdicts[data-reveal] .stone,
   .js .vv-verdict[data-reveal] .vv-verdict__head,
   .js .vv-verdict[data-reveal] .vv-verdict__head .vv-cairn i { opacity: 1; transform: none; transition: none; }
   .js .vv-verdict[data-reveal] .vv-meter__track span.on::after { opacity: 1; transition: none; }
@@ -589,8 +606,8 @@ img.portrait { display: block; height: auto; object-fit: cover; filter: grayscal
 
 /* Reduced motion: keep the fades, drop the movement */
 @media (prefers-reduced-motion: reduce) {
-  .hero__text > *, .title-field h1, .title-field .lead, .title-field__sub, .title-field__cairn .stone, .hero__cairn .stone, .waymark i { animation-name: fade; }
+  .hero__text > *, .title-field h1, .title-field .lead, .title-field__sub, .title-field__cairn .stone, .hero__cairn .cairn-line, .hero__cairn .stone > [class^="art-"], .waymark .stone { animation-name: fade; }
   .js [data-reveal="group"] > *,
-  .js .closing__cairn[data-reveal] .stone,
-  .js .vv-verdict[data-reveal] .vv-verdict__head .vv-cairn i { transform: none; }
+  .js .vv-verdict[data-reveal] .vv-verdict__head .vv-cairn i,
+  .js .verdicts[data-reveal] .stone { transform: none; }
 }
