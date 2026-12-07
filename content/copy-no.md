@@ -24,8 +24,8 @@ The Norwegian home page follows the same story as the English one, in the measur
 - Problem cards, labels: Andel innvilget · Én søknad · Én innvilget søknad. Figures: ~1 av 10 · 30–50 arbeidsdager · 300–500 arbeidsdager *(Translated; facts F1 to F5)*
 - Statement band: the approved closing sentences of the problem section, with the Norway sentence, then: Retning før fart. Vis retningen først, farten etterpå. *(Translated from "Navigation before acceleration. Show the direction first, the speed second."; pending approval)*
 - Solution headline: Sikt hver søknad mot en utlysning den kan vinne *(Translated)*
-- Solution step 1: 1 · Før skrivingen. Skriv færre. Vurderingen, gjennom Screen eller Map. Legg bort de minst lovende ideene før ukene går med. Bruk tiden på ideene og utlysningene dere kan vinne. *(Translated, pending approval)*
-- Solution step 2: 2 · Før innsending. La hver søknad telle. Review. Få utkastet vurdert slik panelet vil vurdere det, og rett opp det panelet ville trukket for. *(Translated, pending approval)*
+- Solution step 1: 1 · Før skrivingen. Skriv færre. Vurderingen, gjennom Vardeverk Screen eller Vardeverk Map. Legg bort de minst lovende ideene før ukene går med. Bruk tiden på ideene og utlysningene dere kan vinne. *(Translated, pending approval)*
+- Solution step 2: 2 · Før innsending. La hver søknad telle. Vardeverk Review. Få utkastet vurdert slik panelet vil vurdere det, og rett opp det panelet ville trukket for. *(Translated, pending approval)*
 - Solution arithmetic: 6 med 10 % · 3 med 20 %. Seks søknader med 10 % sjanse og tre med 20 % gir det samme: 0,6 forventede innvilgelser. *(Translated; fact F6, pending approval)*
 - Solution card: Hva det kan gi. 90–150 arbeidsdager spart, hvis de tre dere beholder, er de riktige tre. En illustrasjon, ikke en prognose. *(Translated; fact F6, pending approval)*
 - Solution note: Arbeidsdager per søknad som over. 20 % er en antakelse, ikke et målt tall. *(Translated)*
@@ -110,7 +110,7 @@ The Norwegian home page follows the same story as the English one, in the measur
 
 ## How it works
 
-- Page heading: Slik blir en vurdering til *(Translated)*
+- Page heading: Slik virker det *(changed 7 December 2026 at the user's request, so the heading matches the navigation)*
 - Line under the heading: the page description below. *(Approved)*
 - Since 29 November 2026 the section "What Vardeverk does not do" is set as a statement band, with the same sentences and no heading above them. The page closes with the invitation from the home page, unchanged.
 
@@ -118,7 +118,7 @@ The Norwegian home page follows the same story as the English one, in the measur
 
 - **Ideen.** En halv til to sider. *(Translated)*
 - **Forskeren.** CV, ORCID, publikasjonsliste, LinkedIn-profil eller Google Scholar-profil. Én eller flere av disse. *(Translated)*
-- **Utlysningen.** En lenke til utlysningen. Uten lenke rangerer Screen ordningene som passer. *(Translated; confirm that a call is optional)*
+- **Utlysningen.** En lenke til utlysningen. Uten lenke rangerer Vardeverk Screen ordningene som passer. *(Translated; confirm that a call is optional)*
 
 ### Four steps
 
@@ -162,7 +162,7 @@ Not approved for publication. The user confirms each statement before it appears
 
 ### Page title and description
 
-- Title: Slik blir en vurdering til | Vardeverk *(Translated)*
+- Title: Slik virker det | Vardeverk *(changed 7 December 2026 at the user's request, so the heading matches the navigation)*
 - Description: Hva som går inn i en vurdering fra Vardeverk, de fire stegene bak den, og hva den viser. *(Translated)*
 
 ## About
@@ -175,6 +175,7 @@ Not approved for publication. The user confirms each statement before it appears
 
 - Text: Vardeverk utvikler beslutningsstøtte for forskningsfinansiering. Selskapet holder til i Oslo. *(Translated)*
 - Text: Vardeverk forteller forskere, og kontorene som støtter dem, hvilke utlysninger som er verdt en søknad før skrivingen begynner, og vurderer utkastet slik et fagpanel ville gjort før det sendes inn. *(Translated)*
+- Status note under the text: the status line from "The products", unchanged. *(Added 7 December 2026 at the user's request)*
 
 ### Founder
 
@@ -228,6 +229,7 @@ Draft. The user approves it before publication, and should have it checked again
 - **Hvor lenge vi lagrer.** Vi beholder meldingen så lenge samtalen krever det, og sletter den deretter. *(Translated)*
 - **Rettigheter.** Dere kan be om innsyn i, retting av eller sletting av opplysningene vi har om dere. Skriv til adressen på kontaktsiden. Dere kan også klage til Datatilsynet. *(Translated)*
 - Title: Personvern | Vardeverk *(Translated)*
+- Description: Hva vardeverk.no samler inn, hvem som behandler det, og hvordan dere ber om innsyn eller sletting. *(Translated, 7 December 2026: aligned with the English)*
 
 ## Not found
 
@@ -237,7 +239,7 @@ Draft. The user approves it before publication, and should have it checked again
 
 ## Shared
 
-- Header navigation: Slik virker det · Om · Kontakt *(Translated)*
+- Header navigation: Forside · Slik virker det · Om · Kontakt *(Forside added 7 December 2026 at the user's request)*
 - Language switch: English *(Translated)*
 - Footer: Personvern *(Translated)*
 - Skip link, first element on every page: Hopp til innholdet *(Translated, added for the build)*

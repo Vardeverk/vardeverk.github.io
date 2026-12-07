@@ -16,7 +16,7 @@ A later language gets its own folder, such as `/de/`, with the same five pages.
 
 ## Navigation
 
-- **Header:** wordmark linking to the language's home page; How it works, About, Contact; the language switch.
+- **Header:** wordmark linking to the language's home page; Home, How it works, About, Contact; the language switch.
 - **Language switch:** a text link to the same page in the other language. No automatic redirect by browser language.
 - **Footer:** company details when they exist, the contact address placeholder, a link to Privacy, and the language switch.
 
@@ -87,7 +87,7 @@ What the site collects, who processes it, and how to ask for access or deletion.
 
 The user asked for better inner pages, and for the advisors, photographs, fuller biographies, and LinkedIn links on one page. The tables above are the earlier plan. The inner pages now run as follows. New copy is listed in `people.md` and the copy files as pending approval.
 
-- **Every inner page** opens with a sand title field under the sand header: the page heading in display type, a line beneath it where the page has one, and a small cairn waymark standing on the lower edge. How it works and About close with the invitation to a pilot on a fjord band.
+- **Every inner page** opens with a sand title field under the sand header: the page heading in display type, a line beneath it where the page has one, and the cairn of the home page, at one size on every page, standing on the lower edge. How it works and About close with the invitation to a pilot on a fjord band.
 - **How it works.** What goes in, as three cards with icons. The four steps as a numbered row standing on the slab of the two libraries. What a verdict shows, beside the plan of the card. Automatic and expert-checked, as two cards. Vardeverk Review. "Vardeverk does not write the proposal." as a statement band in the dark tokens. Where it starts, with the status note.
 - **About.** The title field carries the sentence about the name and the two-plate cairn. Then the company, the founder, and the advisors, all on this one page. The founder block has a portrait, the name with degrees, a LinkedIn link, two opening sentences, four points, and the credentials under the portrait. The advisors are a list of four, each with a portrait, name and degrees, a role line, a short biography, and a LinkedIn link, followed by the note that they advise in a personal capacity.
 - **Portraits.** Square, black and white. Until a photograph is supplied the slot shows the person's initials on sand. See `people.md`.
@@ -109,12 +109,12 @@ The user asked for a stronger visual design inside the design system. No copy ch
 
 - The composition follows the design system's cover: plain blocks in paper, sand, fjord, and ink, stacked stones, and one clay capstone per view.
 - Evidence sits beside the text: the charts in the problem section, the verdict card, the plan of the card on How it works, and the founder's credentials.
-- Inner pages use a heading rail: the section heading in the first four columns and the content from the sixth. Each page head carries a cairn waymark standing on its rule; the not-found page shows it in dashed outline. About shows the cairn large in "The name" instead.
+- Inner pages use a heading rail: the section heading in the first four columns and the content from the sixth. Each page head carries the two-plate cairn standing on its rule, the same drawing and size on every inner page; the not-found page shows it in dashed outline without plates.
 - The status of the products appears in a sunken note with the `info` icon.
 - The footer uses the design system's dark tokens as the block the page stands on. This is not a dark mode; the site stays light only.
 - Icons from the design system's set mark the two ways in, the three audiences, the three inputs, and the two kinds of verdict. Each sits next to its label.
 - The Open Graph image is the cover composition with the wordmark, and no other text.
-- Type uses only the steps of the design system's scale. Motion stays within the rule: the hero stones and the waymark settle on load, and the phase track, the verdict card, and the five tiles reveal once on scroll; on the home hero the key lines settle first and the colour plates then fade in.
+- Type uses only the steps of the design system's scale. Motion stays within the rule: the hero stones and the title-field cairn settle on load, and the phase track, the verdict card, and the five tiles reveal once on scroll; on the home hero the key lines settle first and the colour plates then fade in.
 
 ## On every page
 

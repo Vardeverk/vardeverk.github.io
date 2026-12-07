@@ -23,8 +23,8 @@ The user asked for a more visionary home page built on the master deck. The home
 - Problem cards, labels: Success rates · One proposal · One grant won *(Deck)*. Figures: ~1 in 10 · 30–50 working days · 300–500 working days *(Deck; facts F1 to F5)*. The sentences and source lines under the figures are the approved ones.
 - Statement band: the approved closing sentence of the problem section, then: Navigation before acceleration. Show the direction first, the speed second. *(DS, the principle from the design system overview; new on the site, pending approval)*
 - Solution headline: Write fewer proposals, and make each one count *(DS, pitch line)*
-- Solution step 1: 1 · Before the writing. Write fewer. The verdict, through Screen or Map. Drop the long shots before weeks go into them. Spend the time on the ideas and calls you can win. *(Deck, slide 3; pending approval)*
-- Solution step 2: 2 · Before submitting. Make each one count. Review. Have the draft scored the way the panel will score it, and fix what the panel would mark down. *(Deck, slide 3; pending approval)*
+- Solution step 1: 1 · Before the writing. Write fewer. The verdict, through Vardeverk Screen or Vardeverk Map. Drop the long shots before weeks go into them. Spend the time on the ideas and calls you can win. *(Deck, slide 3; pending approval)*
+- Solution step 2: 2 · Before submitting. Make each one count. Vardeverk Review. Have the draft scored the way the panel will score it, and fix what the panel would mark down. *(Deck, slide 3; pending approval)*
 - Solution arithmetic: 6 at 10% · 3 at 20%. Six proposals at 10% and three at 20% give the same 0.6 expected grants. *(Deck, slide 3; fact F6, pending approval)*
 - Solution card: What it could buy. 90–150 working days saved, if the three you keep are the right three. An illustration, not a forecast. *(Deck, slide 3; fact F6, pending approval)*
 - Solution note: Working days per proposal as above. The 20% is an assumption, not a measured figure. *(New; replaces the deck's reference to FRIPRO, which is held back)*
@@ -111,7 +111,7 @@ Not taken from the deck, because held back: the evidence slide, the competition 
 
 ## How it works
 
-- Page heading: How a verdict is made *(Deck)*
+- Page heading: How it works *(changed 7 December 2026 at the user's request, so the heading matches the navigation)*
 - Line under the heading: the page description below. *(Approved)*
 - Since 29 November 2026 the section "What Vardeverk does not do" is set as a statement band, with the same sentences and no heading above them. The page closes with the invitation from the home page, unchanged.
 
@@ -119,7 +119,7 @@ Not taken from the deck, because held back: the evidence slide, the competition 
 
 - **The idea.** Half a page to two pages. *(Deck)*
 - **The researcher.** A CV, an ORCID, a publication list, a LinkedIn profile, or a Google Scholar profile. One or more of these. *(Deck; widened by the user on 29 November 2026)*
-- **The call.** A link to the call. Without one, Screen ranks the schemes that fit. *(Deck; confirm that a call is optional, since the design system describes Screen "for a named call")*
+- **The call.** A link to the call. Without one, Vardeverk Screen ranks the schemes that fit. *(Deck; confirm that a call is optional, since the design system describes Screen "for a named call")*
 
 ### Four steps
 
@@ -163,7 +163,7 @@ Not approved for publication. The user confirms each statement before it appears
 
 ### Page title and description
 
-- Title: How a verdict is made | Vardeverk *(New)*
+- Title: How it works | Vardeverk *(changed 7 December 2026 at the user's request, so the heading matches the navigation)*
 - Description: What goes into a Vardeverk verdict, the four steps behind it, and what it shows. *(New)*
 
 ## About
@@ -176,6 +176,7 @@ Not approved for publication. The user confirms each statement before it appears
 
 - Text: Vardeverk builds decision support for research funding. It is based in Oslo. *(New)*
 - Text: Vardeverk tells researchers, and the offices that support them, which funding calls are worth a proposal before the writing starts, and reviews the draft the way a panel would before it goes in. *(DS)*
+- Status note under the text: the status line from "The products", unchanged. *(Added 7 December 2026 at the user's request)*
 
 ### Founder
 
@@ -230,6 +231,7 @@ Draft. The user approves it before publication, and should have it checked again
 - **How long we keep it.** We keep your message for as long as the conversation needs, and delete it after that. *(New; the user sets the period)*
 - **Your rights.** You can ask to see, correct, or delete what we hold about you. Write to the address on the contact page. You can also complain to the Norwegian Data Protection Authority, Datatilsynet. *(New)*
 - Title: Privacy | Vardeverk *(New)*
+- Description: What vardeverk.no collects, who processes it, and how to ask for access or deletion. *(New, 7 December 2026: aligned with the Norwegian)*
 
 ## Not found
 
@@ -239,7 +241,7 @@ Draft. The user approves it before publication, and should have it checked again
 
 ## Shared
 
-- Header navigation: How it works · About · Contact *(New)*
+- Header navigation: Home · How it works · About · Contact *(Home added 7 December 2026 at the user's request)*
 - Language switch: Norsk *(New)*
 - Footer: Privacy *(New)*
 - Skip link, first element on every page: Skip to content *(New, added for the build)*

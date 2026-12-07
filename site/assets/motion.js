@@ -1,6 +1,6 @@
-/* Reveals on the home page: the phase track and the example verdict animate once
-   when they scroll into view. The .js class is added only when the observer exists,
-   so without it, or without JavaScript, everything is visible from the start. */
+/* Reveals on scroll: groups marked data-reveal (the example verdict, the five verdicts, the calibration sketch
+   and the step groups) animate once when they come into view. The .js class is added only when the observer
+   exists, so without it, or without JavaScript, everything is visible from the start. */
 (function () {
   "use strict";
   var targets = document.querySelectorAll("[data-reveal]");

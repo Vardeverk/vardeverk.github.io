@@ -33,7 +33,7 @@ The user confirmed on 29 November 2026 that the first four advisors agree to be 
 | Name and degrees | Role line, English | Role line, Norwegian | LinkedIn |
 |---|---|---|---|
 | Philipp Kellmeyer, MD MPhil | Junior Professor of Responsible AI and Digital Health, University of Mannheim | Juniorprofessor i ansvarlig KI og digital helse, Universitetet i Mannheim | https://www.linkedin.com/in/philippkellmeyer/ |
-| Nicolay Bérard-Andersen, MSc | Senior Innovation Adviser, UiO Growth House | Seniorrådgiver for innovasjon, UiO Growth House | https://www.linkedin.com/in/nicolayba/ |
+| Nicolay Bérard-Andersen, MSc (Dipl. Ing.) | Senior Innovation Adviser, UiO Growth House | Seniorrådgiver for innovasjon, UiO Growth House | https://www.linkedin.com/in/nicolayba/ |
 | Ketil Widerberg, MBA | General Manager, Oslo Cancer Cluster | Daglig leder, Oslo Cancer Cluster | https://www.linkedin.com/in/widerberg/ |
 | Alex Moltzau, MSc | KI Norge, Norwegian Digitalisation Agency | KI Norge, Digitaliseringsdirektoratet | https://www.linkedin.com/in/alexandermoltzau/ |
 | Torleif Tollefsrud Gjølberg, PhD | CSO and Co-founder, Authera | CSO og medgründer, Authera | https://www.linkedin.com/in/torleif-tollefsrud-gj%C3%B8lberg-1a6014b8/ |
